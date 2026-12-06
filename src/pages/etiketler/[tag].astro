@@ -1,0 +1,27 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Motif from '../../components/Motif.astro';
+import PostCard from '../../components/PostCard.astro';
+import { slug } from '../../lib/util';
+export async function getStaticPaths() {
+  const posts = (await getCollection('yazilar', ({ data }) => !data.taslak))
+    .sort((a, b) => b.data.tarih.valueOf() - a.data.tarih.valueOf());
+  const tags = [...new Set(posts.flatMap((p) => p.data.etiketler))];
+  return tags.map((t) => ({
+    params: { tag: slug(t) },
+    props: { name: t, posts: posts.filter((p) => p.data.etiketler.includes(t)) },
+  }));
+}
+const { name, posts } = Astro.props;
+---
+<Base title={name} description={`${name} etiketli yazılar`}>
+  <section class="hero hero-small">
+    <Motif seed={`etiket-${name}`} rings={10} />
+    <div class="wrap hero-in">
+      <p class="eyebrow">Konu</p>
+      <h1>{name}</h1>
+    </div>
+  </section>
+  <section class="list"><div class="wrap"><div class="grid">{posts.map((p) => <PostCard post={p} />)}</div></div></section>
+</Base>

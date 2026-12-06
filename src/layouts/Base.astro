@@ -1,13 +1,12 @@
 ---
 import '../styles/global.css';
+import { base, u } from '../lib/util';
 interface Props { title?: string; description?: string; image?: string; }
-const { title, description = 'Yenilikçi finans üzerine teknik notlar ve güncellemeler.', image } = Astro.props;
+const { title, description = 'Yenilikçi finans üzerine notlar ve güncellemeler.', image } = Astro.props;
 const siteName = 'Yenilikçi Finans';
 const fullTitle = title ? `${title} | ${siteName}` : siteName;
-const base = import.meta.env.BASE_URL.replace(/\/$/, '');
-const u = (p: string) => base + p;
 const path = Astro.url.pathname.slice(base.length) || '/';
-const canonical = new URL(path, Astro.site);
+const canonical = new URL(Astro.url.pathname, Astro.site);
 const ogImage = image ? new URL(u(image), Astro.site) : null;
 ---
 <!doctype html>
@@ -18,29 +17,57 @@ const ogImage = image ? new URL(u(image), Astro.site) : null;
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
-    <link rel="alternate" type="application/rss+xml" title={siteName} href={u("/rss.xml")} />
+    <link rel="alternate" type="application/rss+xml" title={siteName} href={u('/rss.xml')} />
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:locale" content="tr_TR" />
     {ogImage && <meta property="og:image" content={ogImage} />}
   </head>
   <body>
+    <div class="progress" id="progress"></div>
     <header class="site-header">
       <div class="wrap">
-        <a class="brand" href={u("/")}><span>Yenilikçi Finans</span></a>
+        <a class="brand" href={u('/')}><span class="mark"></span><span class="brand-text">Yenilikçi Finans</span></a>
         <nav>
-          <a href={u("/")} aria-current={path === '/' ? 'page' : undefined}>Yazılar</a>
-          <a href={u("/hakkinda/")} aria-current={path.startsWith('/hakkinda') ? 'page' : undefined}>Hakkında</a>
-          <a href={u("/rss.xml")}>RSS</a>
+          <a href={u('/')} aria-current={path === '/' ? 'page' : undefined}>Yazılar</a>
+          <a href={u('/hakkinda/')} aria-current={path.startsWith('/hakkinda') ? 'page' : undefined}>Hakkında</a>
+          <a href={u('/rss.xml')}>RSS</a>
         </nav>
       </div>
     </header>
     <main><slot /></main>
     <footer>
-      <div class="wrap">
+      <div class="wrap foot">
+        <div>
+          <div class="foot-brand">Yenilikçi Finans</div>
+          <p>Yenilikçi finans üzerine notlar ve güncellemeler.</p>
+        </div>
+        <div class="foot-links">
+          <a href={u('/')}>Yazılar</a>
+          <a href={u('/hakkinda/')}>Hakkında</a>
+          <a href={u('/rss.xml')}>RSS</a>
+        </div>
+      </div>
+      <div class="wrap foot-base">
         <span>© {new Date().getFullYear()} Can Atacık</span>
         <span>Burada yer alan görüşler yazara aittir ve bir kurumu bağlamaz.</span>
       </div>
     </footer>
+    <script is:inline>
+      const bar = document.getElementById('progress');
+      const art = document.querySelector('article.post');
+      if (bar && art) {
+        const f = () => {
+          const r = art.getBoundingClientRect();
+          const p = Math.min(1, Math.max(0, (-r.top) / (r.height - window.innerHeight * 0.6)));
+          bar.style.transform = `scaleX(${p})`;
+        };
+        addEventListener('scroll', f, { passive: true }); f();
+      } else if (bar) { bar.remove(); }
+      if ('IntersectionObserver' in window) {
+        const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: 0.08 });
+        document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
+      } else { document.querySelectorAll('.reveal').forEach((el) => el.classList.add('in')); }
+    </script>
   </body>
 </html>

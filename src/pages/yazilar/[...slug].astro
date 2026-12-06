@@ -1,30 +1,33 @@
 ---
 import { getCollection, render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
+import Motif from '../../components/Motif.astro';
+import { base, u, fmtDate, readingTime, slug } from '../../lib/util';
 export async function getStaticPaths() {
   const posts = await getCollection('yazilar', ({ data }) => !data.taslak);
   return posts.map((post) => ({ params: { slug: post.id }, props: { post } }));
 }
 const { post } = Astro.props;
 const { Content } = await render(post);
-const base = import.meta.env.BASE_URL.replace(/\/$/, '');
-const fmt = new Intl.DateTimeFormat('tr-TR', { day: 'numeric', month: 'long', year: 'numeric' });
+const mins = readingTime(post.body ?? '');
 ---
 <Base title={post.data.baslik} description={post.data.ozet} image={post.data.kapak}>
-  <div class="wrap">
-    <article>
-      <div class="post-head">
-        <time datetime={post.data.tarih.toISOString()}>{fmt.format(post.data.tarih)}</time>
+  <article class="post">
+    <header class="post-hero">
+      <Motif seed={post.id} rings={12} />
+      <div class="wrap post-hero-in">
+        <div class="meta light"><time datetime={post.data.tarih.toISOString()}>{fmtDate(post.data.tarih)}</time><span>·</span><span>{mins} dk okuma</span></div>
         <h1>{post.data.baslik}</h1>
         <p class="lede">{post.data.ozet}</p>
-        <div class="tags">{post.data.etiketler.map((t) => <span class="tag">{t}</span>)}</div>
+        <div class="tags">{post.data.etiketler.map((t) => <a class="tag tag-light" href={u(`/etiketler/${slug(t)}/`)}>{t}</a>)}</div>
       </div>
+    </header>
+    <div class="wrap">
       {post.data.kapak && (
-        <figure class="cover">
-          <img src={base + post.data.kapak} alt={post.data.kapakAciklama ?? ''} />
-        </figure>
+        <figure class="cover"><img src={base + post.data.kapak} alt={post.data.kapakAciklama ?? ''} /></figure>
       )}
       <div class="prose"><Content /></div>
-    </article>
-  </div>
+      <div class="post-end"><a href={u('/')}>← Tüm yazılar</a></div>
+    </div>
+  </article>
 </Base>

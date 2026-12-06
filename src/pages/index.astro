@@ -1,30 +1,39 @@
 ---
 import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
+import Motif from '../components/Motif.astro';
+import PostCard from '../components/PostCard.astro';
+import { u, slug } from '../lib/util';
 const posts = (await getCollection('yazilar', ({ data }) => !data.taslak))
   .sort((a, b) => b.data.tarih.valueOf() - a.data.tarih.valueOf());
-const base = import.meta.env.BASE_URL.replace(/\/$/, '');
-const fmt = new Intl.DateTimeFormat('tr-TR', { day: 'numeric', month: 'long', year: 'numeric' });
+const [first, ...rest] = posts;
+const tags = [...new Set(posts.flatMap((p) => p.data.etiketler))];
 ---
 <Base>
   <section class="hero">
-    <div class="wrap">
-      <h1>Yenilikçi finans üzerine teknik notlar</h1>
-      <p>Sonuç odaklı sözleşmeler, etki bağlantılı finansman, geri ödemeli hibeler ve karma yapılar üzerine yazılar ve güncellemeler.</p>
+    <Motif seed="yenilikci-finans-hero" rings={14} />
+    <div class="wrap hero-in">
+      <p class="eyebrow">Can Atacık</p>
+      <h1>Yenilikçi finans üzerine notlar</h1>
+      <p class="sub">Sonuç odaklı sözleşmeler, etki bağlantılı finansman, geri ödemeli hibeler ve karma yapılar üzerine yazılar ve güncellemeler.</p>
     </div>
   </section>
+
+  {tags.length > 0 && (
+    <section class="topics">
+      <div class="wrap">
+        <span class="topics-label">Konular</span>
+        {tags.map((t) => <a class="tag" href={u(`/etiketler/${slug(t)}/`)}>{t}</a>)}
+      </div>
+    </section>
+  )}
+
   <section class="list">
     <div class="wrap">
-      {posts.map((p) => (
-        <div class="item">
-          <time datetime={p.data.tarih.toISOString()}>{fmt.format(p.data.tarih)}</time>
-          <div>
-            <h2><a href={`${base}/yazilar/${p.id}/`}>{p.data.baslik}</a></h2>
-            <p>{p.data.ozet}</p>
-            <div class="tags">{p.data.etiketler.map((t) => <span class="tag">{t}</span>)}</div>
-          </div>
-        </div>
-      ))}
+      {first && <div class="reveal"><PostCard post={first} featured /></div>}
+      {rest.length > 0 && (
+        <div class="grid">{rest.map((p) => <div class="reveal"><PostCard post={p} /></div>)}</div>
+      )}
     </div>
   </section>
 </Base>

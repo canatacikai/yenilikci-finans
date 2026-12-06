@@ -1,0 +1,21 @@
+---
+import { rng } from '../lib/util';
+interface Props { seed: string; rings?: number; }
+const { seed, rings = 9 } = Astro.props;
+const r = rng(seed);
+const W = 800, H = 400;
+const cx0 = 180 + r() * 440, cy0 = 120 + r() * 160;
+const dx = (r() - 0.5) * 70, dy = (r() - 0.5) * 36;
+const items = Array.from({ length: rings }, (_, i) => ({
+  cx: cx0 + dx * i, cy: cy0 + dy * i, rad: 28 + i * (20 + r() * 12),
+  op: 0.14 + (i / rings) * 0.3,
+  c: i === Math.floor(rings * 0.55) ? '#DCFF96' : i % 3 === 0 ? '#D8E6EB' : '#8aa3b0',
+  w: i === Math.floor(rings * 0.55) ? 2.4 : 1.1,
+}));
+const dots = Array.from({ length: 5 }, () => ({ x: r() * W, y: r() * H, rad: 3 + r() * 5 }));
+---
+<svg viewBox={`0 0 ${W} ${H}`} preserveAspectRatio="xMidYMid slice" aria-hidden="true" class="motif">
+  {items.map((o) => <circle cx={o.cx} cy={o.cy} r={o.rad} fill="none" stroke={o.c} stroke-opacity={o.op + 0.25} stroke-width={o.w} />)}
+  <circle cx={items[items.length - 1].cx} cy={items[items.length - 1].cy} r={items[items.length - 1].rad} fill="#DCFF96" fill-opacity="0.04" />
+  {dots.map((d) => <circle cx={d.x} cy={d.y} r={d.rad} fill="#DCFF96" fill-opacity="0.55" />)}
+</svg>

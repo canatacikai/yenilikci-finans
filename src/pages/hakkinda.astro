@@ -1,13 +1,15 @@
 ---
 import Base from '../layouts/Base.astro';
+import Motif from '../components/Motif.astro';
 ---
 <Base title="Hakkında" description="Can Atacık hakkında.">
+  <section class="hero hero-small">
+    <Motif seed="hakkinda" rings={10} />
+    <div class="wrap hero-in"><p class="eyebrow">Can Atacık</p><h1>Hakkında</h1></div>
+  </section>
   <div class="wrap">
-    <article>
-      <div class="post-head"><h1>Hakkında</h1></div>
-      <div class="prose">
-        <p>Bu sayfa taslaktır. Biyografi metnini onayınızla buraya ekleyeceğim.</p>
-      </div>
-    </article>
+    <div class="prose page-prose">
+      <p>Bu sayfa taslaktır. Biyografi metnini onayınızla buraya ekleyeceğim.</p>
+    </div>
   </div>
 </Base>

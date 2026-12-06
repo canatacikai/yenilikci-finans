@@ -6,7 +6,7 @@ export async function GET(context) {
     .sort((a, b) => b.data.tarih.valueOf() - a.data.tarih.valueOf());
   return rss({
     title: 'Yenilikçi Finans',
-    description: 'Yenilikçi finans üzerine teknik notlar ve güncellemeler.',
+    description: 'Yenilikçi finans üzerine notlar ve güncellemeler.',
     site: context.site,
     items: posts.map((p) => ({
       title: p.data.baslik,
