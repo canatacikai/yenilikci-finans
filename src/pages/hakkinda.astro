@@ -1,15 +1,55 @@
 ---
 import Base from '../layouts/Base.astro';
 import Motif from '../components/Motif.astro';
+import { u } from '../lib/util';
 ---
-<Base title="Hakkında" description="Can Atacık hakkında.">
+<Base title="Hakkında" description="Can Atacık, Alethina Impact'in kurucusu ve yönetici ortağı. Çevresel ve sosyal sonuçlar için yenilikçi finansman yapıları üzerine çalışıyor.">
   <section class="hero hero-small">
     <Motif seed="hakkinda" rings={10} />
     <div class="wrap hero-in"><p class="eyebrow">Can Atacık</p><h1>Hakkında</h1></div>
   </section>
-  <div class="wrap">
-    <div class="prose page-prose">
-      <p>Bu sayfa taslaktır. Biyografi metnini onayınızla buraya ekleyeceğim.</p>
+
+  <div class="wrap about">
+    <aside class="about-side">
+      <img src={u('/gorseller/can-atacik.jpg')} alt="Can Atacık" width="530" height="590" />
+      <div class="about-name">Can Atacık</div>
+      <div class="about-role">Alethina Impact kurucusu ve yönetici ortağı</div>
+      <div class="about-links">
+        <a href="https://www.linkedin.com/in/canatacik" rel="noopener" target="_blank">LinkedIn</a>
+        <a href="https://alethina.com" rel="noopener" target="_blank">Alethina Impact</a>
+      </div>
+    </aside>
+
+    <div class="prose about-text">
+      <p class="about-lead">Can Atacık, çevresel ve sosyal sonuçlar için yenilikçi finansman yapıları üzerine çalışıyor. İstanbul'daki danışmanlık şirketi Alethina Impact'in kurucusu ve yönetici ortağı.</p>
+
+      <h2>Dünya Bankası'ndan yatırım bankacılığına, oradan şirket yönetimine</h2>
+      <p>Kariyerine Dünya Bankası'nda özel sektör geliştirme alanında başladı. Sonra yatırım bankacılığına geçti ve sınır ötesi birleşme ve satın almalar ile ticaret ve proje finansmanı üzerine çalıştı. Daha sonra Türkiye'de bir sanayi grubunda CFO ve yönetim kurulu üyesi oldu.</p>
+      <p>Bu üç alanı içeriden gördüğü için işine iki yönden bakabiliyor. Kamu kurumlarının nasıl karar verdiğini biliyor. Bir finansman yapısının ticari koşullarda nasıl kurulup fiyatlandığını da biliyor.</p>
+
+      <h2>Alethina Impact'te yaptığı iş</h2>
+      <p>Alethina Impact; hükümetler, kalkınma bankaları, bağışçılar, vakıflar, yatırımcılar ve şirketlerle çalışıyor. Önce müşterinin durumuna uyan finansman yapısını belirliyor, sonra işlemin hazırlanması ve tamamlanması için destek veriyor. Kullanılan araçlar arasında sonuç odaklı sözleşmeler, etki bağlantılı finansman, sosyal etki teşvikleri, gelire dayalı finansman, yarı özkaynak (quasi-equity) finansmanı, geri ödemeli hibeler ve karma yapılar var.</p>
+      <p>Vakıflarla yaptığı işin önemli bir bölümü, sermayeyi bir kez harcamak yerine geri dönüştüren yapılarla ilgili. Doğrudan hibe vermekten sosyal yatırımcı ve sonuç finansörü olmaya geçen vakıflara bu yolda destek veriyor. Kamu ekiplerine de süreç odaklı çalışmadan sonuç odaklı çalışmaya geçmeleri için eğitim veriyor.</p>
+
+      <h2>Ülkelerden çalışma örnekleri</h2>
+      <ul class="work">
+        <li><strong>Türkiye</strong> Türkiye'nin ilk sonuç odaklı sözleşmesinin tasarımını ve yapılandırmasını yürüttü. Sözleşme, bilgi teknolojileri alanında gençlerin istihdamına yönelikti. Uygulama sürecinde yatırımcının yerel ortağı olarak performans yönetimini birlikte yürüttü. Şimdi bu modelin yeşil istihdama odaklanan ölçeklendirmesine liderlik ediyor. Sanayi ve Teknoloji Bakanlığı için SEECO programı kapsamında sonuç odaklı finansman stratejileri ve sosyal girişimcilik ekosistemi üzerine bir politika notu hazırladı.</li>
+        <li><strong>Güney Afrika</strong> Hazine Bakanlığı ve eThekwini Belediyesi'ne, ülkenin ilk belediye düzeyindeki sonuç odaklı sözleşmesinin yapılandırılmasında destek verdi.</li>
+        <li><strong>Etiyopya</strong> Dünya Bankası için mikrofinans kuruluşlarına yönelik, sonuç odaklı bir kredi mekanizması tasarladı. Doğrulanmış sonuçlara yapılan ödemelere dayanan, ticari olarak sürdürülebilir bir temiz enerji kredi ürünü geliştirdi. Aynı modelin kentlerdeki kadın girişimcilere uygulanması için paralel bir çalışma da yürüttü.</li>
+        <li><strong>Mısır</strong> Dünya Bankası için, fon yöneticilerinin iklim teknolojisi girişimlerine yarı özkaynak ve etki bağlantılı yapılarla nasıl finansman sağlayabileceğine dair fizibilite çalışmaları hazırladı.</li>
+        <li><strong>Orta Doğu ve Kuzey Afrika</strong> Dünya Bankası'nın bölgede enerji sektöründe çalışan kadınlar için kurduğu RENEW MENA ağına girişimcilik ayağında destek verdi. Mısır, Fas ve Tunus'ta iklim teknolojisinde kadın girişimciliği üzerine bir çalışmaya liderlik etti.</li>
+      </ul>
+
+      <h2>Kurucu ortaklıklar ve görevler</h2>
+      <p>Lizbon merkezli, erken aşamadaki iklim teknolojisi şirketlerine yatırım yapan ImpACTNOW Capital'in kurucu ortaklarından biri. Türkiye'de Etki GSYF'nin de kurucu ortakları arasında yer alıyor. Türkiye Kadın Girişimciler Derneği'nin (KAGİDER) danışma kurulu üyesi.</p>
+
+      <h2>Çıkış noktası</h2>
+      <p>Finansal yapı verili bir şey değil, bir tasarım tercihi. Sektör girişimcilerden ve uygulayıcı kuruluşlardan yenilik bekliyor, ama onları geleneksel sermayeyle destekliyor. Finansmanın da değişmesi gerekiyor. Can Atacık bu konularda sık sık yazıyor ve konuşuyor. Bu sitedeki yazılar da bu çalışmanın bir parçası.</p>
+
+      <h2>Eğitim ve diller</h2>
+      <p>University of Pennsylvania'da uluslararası ilişkiler ve kamu yönetimi alanlarında iki yüksek lisans derecesi var; Wharton'da da ders aldı. Lisansını St. John's College'da felsefe, matematik ve ekonomi okuyarak tamamladı. Oxford Üniversitesi Saïd Business School'da etki finansmanı üzerine, Zürih Üniversitesi'nde karma ve etki bağlantılı finansman üzerine yönetici eğitimi programlarına katıldı. Roots of Impact'te de eğitim aldı. İngilizce ve Türkçe biliyor. Fransızcası orta düzeyde.</p>
+
+      <p class="about-cta"><a class="btn" href="https://www.linkedin.com/in/canatacik" rel="noopener" target="_blank">LinkedIn'de bağlantı kurun</a></p>
     </div>
   </div>
 </Base>
