@@ -20,8 +20,7 @@ a:hover { text-decoration-color: var(--ink); }
 .site-header { background: var(--paper); border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 40; backdrop-filter: blur(6px); }
 .site-header .wrap { display: flex; align-items: center; justify-content: space-between; padding-top: 1rem; padding-bottom: 1rem; gap: 1rem; flex-wrap: wrap; }
 .brand { display: flex; align-items: center; gap: .65rem; text-decoration: none; }
-.mark { width: 1.35rem; height: 1.35rem; border-radius: 50%; border: 2px solid var(--ink); position: relative; flex: none; }
-.mark::after { content: ''; position: absolute; width: .62rem; height: .62rem; border-radius: 50%; background: var(--green); border: 2px solid var(--ink); right: -.42rem; top: -.2rem; }
+.mark { width: 2.4rem; height: auto; flex: none; display: block; }
 .brand-text { font-family: var(--serif); font-size: 1.35rem; letter-spacing: .01em; margin-left: .25rem; }
 nav a { margin-left: 1.6rem; font-size: .8rem; text-decoration: none; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-soft); padding-bottom: .2rem; border-bottom: 2px solid transparent; }
 nav a:hover { color: var(--ink); }
