@@ -12,7 +12,7 @@ export async function GET(context) {
       title: p.data.baslik,
       description: p.data.ozet,
       pubDate: p.data.tarih,
-      link: `/yazilar/${p.id}/`,
+      link: `${import.meta.env.BASE_URL.replace(/\/$/, '')}/yazilar/${p.id}/`,
     })),
     customData: '<language>tr-tr</language>',
   });

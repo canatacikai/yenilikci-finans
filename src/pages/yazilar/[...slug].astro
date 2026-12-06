@@ -7,6 +7,7 @@ export async function getStaticPaths() {
 }
 const { post } = Astro.props;
 const { Content } = await render(post);
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const fmt = new Intl.DateTimeFormat('tr-TR', { day: 'numeric', month: 'long', year: 'numeric' });
 ---
 <Base title={post.data.baslik} description={post.data.ozet} image={post.data.kapak}>
@@ -20,7 +21,7 @@ const fmt = new Intl.DateTimeFormat('tr-TR', { day: 'numeric', month: 'long', ye
       </div>
       {post.data.kapak && (
         <figure class="cover">
-          <img src={post.data.kapak} alt={post.data.kapakAciklama ?? ''} />
+          <img src={base + post.data.kapak} alt={post.data.kapakAciklama ?? ''} />
         </figure>
       )}
       <div class="prose"><Content /></div>

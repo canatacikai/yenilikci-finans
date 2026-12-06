@@ -12,7 +12,7 @@ Bu yazı örnek amaçlıdır. Metin, grafik ve sayılar gerçek bir programa ait
 Grafikler görsel dosyası olarak eklenir. Dosya `public/gorseller/` klasörüne konur ve yazıda aşağıdaki gibi çağrılır. Kaynak satırı her grafikte zorunlu tutulur.
 
 <figure>
-  <img src="/gorseller/ornek-grafik.svg" alt="Tek seferlik hibe ile geri ödemeli yapının on yıllık birikimli sermaye karşılaştırması" />
+  <img src="../../gorseller/ornek-grafik.svg" alt="Tek seferlik hibe ile geri ödemeli yapının on yıllık birikimli sermaye karşılaştırması" />
   <figcaption>Şekil 1. Tek seferlik hibe ile geri ödemeli yapının birikimli etkisi. Örnek veri, yalnızca gösterim amaçlıdır.</figcaption>
 </figure>
 

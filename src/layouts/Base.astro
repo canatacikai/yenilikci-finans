@@ -4,9 +4,11 @@ interface Props { title?: string; description?: string; image?: string; }
 const { title, description = 'Yenilikçi finans üzerine teknik notlar ve güncellemeler.', image } = Astro.props;
 const siteName = 'Yenilikçi Finans';
 const fullTitle = title ? `${title} | ${siteName}` : siteName;
-const path = Astro.url.pathname;
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const u = (p: string) => base + p;
+const path = Astro.url.pathname.slice(base.length) || '/';
 const canonical = new URL(path, Astro.site);
-const ogImage = image ? new URL(image, Astro.site) : null;
+const ogImage = image ? new URL(u(image), Astro.site) : null;
 ---
 <!doctype html>
 <html lang="tr">
@@ -16,7 +18,7 @@ const ogImage = image ? new URL(image, Astro.site) : null;
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
-    <link rel="alternate" type="application/rss+xml" title={siteName} href="/rss.xml" />
+    <link rel="alternate" type="application/rss+xml" title={siteName} href={u("/rss.xml")} />
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:locale" content="tr_TR" />
@@ -25,11 +27,11 @@ const ogImage = image ? new URL(image, Astro.site) : null;
   <body>
     <header class="site-header">
       <div class="wrap">
-        <a class="brand" href="/"><span>Yenilikçi Finans</span></a>
+        <a class="brand" href={u("/")}><span>Yenilikçi Finans</span></a>
         <nav>
-          <a href="/" aria-current={path === '/' ? 'page' : undefined}>Yazılar</a>
-          <a href="/hakkinda/" aria-current={path.startsWith('/hakkinda') ? 'page' : undefined}>Hakkında</a>
-          <a href="/rss.xml">RSS</a>
+          <a href={u("/")} aria-current={path === '/' ? 'page' : undefined}>Yazılar</a>
+          <a href={u("/hakkinda/")} aria-current={path.startsWith('/hakkinda') ? 'page' : undefined}>Hakkında</a>
+          <a href={u("/rss.xml")}>RSS</a>
         </nav>
       </div>
     </header>

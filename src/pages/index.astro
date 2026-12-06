@@ -3,6 +3,7 @@ import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 const posts = (await getCollection('yazilar', ({ data }) => !data.taslak))
   .sort((a, b) => b.data.tarih.valueOf() - a.data.tarih.valueOf());
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const fmt = new Intl.DateTimeFormat('tr-TR', { day: 'numeric', month: 'long', year: 'numeric' });
 ---
 <Base>
@@ -18,7 +19,7 @@ const fmt = new Intl.DateTimeFormat('tr-TR', { day: 'numeric', month: 'long', ye
         <div class="item">
           <time datetime={p.data.tarih.toISOString()}>{fmt.format(p.data.tarih)}</time>
           <div>
-            <h2><a href={`/yazilar/${p.id}/`}>{p.data.baslik}</a></h2>
+            <h2><a href={`${base}/yazilar/${p.id}/`}>{p.data.baslik}</a></h2>
             <p>{p.data.ozet}</p>
             <div class="tags">{p.data.etiketler.map((t) => <span class="tag">{t}</span>)}</div>
           </div>
