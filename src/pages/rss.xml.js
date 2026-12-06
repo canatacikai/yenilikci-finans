@@ -1,0 +1,19 @@
+import rss from '@astrojs/rss';
+import { getCollection } from 'astro:content';
+
+export async function GET(context) {
+  const posts = (await getCollection('yazilar', ({ data }) => !data.taslak))
+    .sort((a, b) => b.data.tarih.valueOf() - a.data.tarih.valueOf());
+  return rss({
+    title: 'Yenilikçi Finans',
+    description: 'Yenilikçi finans üzerine teknik notlar ve güncellemeler.',
+    site: context.site,
+    items: posts.map((p) => ({
+      title: p.data.baslik,
+      description: p.data.ozet,
+      pubDate: p.data.tarih,
+      link: `/yazilar/${p.id}/`,
+    })),
+    customData: '<language>tr-tr</language>',
+  });
+}

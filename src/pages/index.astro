@@ -1,0 +1,29 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+const posts = (await getCollection('yazilar', ({ data }) => !data.taslak))
+  .sort((a, b) => b.data.tarih.valueOf() - a.data.tarih.valueOf());
+const fmt = new Intl.DateTimeFormat('tr-TR', { day: 'numeric', month: 'long', year: 'numeric' });
+---
+<Base>
+  <section class="hero">
+    <div class="wrap">
+      <h1>Yenilikçi finans üzerine teknik notlar</h1>
+      <p>Sonuç odaklı sözleşmeler, etki bağlantılı finansman, geri ödemeli hibeler ve karma yapılar üzerine yazılar ve güncellemeler.</p>
+    </div>
+  </section>
+  <section class="list">
+    <div class="wrap">
+      {posts.map((p) => (
+        <div class="item">
+          <time datetime={p.data.tarih.toISOString()}>{fmt.format(p.data.tarih)}</time>
+          <div>
+            <h2><a href={`/yazilar/${p.id}/`}>{p.data.baslik}</a></h2>
+            <p>{p.data.ozet}</p>
+            <div class="tags">{p.data.etiketler.map((t) => <span class="tag">{t}</span>)}</div>
+          </div>
+        </div>
+      ))}
+    </div>
+  </section>
+</Base>

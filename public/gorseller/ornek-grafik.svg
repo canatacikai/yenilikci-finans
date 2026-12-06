@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" font-family="system-ui,Segoe UI,Calibri,sans-serif">
+<rect width="900" height="460" fill="#ffffff"/>
+<text x="70" y="30" font-size="18" fill="#133144" font-family="Georgia,serif">Birikimli yararlanıcıya ulaşan sermaye (örnek veri)</text>
+<line x1="70" x2="870" y1="390.0" y2="390.0" stroke="#dde5e2"/><text x="60" y="394.0" font-size="12" text-anchor="end" fill="#4a6272">0</text>
+<line x1="70" x2="870" y1="298.2" y2="298.2" stroke="#dde5e2"/><text x="60" y="302.2" font-size="12" text-anchor="end" fill="#4a6272">200</text>
+<line x1="70" x2="870" y1="206.4" y2="206.4" stroke="#dde5e2"/><text x="60" y="210.4" font-size="12" text-anchor="end" fill="#4a6272">400</text>
+<line x1="70" x2="870" y1="114.6" y2="114.6" stroke="#dde5e2"/><text x="60" y="118.6" font-size="12" text-anchor="end" fill="#4a6272">600</text>
+<text x="70.0" y="412" font-size="12" text-anchor="middle" fill="#4a6272">0</text>
+<text x="150.0" y="412" font-size="12" text-anchor="middle" fill="#4a6272">1</text>
+<text x="230.0" y="412" font-size="12" text-anchor="middle" fill="#4a6272">2</text>
+<text x="310.0" y="412" font-size="12" text-anchor="middle" fill="#4a6272">3</text>
+<text x="390.0" y="412" font-size="12" text-anchor="middle" fill="#4a6272">4</text>
+<text x="470.0" y="412" font-size="12" text-anchor="middle" fill="#4a6272">5</text>
+<text x="550.0" y="412" font-size="12" text-anchor="middle" fill="#4a6272">6</text>
+<text x="630.0" y="412" font-size="12" text-anchor="middle" fill="#4a6272">7</text>
+<text x="710.0" y="412" font-size="12" text-anchor="middle" fill="#4a6272">8</text>
+<text x="790.0" y="412" font-size="12" text-anchor="middle" fill="#4a6272">9</text>
+<text x="870.0" y="412" font-size="12" text-anchor="middle" fill="#4a6272">10</text>
+<text x="470.0" y="438" font-size="12" text-anchor="middle" fill="#4a6272">Yıl</text>
+<path d="M70.0,344.1 L150.0,344.1 L230.0,344.1 L310.0,344.1 L390.0,344.1 L470.0,344.1 L550.0,344.1 L630.0,344.1 L710.0,344.1 L790.0,344.1 L870.0,344.1" fill="none" stroke="#8aa3b0" stroke-width="2.5" stroke-dasharray="6 5"/>
+<path d="M70.0,344.1 L150.0,305.1 L230.0,270.0 L310.0,238.4 L390.0,209.9 L470.0,184.3 L550.0,161.3 L630.0,140.6 L710.0,121.9 L790.0,105.1 L870.0,90.0" fill="none" stroke="#133144" stroke-width="3"/>
+<text x="864.0" y="334.1" font-size="13" text-anchor="end" fill="#4a6272">Tek seferlik hibe</text>
+<text x="864.0" y="80.0" font-size="13" text-anchor="end" fill="#133144" font-weight="600">Geri ödemeli yapı</text>
+<text x="70" y="452" font-size="11" fill="#4a6272">Kaynak: Yazarın varsayımsal hesabı; yalnızca gösterim amaçlıdır. Gerçek bir programa ait veri değildir.</text>
+</svg>
