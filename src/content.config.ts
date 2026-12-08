@@ -10,6 +10,7 @@ const yazilar = defineCollection({
     etiketler: z.array(z.string()).default([]),
     kapak: z.string().optional(),
     kapakAciklama: z.string().optional(),
+    kapakKaynak: z.string().optional(),
     taslak: z.boolean().default(false),
   }),
 });

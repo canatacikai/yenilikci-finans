@@ -1,0 +1,105 @@
+---
+baslik: "İslami finans için beklenmedik bir fırsat: USAID'in bıraktığı boşluk"
+ozet: "Kalkınma finansmanında açılan boşluk, İslami finans için yeni bir rol ve fırsat yaratıyor. Bu iki taraf için de iyi bir gelişme."
+tarih: 2026-12-08
+etiketler: ["İslami finans", "Zekât", "Sonuç temelli sözleşme"]
+kapak: "/gorseller/kapak-islami-finans.jpg"
+kapakAciklama: "İstanbul'da bir Osmanlı camisinin süslemeli iç kubbesi"
+kapakKaynak: "Fotoğraf: Abdullah Öğük, Unsplash"
+---
+
+Dinlere uygun yatırım anlayışı sermaye piyasalarında yer buluyor. Hristiyanlık, Yahudilik ve İslam gibi geleneklerin hepsi yatırım stratejilerini etik öğretileriyle hizalıyor. Adalet, emanet bilinci ve merhamet ortak değerler. Bunların içinde İslami finans, en büyük ve en hızlı büyüyen sistem olarak öne çıkıyor. Bugün büyüklüğü 4,5 trilyon ABD doları ve 2026'ya kadar 6 trilyona yaklaşması bekleniyor. Sistem adalet, risk paylaşımı ve etik yatırım ilkelerine dayanıyor. Para; alkol, kumar ve silah gibi zararlı sektörlere gitmiyor. Zekât, yani zorunlu bağış, bu sistemin merkezinde duruyor. Dünyada Müslümanlar her yıl, hangi rapora bakıldığına göre 200 milyar ile 1 trilyon ABD doları arasında bağış yapıyor (UNDP, 2017). Bu tutar büyük, büyüyor ve her yıl tekrar ediyor. Karşılaştırma için: USAID'in yıllık bütçesi yaklaşık 50 milyar ABD dolarıydı.
+
+Aynı zamanda kalkınma finansmanında büyük bir değişim yaşanıyor. En büyük yardım kuruluşlarından USAID fiilen devre dışı kaldı. Avrupa hükümetleri uluslararası yardım bütçelerini iç savunma ve güvenlik önceliklerine kaydırıyor. USAID'in kapanmasıyla oluşan boşluğu dolduramayacaklarını açıkça söylediler. Sağlık, eğitim ve yoksulluğun azaltılması gibi alanlarda ciddi bir finansman açığı doğdu. Zekât ve sadaka gibi İslami hayır kaynakları bu boşluğu doldurmada rol alabilir. Bunu yalnızca değer temelli bir alternatif olarak değil, en acil kalkınma hedeflerinin yolda kalmaması için gerekli bir parça olarak yapabilirler.
+
+Bunun için İslami finansın uyum odaklı yaklaşımdan amaç odaklı yaklaşıma geçmesi gerekiyor. Bugün İslami finansın büyük bölümü hâlâ negatif taramaya dayanıyor: faizden kaçınıyor muyuz, haram sektörlerden uzak duruyor muyuz? Bunlar önemli. Ancak İslami finansın amacı bundan geniş. Kur'an ve hadislerde servetin bir emanet olduğu, başkalarının, özellikle yoksulların ve korunmasızların yararına kullanılması gerektiği tekrar tekrar vurgulanıyor (Âl-i İmrân 3:92; Nûr 24:56; Dârakutnî'deki hadis).
+
+Kötüden kaçınmanın ötesine geçebilsek? İslami finans, özellikle zekât ve sadaka, daha adil ve sürdürülebilir bir dünyayı etkin biçimde inşa edebilse?
+
+## Etki yatırımcılığı eksik halka olabilir mi?
+
+Etki yatırımcılığı ile İslami finansın ortak yanı çok. İkisi de etik ilkelere ve toplumsal faydaya önem veriyor. Fark şurada: İslami finans çoğunlukla neyin yapılmaması gerektiğine (negatif tarama) odaklanırken, etki yatırımcılığı olumlu sonuçlar yaratmak için neler yapılabileceğine bakıyor. İslami hayırseverliğin de bu bakış açısından yararlanabileceğini düşünüyorum. UNDP'nin "I for Impact" raporu (2017) bunu açık biçimde söylüyor: İslami finans, Birleşmiş Milletler Sürdürülebilir Kalkınma Hedefleri'nin önemli bir itici gücü olabilir, ama bunun için daha proaktif olması ve sonuçlara odaklanması gerekir.
+
+## Zekâtta fırsat: yardımın ötesine geçmek
+
+Bugün zekât ve sadakanın çoğu kısa vadeli ihtiyaçlara gidiyor: gıda, giyecek, bazen tıbbi yardım. Zekâtın yaklaşık yüzde 50'sinin bireylerden bireylere verildiği tahmin ediliyor. Bunlar özellikle kriz dönemlerinde vazgeçilmez. Ancak bu kaynağın bir kısmı daha uzun vadeli kalkınmayı da destekleyebilir. Zekât; beceri eğitimine, sosyal konuta veya mikro girişimlere kaynak sağlayabilir. Etki yatırımcılığının araçları burada devreye giriyor: etki ölçümü ve yönetimi (IMM), sonuç odaklı düşünme ve BM SKH Etki Standartları gibi yaygın kullanılan çerçeveler. Bu araçlar İslami hayır kuruluşlarının ve bireysel bağışçıların yalnızca ne kadar verdiklerini değil, bunun ne fark yarattığını da izlemesine yardımcı olur. Odak girdilerden sonuçlara kayar.
+
+Zekât şu şekillerde de kullanılabilir:
+
+- Çocuk beslenmesi veya okula devam gibi etki göstergelerine bağlı, çok yoksul ailelere yönelik nakit transfer programları.
+- Genç ve kadın girişimcileri destekleyen mikro girişim hibeleri.
+- Uzun vadeli istikrarı engelleyen, etik açıdan sorunsuz ve kısa vadeli borçların hafifletilmesi.
+- Yerinden edilmiş ve hizmetlere erişemeyen topluluklar için ruh sağlığı ve travma hizmetleri.
+
+Bu modeller zekâtı iyi hissettiren bir işlemden çıkarıp kalıcı dönüşüm aracına çevirir.
+
+Bu fırsatlar kurumsal yatırımcılarla iş birliği yoluyla da genişletilebilir. İslami vakıflar, emeklilik fonları ve egemen servet fonları uzun vadeli sermaye ile çalışır ve zekâtın kısa vadeli yapısını tamamlayabilir. Karma finansman, sonuç temelli ortaklıklar ve ölçeklenebilir yatırım platformları bunun yollarıdır. Böylece bireysel zekât verenler ve kurumsal zekât platformları daha fazla etki, şeffaflık ve kalkınma hedefleriyle uyum elde edebilir.
+
+## Karma finansman neden daha önemli ve zekât bunun neresinde
+
+Yumuşak koşullu finansmanın azaldığı bir ortamda karma finansman kalkınma için daha önemli bir araç hâline geldi. Zekât veya sadaka gibi imtiyazlı kaynaklar ticari yatırımla birleştirilir ve aksi hâlde fazla riskli görülecek projeler desteklenir. Hayır payı daha fazla risk üstlenir, bu da özel yatırımcıya girmek için güven verir.
+
+Zekât bir kameri yıl içinde dağıtılmak zorunda olduğundan, bu yapılarda ilk zarar üstlenen veya katalitik sermaye olarak kullanılmaya uygundur. Sabırlı ve uzun vadeli sermaye yöneten kurumsal yatırımcılar, zekâtın riski azalttığı girişimlere ortak yatırımcı olarak katılabilir. Örnekler:
+
+- Eğitim veya sağlık odaklı etki fonlarında alt dilim (junior) sermaye sağlayan havuzlanmış zekât fonları.
+- Üst dilimleri (senior) sağlayan İslam Kalkınma Bankası, egemen fonlar veya emeklilik fonları.
+- Ölçeklenmeyi desteklemek için garanti veya ortak yatırım sunan vakıflar.
+
+Ayrıca görev esasına göre sermaye katmanlaması uygulanabilir: zekât fonları acil hizmetleri, vakıflar (waqf) uzun vadeli varlıkları, kurumsal yatırımcılar ise yenilikleri ve sistem değişimini finanse eder. Bu yaklaşım bağışçıların, hayır kuruluşlarının ve kurumsal yatırımcıların hepsinin hukuki ve etik sınırları içinde kalarak ortak bir etki yaratmasını sağlar.
+
+## Sonuç temelli sözleşmeler: zekât için yeni imkânlar
+
+Sonuç temelli sözleşmeler (eskiden sosyal etki tahvili olarak anılıyordu), hizmet sağlayıcıları özel sermaye ile finanse eder ve ödemeler yalnızca sonuçlara ulaşıldığında yapılır. Yatırımcılar, hizmet sağlayıcılar ve sonuç finansörleri (sonuca ödeme yapanlar) bir araya gelerek ölçülebilir toplumsal etki sağlar.
+
+Sonuç finansmanı, üzerinde anlaşılan sonuçlar başarıyla gerçekleştikten sonra uygulayıcı kuruluşlara ödenen sermaye kısmıdır. Okula devamın artması, sağlık sonuçlarının iyileşmesi veya yeniden suç işleme oranlarının düşmesi buna örnek olabilir. Odağı faaliyetlerden sonuçlara taşır.
+
+Zekât ve sadaka bu sonuç finansmanı rolü için çok uygun adaylardır. Finansal getiri beklemedikleri için esnek ve misyonla uyumlu sermaye sağlar, yenilikçiliği teşvik eder ve kaynakların yalnızca sonuç alındığında harcanmasını güvence altına alırlar. Kurumlar da bireyler de zekât verenler için bu model şunları sağlar:
+
+- Daha yüksek hesap verebilirlik: Fon, yalnızca sonuçlar doğrulandığında ödenir.
+- Daha derin etki: Uzman gözetimi ve sonuç göstergeleriyle girişimler gerçek ve sürdürülebilir değişim yaratacak şekilde tasarlanır.
+- Verimlilik: Deneyimli yatırımcılar ve sözleşme koordinatörleri (sosyal yatırım fonları veya kamu-özel ortaklığı birimleri gibi) daha iyi koordinasyon ve risk yönetimi sağlar.
+
+Kurumsal yatırımcıların burada önemli bir rolü var. Eğitim, sağlık veya istihdam programlarını önceden finanse edebilirler. Başarı doğrulandığında zekât fonları bu yatırımcılara geri ödeme yapar. Sonuç temelli sözleşmeler, zekât koşullarına uyumu koruyarak sonuç odaklı programları ölçeklendirmek için uygulanabilir bir model sunar.
+
+## Sahadan örnekler
+
+- Birleşik Krallık'ta sonuç temelli sözleşmeler evsizliği azaltmak için kullanıldı. Özel yatırımcılar programları baştan finanse etti ve geri ödeme yalnızca insanlar kalıcı olarak barındırıldığında yapıldı.
+- Hindistan'da bir sonuç sözleşmesi kız çocuklarının eğitimini finanse etti. Dezavantajlı öğrencilerin öğrenme çıktılarında yüzde 52'lik bir iyileşme sağlandı.
+- Uganda'da bir sonuç sözleşmesi 12.000'den fazla çocuğun erken çocukluk eğitimini iyileştirdi. Ödemeler doğrulanmış öğrenme kazanımlarına bağlıydı.
+
+Zekât kurumları ve bireysel bağışçılar bu tür mekanizmalara katılarak cömertliklerinin gerçek ve kalıcı bir değişim yaratmasını sağlayabilir, kurumsal ortaklıkların titizliğinden ve erişiminden de yararlanabilir.
+
+## Gelir bazlı finansman: girişim sermayesine İslami değerlerle uyumlu bir alternatif
+
+Gelir bazlı finansman (RBF) farklı bir yol sunar. Yatırımcı, önceden belirlenmiş bir getiri tutarına ulaşılana kadar işletme gelirinin küçük bir yüzdesi ile geri ödenir. Esnektir, kurucu dostudur ve İslami ilkelerle yakından örtüşür.
+
+RBF, kâr paylaşımına dayanan mudârebe ve müşâreke gibi İslami sözleşmelerle birçok ortak özellik taşır. Faiz yoktur, zorunlu çıkış yoktur, ortaklık payında seyrelme yoktur. Sömürücü bir finansman biçimi değildir. İyilik yapmayı amaçlayan girişimciler ve onları desteklemek isteyen yatırımcılar için iki tarafın da kazandığı bir yapıdır.
+
+İslami finans kurumları RBF'yi daha geniş biçimde benimserse, iyilik hedefleyen girişimlerin büyümesine yardımcı olurken etik ve riske göre ayarlanmış getiri de elde edebilirler. ABD veya AB'ye taşınan, orada daha iyi finansman koşulları bulacağını sanan erken aşama etki şirketlerini kendilerine çekebilirler. Bu şirketlerin çoğu Silikon Vadisi beklentilerine uymadığı için ya vazgeçer ya da eli boş geri döner. Güçlü İslami finans kurumlarına sahip ülkeler, bu şirketlere yapılandırılmış çıkış içeren, hisse senedine alternatif finansman sunarak yenilik ve etki için öncü bir merkez hâline gelebilir.
+
+## Öğrenilecek bazı gerçek başarılar
+
+- BMMYK (UNHCR) Mülteci Zekât Fonu 192 milyon ABD dolarından fazla kaynak topladı ve 6 milyondan fazla kişiye destek sağladı. Şeffaf raporlama büyük fark yarattı.
+- Sudan ve Bangladeş gibi ülkelerde İslami mikrofinans projeleri, mudârebe ve karz-ı hasen yapılarıyla küçük girişimcileri güçlendirdi. Geri ödeme oranları yüzde 90'ın üzerinde.
+
+## Sırada ne var
+
+1. Zekât ve sadakanın yalnızca ne kadarının dağıtıldığını saymak yerine etkisini ölçecek ve yönetecek sistemler geliştirmek.
+2. İslami hayır fonlarının karma finansman ve sonuç temelli modellerde kullanılmasına imkân tanıyan hukuki ve politika reformları yapmak.
+3. Kurumları, bağışçıları ve âlimleri modern araçların İslami değerleri nasıl destekleyebileceği konusunda bilgilendirmek.
+4. İslami finans profesyonelleri, etki yatırımcıları ve kalkınma uzmanları arasında iş birliği platformları oluşturmak.
+5. Bireysel zekât ve sadaka verenleri gerçek zamanlı şeffaflık, etki verisi ve kişiselleştirilmiş bağış seçenekleri sunan teknolojik araçlarla güçlendirmek.
+
+## Yeni bir dönem için çağrı
+
+Modern etki yatırımcılığı uygulamalarının İslami hayırseverlikle buluşması bir fırsatın ötesinde, acil bir gereklilik. USAID ve Avrupa yardım programları gibi küresel kalkınma finansmanının geleneksel dayanakları küçülürken veya öncelik değiştirirken, dünya yoksulluğu azaltma, sağlık, eğitim ve çevresel sürdürülebilirlikte önemli bir ivme kaybetme riski taşıyor. Bu, İslami finans ve hayırseverliğin doldurmaya en uygun konumda olduğu açık bir boşluk.
+
+Dini ilkelerle yönlendirilen ve Müslüman toplumun ortak bağlılığıyla beslenen zekât ve sadaka, gerçek dünyada değişim yaratan dönüştürücü araçlara dönüşebilir. Bunun için tepkisel ve kısa vadeli yardım araçlarından, sürdürülebilir kalkınmanın proaktif araçlarına evrilmeleri gerekir. Sonuç temelli sözleşmeler, karma finansman modelleri ve sıkı etki ölçüm çerçeveleri gibi etki yatırımcılığının denenmiş stratejileri entegre edildiğinde, İslami bağışlar daha odaklı, şeffaf ve verimli kullanılabilir. Bu araçlar hesap verebilirliği güçlendirir ve inanç adına verilen her dinar ve doların en yüksek faydayı sağlamasına yardımcı olur.
+
+İslami finansın rolünü yeniden düşünmenin zamanı gelmiş olabilir: yalnızca geleneksel sistemlere etik bir alternatif olarak değil, gerçekte olması gerektiği gibi küresel iyilik için bir itici güç olarak. Amaçla yön alıp yeniliği ve etki yatırımcılığının modern araçlarını benimseyen İslami hayır kuruluşları, finans kurumları ve bireysel bağışçılar daha adil, sürdürülebilir ve eşitlikçi bir gelecek için katkı sağlayabilir.
+
+İslam dünyasının bu fırsatı değerlendirme şansı var: yalnızca İslami hayırseverlik mirasını korumak ve geliştirmek için değil, çağımızın sorunlarına cevap vermek ve uluslararası kalkınmanın vazgeçilmez ortağı olarak merkezde yer almak için.
+
+---
+
+*Bu yazı, Alethina Impact web sitesinde yayımlanan İngilizce orijinalinden Türkçeye uyarlanmıştır.*

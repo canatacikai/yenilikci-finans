@@ -52,6 +52,7 @@ nav a[aria-current] { color: var(--ink); border-bottom-color: var(--green); }
 .card { background: #fff; border: 1px solid var(--line); border-radius: 4px; overflow: hidden; display: flex; flex-direction: column; height: 100%; transition: transform .2s, box-shadow .2s, border-color .2s; }
 .card:hover { transform: translateY(-3px); box-shadow: 0 14px 30px -18px rgba(19,49,68,.45); border-color: #c4d3d0; }
 .card-art { position: relative; display: block; height: 130px; background: var(--ink); border-bottom: 3px solid var(--green); }
+.card-art img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .card-body { padding: 1.4rem 1.5rem 1.6rem; display: flex; flex-direction: column; gap: .55rem; flex: 1; }
 .card h2 { font-family: var(--serif); font-weight: 400; font-size: 1.4rem; line-height: 1.28; margin: 0; }
 .card h2 a { text-decoration: none; }
@@ -80,6 +81,7 @@ nav a[aria-current] { color: var(--ink); border-bottom-color: var(--green); }
 article.post { padding-bottom: 4rem; }
 .cover { max-width: 900px; margin: 2.4rem auto 0; }
 .cover img { width: 100%; height: auto; display: block; }
+.cover figcaption { font-size: .8rem; color: var(--ink-soft); margin-top: .5rem; }
 
 /* prose */
 .prose { max-width: var(--measure); margin: 3rem auto 0; }

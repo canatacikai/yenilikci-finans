@@ -24,7 +24,7 @@ const mins = readingTime(post.body ?? '');
     </header>
     <div class="wrap">
       {post.data.kapak && (
-        <figure class="cover"><img src={base + post.data.kapak} alt={post.data.kapakAciklama ?? ''} /></figure>
+        <figure class="cover"><img src={base + post.data.kapak} alt={post.data.kapakAciklama ?? ''} />{post.data.kapakKaynak && <figcaption>{post.data.kapakKaynak}</figcaption>}</figure>
       )}
       <div class="prose"><Content /></div>
       <div class="post-end"><a href={u('/')}>← Tüm yazılar</a></div>

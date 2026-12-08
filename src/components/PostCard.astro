@@ -1,12 +1,12 @@
 ---
 import Motif from './Motif.astro';
-import { u, fmtDate, readingTime, slug } from '../lib/util';
+import { base, u, fmtDate, readingTime, slug } from '../lib/util';
 interface Props { post: any; featured?: boolean; }
 const { post, featured = false } = Astro.props;
 const mins = readingTime(post.body ?? '');
 ---
 <article class={`card ${featured ? 'card-featured' : ''}`}>
-  <a class="card-art" href={u(`/yazilar/${post.id}/`)} tabindex="-1" aria-hidden="true"><Motif seed={post.id} rings={featured ? 11 : 8} /></a>
+  <a class="card-art" href={u(`/yazilar/${post.id}/`)} tabindex="-1" aria-hidden="true">{post.data.kapak ? <img src={base + post.data.kapak} alt="" loading="lazy" /> : <Motif seed={post.id} rings={featured ? 11 : 8} />}</a>
   <div class="card-body">
     <div class="meta"><time datetime={post.data.tarih.toISOString()}>{fmtDate(post.data.tarih)}</time><span>·</span><span>{mins} dk okuma</span></div>
     <h2><a href={u(`/yazilar/${post.id}/`)}>{post.data.baslik}</a></h2>
