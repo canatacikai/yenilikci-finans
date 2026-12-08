@@ -4,8 +4,8 @@ ozet: "Kalkınma finansmanında açılan boşluk, İslami finans için yeni bir 
 tarih: 2026-12-08
 etiketler: ["İslami finans", "Zekât", "Sonuç temelli sözleşme"]
 kapak: "/gorseller/kapak-islami-finans.jpg"
-kapakAciklama: "İstanbul'da bir Osmanlı camisinin süslemeli iç kubbesi"
-kapakKaynak: "Fotoğraf: Abdullah Öğük, Unsplash"
+kapakAciklama: "Süleymaniye Camii kubbesi, İstanbul"
+kapakKaynak: "Fotoğraf: Alvesgaspar, Wikimedia Commons, CC BY-SA 4.0"
 ---
 
 Dinlere uygun yatırım anlayışı sermaye piyasalarında yer buluyor. Hristiyanlık, Yahudilik ve İslam gibi geleneklerin hepsi yatırım stratejilerini etik öğretileriyle hizalıyor. Adalet, emanet bilinci ve merhamet ortak değerler. Bunların içinde İslami finans, en büyük ve en hızlı büyüyen sistem olarak öne çıkıyor. Bugün büyüklüğü 4,5 trilyon ABD doları ve 2026'ya kadar 6 trilyona yaklaşması bekleniyor. Sistem adalet, risk paylaşımı ve etik yatırım ilkelerine dayanıyor. Para; alkol, kumar ve silah gibi zararlı sektörlere gitmiyor. Zekât, yani zorunlu bağış, bu sistemin merkezinde duruyor. Dünyada Müslümanlar her yıl, hangi rapora bakıldığına göre 200 milyar ile 1 trilyon ABD doları arasında bağış yapıyor (UNDP, 2017). Bu tutar büyük, büyüyor ve her yıl tekrar ediyor. Karşılaştırma için: USAID'in yıllık bütçesi yaklaşık 50 milyar ABD dolarıydı.

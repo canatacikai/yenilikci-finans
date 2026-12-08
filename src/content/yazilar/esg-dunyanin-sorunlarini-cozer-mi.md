@@ -4,8 +4,8 @@ ozet: "Şirketler asıl faaliyet alanlarının dışında da değer yaratmaktan 
 tarih: 2026-12-08
 etiketler: ["ESG", "Etki yatırımcılığı"]
 kapak: "/gorseller/kapak-esg.jpg"
-kapakAciklama: "Yeşil tepelerin üzerinde sıralanan rüzgâr türbinleri"
-kapakKaynak: "Fotoğraf: Spencer DeMera, Unsplash"
+kapakAciklama: "Ascension Adası'nda rüzgar türbinleri"
+kapakKaynak: "Fotoğraf: ABD Hava Kuvvetleri, Lance Chung, Wikimedia Commons, kamu malı"
 ---
 
 Bu soruyu bir yönetim ekibi bana sordu. Genel düşüncelerimi bu kısa yazıda paylaşmak istiyorum.

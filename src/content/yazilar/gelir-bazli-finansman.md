@@ -4,8 +4,8 @@ ozet: "Girişim sermayesi girişimlerin ve yatırımcıların yalnızca küçük
 tarih: 2026-12-08
 etiketler: ["Gelir bazlı finansman", "Girişim sermayesi"]
 kapak: "/gorseller/kapak-gelir-bazli.jpg"
-kapakAciklama: "Koyu toprakta büyüyen genç fideler"
-kapakKaynak: "Fotoğraf: Francesco Gallarotti, Unsplash"
+kapakAciklama: "Tepsideki fidanlar"
+kapakKaynak: "Fotoğraf: Dr. Chinchu C., Wikimedia Commons, CC BY-SA 3.0"
 ---
 
 Luni Libes'in "The Next Step for Investors: Revenue-based Financing" adlı kısa ama göz açıcı kitabı bu soruyu soruyor. Deneyimli bir girişimci ve yatırımcı olan Libes, girişim sermayesi (VC) sektörüne eleştirel bakıyor ve sektörün girişimlerin ve yatırımcıların ancak küçük bir bölümüne hizmet edecek biçimde kurgulandığını, geri kalanı kaynaksız bıraktığını gösteriyor. Bu durum Türkiye dahil çoğu gelişmekte olan piyasada ABD'dekinden de belirgin. Kitap sorunları ortaya koyuyor ve pratik alternatifler öneriyor. Bunların içinde en çok savunduğumuz yöntem gelir bazlı finansman.
