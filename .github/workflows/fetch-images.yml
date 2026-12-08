@@ -1,0 +1,20 @@
+name: Fetch alternative images
+on:
+  push:
+    paths: ['.github/workflows/fetch-images.yml', '.github/scripts/commons.py']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 .github/scripts/commons.py 2>&1 | tee alt.log || true
+      - run: |
+          git config user.name "github-actions"
+          git config user.email "actions@users.noreply.github.com"
+          mkdir -p alt; mv alt.log alt/ || true
+          git add alt
+          git commit -m "Alternatif görsel adayları" || echo nothing
+          git pull --rebase -q origin main && git push
