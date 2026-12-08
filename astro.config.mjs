@@ -1,9 +1,9 @@
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 
-// Update `site` once the domain is final.
+// Primary domain: yenilikcifinans.org (yenilikcifinans.com redirects here).
 export default defineConfig({
-  site: process.env.SITE ?? 'https://yenilikcifinans.com',
+  site: process.env.SITE ?? 'https://yenilikcifinans.org',
   base: process.env.BASE ?? '/',
   integrations: [sitemap()],
   markdown: { shikiConfig: { theme: 'github-light' } },

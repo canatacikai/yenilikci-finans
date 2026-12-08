@@ -22,8 +22,8 @@ jobs:
       - run: npm ci
       - run: npm run build
         env:
-          SITE: https://canatacikai.github.io
-          BASE: /yenilikci-finans
+          SITE: https://yenilikcifinans.org
+          BASE: /
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
