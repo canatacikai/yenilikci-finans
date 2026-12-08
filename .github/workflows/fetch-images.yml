@@ -1,7 +1,7 @@
 name: Fetch cover images
 on:
   push:
-    paths: ['.github/workflows/fetch-images.yml']
+    paths: ['.github/workflows/fetch-images.yml', '.github/scripts/commons.py']
   workflow_dispatch:
 permissions:
   contents: write
@@ -10,35 +10,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Download and resize
-        run: |
-          mkdir -p public/gorseller
-          UA="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/124 Safari/537.36"
-          get() { # id name
-            {
-              echo "== $1"
-              code=$(curl -sSL -A "$UA" -o /tmp/$2.src -w "%{http_code}" "https://unsplash.com/photos/$1/download?force=true&w=1600")
-              echo "download http $code"
-              if ! file /tmp/$2.src | grep -qi image; then
-                curl -sSL -A "$UA" "https://unsplash.com/photos/$1" -o /tmp/$2.html; echo "page $(wc -c < /tmp/$2.html) bytes"
-                url=$(grep -o 'https://images.unsplash.com/photo-[^"?]*' /tmp/$2.html | head -1)
-                echo "cdn=$url"
-                [ -n "$url" ] && curl -sSL -A "$UA" -o /tmp/$2.src "$url?w=1600&q=80&fm=jpg"
-              fi
-              file /tmp/$2.src
-              convert /tmp/$2.src -auto-orient -resize '1600x>' -strip -quality 82 public/gorseller/$2.jpg && echo converted
-            } >> public/gorseller/fetch.log 2>&1 || true
-          }
-          get ruQHpukrN7c kapak-gelir-bazli
-          get HwXCEeuhmQU kapak-borc-ve-hisse
-          get JcXatqdUsF4 kapak-islami-finans
-          get JVSAtX9QbSY kapak-geri-alinabilir-hisse
-          get gVovw4ZUd5c kapak-esg
-          ls -la public/gorseller >> public/gorseller/fetch.log
-      - name: Commit
-        run: |
+      - run: python3 .github/scripts/commons.py 2>&1 | tee candidates.log || true
+      - run: |
           git config user.name "github-actions"
           git config user.email "actions@users.noreply.github.com"
-          git add public/gorseller
-          git commit -m "Kapak görselleri (Unsplash, ücretsiz lisans)" || echo "nothing"
-          git push
+          mkdir -p candidates; mv candidates.log candidates/ || true
+          git add candidates
+          git commit -m "Görsel adayları (Wikimedia Commons)" || echo nothing
+          git pull --rebase -q origin main && git push
