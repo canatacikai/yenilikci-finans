@@ -16,7 +16,7 @@ const mins = readingTime(post.body ?? '');
     <header class="post-hero">
       <Motif seed={post.id} rings={12} />
       <div class="wrap post-hero-in">
-        <div class="meta light"><time datetime={post.data.tarih.toISOString()}>{fmtDate(post.data.tarih)}</time><span>·</span><span>{mins} dk okuma</span></div>
+        <div class="meta light"><span>{mins} dk okuma</span></div>
         <h1>{post.data.baslik}</h1>
         <p class="lede">{post.data.ozet}</p>
         <div class="tags">{post.data.etiketler.map((t) => <a class="tag tag-light" href={u(`/etiketler/${slug(t)}/`)}>{t}</a>)}</div>
