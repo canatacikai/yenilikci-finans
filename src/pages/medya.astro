@@ -1,0 +1,53 @@
+---
+import Base from '../layouts/Base.astro';
+import Motif from '../components/Motif.astro';
+
+const videolar = [
+  { id: '3fHxS475NWg', baslik: 'Felsefeciden Finansçı Olursa', kaynak: 'Harvard Business Review Türkiye, Limbo programı' },
+  { id: 'V4-xiz_-PzY', baslik: 'Impact Unlocked', kaynak: 'DotsHub, İlkay Demirdağ ile' },
+];
+const podcastler = [
+  {
+    spotify: '6M9r7zO6MhP2EwWqbQA7Pq',
+    apple: 'https://podcasts.apple.com/tr/podcast/ger%C3%A7ek-etki-yat%C4%B1r%C4%B1m%C4%B1-ile-d%C3%BCnyay%C4%B1-nas%C4%B1l-onarabiliriz/id1646663622?i=1000660003511',
+    baslik: 'Gerçek etki yatırımı ile dünyayı nasıl onarabiliriz?',
+    kaynak: 'Onarım Atölyesi',
+  },
+  {
+    spotify: '0v72CF18GX5L1jO9FlYKQr',
+    apple: 'https://podcasts.apple.com/tr/podcast/etki-yat%C4%B1r%C4%B1m%C4%B1-gidi%C5%9Fat%C4%B1-de%C4%9Fi%C5%9Ftirebilir-mi-konuk-can-atac%C4%B1k/id1544751422?i=1000579681482',
+    baslik: 'Etki yatırımı gidişatı değiştirebilir mi?',
+    kaynak: 'Esmiyor',
+  },
+];
+---
+<Base title="Medya" description="Can Atacık'ın konuk olduğu podcast bölümleri ve video programlar.">
+  <section class="hero hero-small">
+    <Motif seed="medya" rings={10} />
+    <div class="wrap hero-in"><p class="eyebrow">Dinle ve izle</p><h1>Medya</h1></div>
+  </section>
+
+  <div class="wrap media">
+    <h2 class="media-h">Videolar</h2>
+    <div class="media-grid">
+      {videolar.map((v) => (
+        <figure class="media-item">
+          <div class="embed">
+            <iframe src={`https://www.youtube-nocookie.com/embed/${v.id}`} title={v.baslik} loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+          </div>
+          <figcaption><strong>{v.baslik}</strong><span>{v.kaynak}</span></figcaption>
+        </figure>
+      ))}
+    </div>
+
+    <h2 class="media-h">Podcastler</h2>
+    <div class="media-grid">
+      {podcastler.map((p) => (
+        <figure class="media-item">
+          <iframe class="spot" src={`https://open.spotify.com/embed/episode/${p.spotify}`} title={p.baslik} height="152" loading="lazy" allow="encrypted-media; clipboard-write; fullscreen; picture-in-picture"></iframe>
+          <figcaption><strong>{p.baslik}</strong><span>{p.kaynak} · <a href={p.apple} rel="noopener" target="_blank">Apple Podcasts'te dinle</a></span></figcaption>
+        </figure>
+      ))}
+    </div>
+  </div>
+</Base>
