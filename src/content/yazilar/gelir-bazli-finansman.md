@@ -52,4 +52,4 @@ Yatırımcılar ve politika yapıcılar geleneksel girişim sermayesinin sınır
 
 ---
 
-*Bu yazı, Alethina Impact web sitesinde yayımlanan İngilizce orijinalinden Türkçeye uyarlanmıştır.*
+*Bu yazı, [Alethina Impact](https://alethina.com) web sitesinde yayımlanan İngilizce orijinalinden Türkçeye uyarlanmıştır.*

@@ -11,7 +11,7 @@ kapakBaglanti: "https://commons.wikimedia.org/wiki/File:Pera_Palace_Hotel_de_Con
 
 Geleneksel girişim sermayesi yatırımcıları, belirli bir zaman çizelgesinde hedef bir çarpanla çıkış arar. Bu model bazıları için işliyor. Ancak bazı girişimciler sahipliği ve karar verme gücünü süresiz olarak devretmek istemeyebilir. İşletmeleri de girişim sermayesi yatırımcılarının beklediği takvimde bir çıkışa uygun olmayabilir. Böyle durumlarda geri alınabilir hisse gibi geleneksel olmayan hisse yapıları, tüm taraflar için uygulanabilir bir çözüm olabilir.
 
-Bu yazıda, iklim girişimcilerinin geri alınabilir hisseyi farklı koşullarla sermaye toplamak için nasıl kullanabileceğini ele alıyorum. Konu, [Enduring Planet için yaptığımız bir röportajda](https://enduringplanet.com/insights/redeemable-equity) gündeme gelmişti. O röportajda Alethina Impact'in kurucusu, ImpACTNOW Capital'in kurucu ortağı ve Venture Science'ın girişim ortağı olarak konuştum.
+Bu yazıda, iklim girişimcilerinin geri alınabilir hisseyi farklı koşullarla sermaye toplamak için nasıl kullanabileceğini ele alıyorum. Konu, [Enduring Planet için yaptığımız bir röportajda](https://enduringplanet.com/insights/redeemable-equity) gündeme gelmişti. O röportajda [Alethina Impact](https://alethina.com)'in kurucusu, ImpACTNOW Capital'in kurucu ortağı ve Venture Science'ın girişim ortağı olarak konuştum.
 
 ## Geri alınabilir hissenin yatırımcılar ve girişimciler için faydaları neler?
 
@@ -38,4 +38,4 @@ Bu yapı standart bir girişim sermayesi yatırımcısı için pek uygun değil.
 
 ---
 
-*Bu yazı, Enduring Planet'te yayımlanan röportajdan ve Alethina Impact web sitesindeki İngilizce orijinalinden Türkçeye uyarlanmıştır.*
+*Bu yazı, Enduring Planet'te yayımlanan röportajdan ve [Alethina Impact](https://alethina.com) web sitesindeki İngilizce orijinalinden Türkçeye uyarlanmıştır.*
