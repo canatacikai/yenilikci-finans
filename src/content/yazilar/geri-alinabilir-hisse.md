@@ -4,8 +4,8 @@ ozet: "Bazı girişimciler sahipliği ve karar verme gücünü süresiz olarak d
 tarih: 2026-12-08
 etiketler: ["Geri alınabilir hisse", "Girişim sermayesi", "İklim girişimleri"]
 kapak: "/gorseller/kapak-geri-alinabilir-hisse.jpg"
-kapakAciklama: "Yosunla kaplı ağaç kökleri"
-kapakKaynak: "Fotoğraf: Mar Mkrtchyan, Wikimedia Commons, CC0"
+kapakAciklama: "Pera Palace Hôtel de Constantinople hisse senedi, 1922"
+kapakKaynak: "Tarama: EDHAM e.V., Wikimedia Commons, kamu malı"
 ---
 
 Geleneksel girişim sermayesi yatırımcıları, belirli bir zaman çizelgesinde hedef bir çarpanla çıkış arar. Bu model bazıları için işliyor. Ancak bazı girişimciler sahipliği ve karar verme gücünü süresiz olarak devretmek istemeyebilir. İşletmeleri de girişim sermayesi yatırımcılarının beklediği takvimde bir çıkışa uygun olmayabilir. Böyle durumlarda geri alınabilir hisse gibi geleneksel olmayan hisse yapıları, tüm taraflar için uygulanabilir bir çözüm olabilir.
