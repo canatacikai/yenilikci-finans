@@ -10,11 +10,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: python3 .github/scripts/commons.py 2>&1 | tee alt12.log || true
+      - run: python3 .github/scripts/commons.py 2>&1 | tee alt13.log || true
       - run: |
           git config user.name "github-actions"
           git config user.email "actions@users.noreply.github.com"
-          mkdir -p alt12; mv alt12.log alt12/ || true
-          git add alt12
+          mkdir -p alt13; mv alt13.log alt13/ || true
+          git add alt13
           git commit -m "Alternatif görsel adayları" || echo nothing
           git pull --rebase -q origin main && git push
