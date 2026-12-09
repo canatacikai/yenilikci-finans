@@ -1,6 +1,6 @@
 ---
-baslik: "Borç ve hissenin ötesine geçin"
-ozet: "Yatırımcıların, girişimlerin ve sosyal girişimlerin çoğu ticari finansmana ulaşmanın tek yolunun borç ya da hisse olduğunu düşünür. Oysa durum böyle değil."
+baslik: "Borç ve sermaye finansmanının ötesine geçin"
+ozet: "Yatırımcıların, girişimlerin ve sosyal girişimlerin çoğu finansmana ulaşmanın tek yolunun borç almak ya da hisse satışıyla sermaye almak olduğunu düşünür. Oysa durum böyle değil."
 tarih: 2026-12-08
 etiketler: ["Yenilikçi finansman", "Mezzanine", "Geri bağışlanabilir kredi"]
 kapak: "/gorseller/kapak-borc-ve-hisse.jpg"
@@ -8,7 +8,7 @@ kapakAciklama: "Nehir üzerinde asma yaya köprüsü"
 kapakKaynak: "Fotoğraf: Trougnouf (Benoit Brummer), Wikimedia Commons, CC BY-SA 4.0"
 ---
 
-Finansman alanında geleneksel fonlar ve kredi verenler baskın. Kendi kısıtları ve sınırlamaları var. Bu kısıtlar onları ya doğrudan hisseye ya da borca yönlendiriyor. İşlemlerin çoğunu bu kurumlar finanse ettiği için diğer yatırımcıların çoğu onların izinden gidiyor. Ama böyle olmak zorunda değil.
+Finansman alanında geleneksel fonlar ve kredi verenler baskın. Kendi kısıtları ve sınırlamaları var. Bu kısıtlar onları ya doğrudan sermayeye ya da borca yönlendiriyor. İşlemlerin çoğunu bu kurumlar finanse ettiği için diğer yatırımcıların çoğu onların izinden gidiyor. Ama böyle olmak zorunda değil.
 
 ## Doğru yapı, doğru şirket
 
@@ -16,13 +16,13 @@ Her yatırımcının ve her şirketin kendi beklentileri ve gereksinimleri var. 
 
 ## Alternatif yapılar
 
-Borç ile hisse arasında geniş bir alan var. Önce geleneksel araçların yatırımcı ve kurucu açısından açık özelliklerine bakalım.
+Borç ile sermaye arasında geniş bir alan var. Önce geleneksel araçların yatırımcı ve kurucu açısından açık özelliklerine bakalım.
 
-Yatırımcı için hisse, belirsiz bir çıkış ama yukarı yönlü getiri şansı demek. Kurucu için hisse en pahalı finansman biçimi. Borç sermayesi ise yatırımcıya yukarı yönlü getiri sağlamıyor, girişime gereksiz derecede sıkı ödeme ve teminat yükü bindiriyor. Bu da çoğu kurucu için borca erişimi zorlaştırıyor.
+Yatırımcı için sermaye yatırımı, belirsiz bir çıkış ama yukarı yönlü getiri şansı demek. Kurucu için sermaye en pahalı finansman biçimi. Borç ise yatırımcıya yukarı yönlü getiri sağlamıyor, girişime gereksiz derecede sıkı ödeme ve teminat yükü bindiriyor. Bu da çoğu kurucu için borca erişimi zorlaştırıyor.
 
-Yatırımın yalnızca hisse ya da borç olması gerektiği varsayımı kaçırılmış bir fırsat. Bunun yerine uyarlanmış yapılar kurmalıyız.
+Yatırımın yalnızca sermaye ya da borç olması gerektiği varsayımı kaçırılmış bir fırsat. Bunun yerine uyarlanmış yapılar kurmalıyız.
 
-Başlamanın yollarından biri, farklı araç türlerini yaratıcı biçimde harmanlamak. Mezzanine finansman iyi bir örnek. Adını, şirket bilançosunda hisse ile borç arasında (mezzo) yer almasından alır. Borç ve hissenin özelleştirilmiş bir karışımıdır. Kredi geri ödemelerinde esneklik sağlar (örneğin gelire bağlı), yatırımcıya da yukarı yönlü getiri için bir pay bırakır. Kısmi geri ödemeler yatırımcı için riskin daha hızlı azalması anlamına gelir, kurucularda ise daha fazla hisse kalır.
+Başlamanın yollarından biri, farklı araç türlerini yaratıcı biçimde harmanlamak. Mezzanine finansman iyi bir örnek. Adını, şirket bilançosunda sermaye ile borç arasında (mezzo) yer almasından alır. Borç ve sermayenin özelleştirilmiş bir karışımıdır. Kredi geri ödemelerinde esneklik sağlar (örneğin gelire bağlı), yatırımcıya da yukarı yönlü getiri için bir pay bırakır. Kısmi geri ödemeler yatırımcı için riskin daha hızlı azalması anlamına gelir, kurucularda ise daha fazla hisse kalır.
 
 Aşağıda bu tür yaratıcı yapılardan ve hangi koşullarda uygun olabileceklerinden örnekler var. Önce doğru yapıyı seçmenize yardımcı olacak birkaç ipucuna bakalım.
 
@@ -78,9 +78,9 @@ Gelir bazlı finansmana yatırımcıya yukarı yönlü getiri potansiyeli vermek
 
 Yatırımcıya faydası, kısmi geri ödemelerin çıkıştan önce riski azaltmasıdır. Halka arz veya stratejik satış, etki şirketleri için bazen gerçekçi çıkışlar değildir. Geri alınabilir hissede olduğu gibi, bu tür bir çıkışı ne kurucular ne de yatırımcılar tercih ediyor olabilir. Gelir bazlı finansman araçları "yapılandırılmış çıkış" olarak da görülür. Çıkış yatırımın içine yerleştirilir, bu durumda yatırımın kredi olarak geri ödenmesiyle.
 
-## Borç ve hissenin ötesine geçin
+## Borç ve sermaye finansmanının ötesine geçin
 
-Kendimizi yalnızca hisse veya borçla sınırlarsak, potansiyel yatırımcıları, yatırımları ve dünyayı daha iyi bir yer yapabilecek iyi işletmeleri kaçırırız. Herkes için işleyen bir orta yol her zaman vardır.
+Kendimizi yalnızca sermaye veya borçla sınırlarsak, potansiyel yatırımcıları, yatırımları ve dünyayı daha iyi bir yer yapabilecek iyi işletmeleri kaçırırız. Herkes için işleyen bir orta yol her zaman vardır.
 
 Daha fazla araç ve seçenek olduğunu anladığımızda daha esnek olabiliriz. Her şirketin ve her kurucunun farklı olduğunu, farklı etki hedeflerinin belirli yapılarla daha iyi çalıştığını kabul etmeliyiz.
 
