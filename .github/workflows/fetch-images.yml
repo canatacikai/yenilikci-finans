@@ -1,7 +1,7 @@
 name: Fetch alternative images
 on:
   push:
-    paths: ['.github/workflows/fetch-images.yml', '.github/scripts/commons.py','.github/scripts/alt5.json']
+    paths: ['.github/workflows/fetch-images.yml', '.github/scripts/commons.py','.github/scripts/final.json']
   workflow_dispatch:
 permissions:
   contents: write
@@ -10,11 +10,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: python3 .github/scripts/commons.py 2>&1 | tee alt5.log || true
+      - run: python3 .github/scripts/commons.py 2>&1 | tee final.log || true
       - run: |
           git config user.name "github-actions"
           git config user.email "actions@users.noreply.github.com"
-          mkdir -p alt5; mv alt5.log alt5/ || true
-          git add alt5
+          mkdir -p final; mv final.log final/ || true
+          git add final
           git commit -m "Alternatif görsel adayları" || echo nothing
           git pull --rebase -q origin main && git push
