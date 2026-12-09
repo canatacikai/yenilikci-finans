@@ -162,3 +162,9 @@ footer a:hover { color: var(--green); }
 .spot { width: 100%; border: 0; border-radius: 12px; display: block; }
 .media-item figcaption { margin-top: .8rem; display: flex; flex-direction: column; gap: .15rem; font-size: .92rem; line-height: 1.45; }
 .media-item figcaption span { color: var(--ink-soft); font-size: .85rem; }
+
+.site-quote { background: var(--wash); border-bottom: 1px solid var(--line); }
+.site-quote .wrap { padding-top: .9rem; padding-bottom: .9rem; }
+.site-quote blockquote { margin: 0; font-family: var(--serif); font-style: italic; font-size: .95rem; line-height: 1.55; color: var(--ink); max-width: 80ch; }
+.site-quote .quote-src { margin: .3rem 0 0; font-size: .74rem; line-height: 1.4; color: var(--ink-soft); }
+.site-quote .quote-src cite { font-style: italic; }
