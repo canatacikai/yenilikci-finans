@@ -14,7 +14,7 @@ Libes'in argümanlarından yola çıkarak girişim sermayesinin tarihine ve yap�
 
 ## Girişim sermayesinin tarihsel gelişimi
 
-Modern girişim sermayesi sisteminin yapısı Amerika Birleşik Devletleri'ndeki yasal değişikliklere dayanıyor. 1974'te Çalışan Emeklilik Geliri Güvence Yasası (ERISA) emeklilik fonlarının halka açık olmayan şirketlere yatırım yapmasına izin verdi. 1978'deki değişiklikler bu fonların erken aşama özel sermayeye de yatırım yapabileceğini netleştirdi. Bu politika değişikliği sektöre sermaye akışının önünü açtı. Yıllık birkaç yüz milyon dolar olan tutar, 1990'ların sonunda dot-com balonu döneminde onlarca milyar dolara çıktı.
+Modern girişim sermayesi sisteminin yapısı Amerika Birleşik Devletleri'ndeki yasal değişikliklere dayanıyor. 1974'te [Çalışan Emeklilik Geliri Güvence Yasası (ERISA)](https://www.dol.gov/general/topic/retirement/erisa) emeklilik fonlarının halka açık olmayan şirketlere yatırım yapmasına izin verdi. 1978'deki değişiklikler bu fonların erken aşama özel sermayeye de yatırım yapabileceğini netleştirdi. Bu politika değişikliği sektöre sermaye akışının önünü açtı. Yıllık birkaç yüz milyon dolar olan tutar, 1990'ların sonunda dot-com balonu döneminde onlarca milyar dolara çıktı.
 
 Modern girişim sermayesi yatırımlarının yapısı, özellikle imtiyazlı hisse kullanımı, 1970'ler, 1980'ler ve 1990'lar boyunca şekillendi. Bu modelde yatırımcı sermaye sağlar ve karşılığında hisse alır. Ayrıca getirilerini kurucuların ve çalışanların önüne koyan ek haklar elde eder. Model, yüksek büyüme gösteren girişimlerin satın alma veya halka arz gibi bir likidite olayına ulaşmasına dayanır. Bu yapı Sequoia, Kleiner Perkins, Andreessen Horowitz ve Union Square Ventures gibi az sayıda üst düzey fon için çok iyi çalışıyor. Girişimlerin büyük çoğunluğu için ise temelden kusurlu.
 
@@ -38,7 +38,7 @@ Modelin etki odaklı işletmeler için birkaç avantajı var:
 2. Esneklik: Geri ödemeler gelire bağlı olduğundan, yavaş dönemlerde esneklik sağlar ve işletme üzerindeki finansal baskıyı azaltır.
 3. Kapsayıcılık: RBF, istikrarlı gelir akışı olan ama geleneksel sermayeye erişimi sınırlı işletmeler için özellikle uygundur. Sosyal girişimler, kadın girişimcilerin işletmeleri ve hizmet almayan sektörlerdeki erken aşama girişimler bu gruba girer.
 
-Latin Amerika'daki Viwala ve Deetken Impact gibi kuruluşlar, küçük ve orta ölçekli işletmeleri (KOBİ) ve sosyal girişimleri desteklemek için gelir bazlı finansmanı başarıyla kullandı. Bu fonlar sürdürülebilir büyümeye öncelik veriyor ve yatırımcı getirisini şirketlerin finansal performansıyla hizalıyor. RBF'nin farklı piyasalarda ve sektörlerde işleyebileceğini gösteriyorlar.
+Latin Amerika'daki [Viwala](https://viwala.com) ve Deetken Impact gibi kuruluşlar, küçük ve orta ölçekli işletmeleri (KOBİ) ve sosyal girişimleri desteklemek için gelir bazlı finansmanı başarıyla kullandı. Bu fonlar sürdürülebilir büyümeye öncelik veriyor ve yatırımcı getirisini şirketlerin finansal performansıyla hizalıyor. RBF'nin farklı piyasalarda ve sektörlerde işleyebileceğini gösteriyorlar.
 
 ## Gelişmekte olan piyasalarda etki girişimleri
 
