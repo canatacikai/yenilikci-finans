@@ -107,6 +107,9 @@ article.post { padding-bottom: 4rem; }
 .sources { font-size: .9rem; color: var(--ink-soft); border-top: 1px solid var(--ink); margin-top: 3rem; padding-top: 1.1rem; }
 .sources p { margin: 0 0 .5rem; }
 .post-end { max-width: var(--measure); margin: 3rem auto 0; padding-top: 1.4rem; border-top: 1px solid var(--line); }
+.post-end .credit { font-size: .8rem; line-height: 1.55; color: var(--ink-soft); margin: 0 0 1.2rem; }
+.post-end .credit span { text-transform: uppercase; letter-spacing: .14em; font-size: .68rem; margin-right: .5rem; color: var(--ink); }
+.post-end .credit a { color: var(--ink-soft); }
 .post-end a { text-decoration: none; letter-spacing: .06em; font-size: .9rem; }
 
 /* footer */

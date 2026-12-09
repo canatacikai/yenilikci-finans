@@ -27,7 +27,12 @@ const mins = readingTime(post.body ?? '');
         <figure class="cover"><img src={base + post.data.kapak} alt={post.data.kapakAciklama ?? ''} />{post.data.kapakKaynak && <figcaption>{post.data.kapakKaynak}</figcaption>}</figure>
       )}
       <div class="prose"><Content /></div>
-      <div class="post-end"><a href={u('/')}>← Tüm yazılar</a></div>
+      <div class="post-end">
+        {post.data.kapak && post.data.kapakKaynak && (
+          <p class="credit"><span>Kapak görseli</span> {post.data.kapakAciklama}. {post.data.kapakBaglanti ? <a href={post.data.kapakBaglanti} rel="noopener">{post.data.kapakKaynak}</a> : post.data.kapakKaynak}.</p>
+        )}
+        <a href={u('/')}>← Tüm yazılar</a>
+      </div>
     </div>
   </article>
 </Base>

@@ -6,6 +6,7 @@ etiketler: ["Yenilikçi finansman", "Mezzanine", "Geri bağışlanabilir kredi"]
 kapak: "/gorseller/kapak-borc-ve-hisse.jpg"
 kapakAciklama: "Boğaz Köprüsü inşaat halinde, 1973: tabliye henüz birleşmemiş"
 kapakKaynak: "Fotoğraf: JoopAnt, Wikimedia Commons, CC BY-SA 4.0"
+kapakBaglanti: "https://commons.wikimedia.org/wiki/File:1973,_Istanbul,_Turkey,_brug_in_aanbouw_over_de_Bosporus.jpg"
 ---
 
 Finansman alanında geleneksel fonlar ve kredi verenler baskın. Kendi kısıtları ve sınırlamaları var. Bu kısıtlar onları ya doğrudan sermayeye ya da borca yönlendiriyor. İşlemlerin çoğunu bu kurumlar finanse ettiği için diğer yatırımcıların çoğu onların izinden gidiyor. Ama böyle olmak zorunda değil.
