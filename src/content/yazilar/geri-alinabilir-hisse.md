@@ -8,7 +8,7 @@ kapakAciklama: "Yosunla kaplı ağaç kökleri"
 kapakKaynak: "Fotoğraf: Mar Mkrtchyan, Wikimedia Commons, CC0"
 ---
 
-Geleneksel girişim sermayesi yatırımcıları, belirli bir zaman çizelgesinde hedef bir çarpanla çıkış arar. Bu model bazıları için işliyor. Ancak bazı girişimciler sahipliği ve karar verme gücünü süresiz olarak devretmek istemeyebilir. İşletmeleri de VC'lerin beklediği takvimde bir çıkışa uygun olmayabilir. Böyle durumlarda geri alınabilir hisse gibi geleneksel olmayan hisse yapıları, tüm taraflar için uygulanabilir bir çözüm olabilir.
+Geleneksel girişim sermayesi yatırımcıları, belirli bir zaman çizelgesinde hedef bir çarpanla çıkış arar. Bu model bazıları için işliyor. Ancak bazı girişimciler sahipliği ve karar verme gücünü süresiz olarak devretmek istemeyebilir. İşletmeleri de girişim sermayesi yatırımcılarının beklediği takvimde bir çıkışa uygun olmayabilir. Böyle durumlarda geri alınabilir hisse gibi geleneksel olmayan hisse yapıları, tüm taraflar için uygulanabilir bir çözüm olabilir.
 
 Bu yazıda, iklim girişimcilerinin geri alınabilir hisseyi farklı koşullarla sermaye toplamak için nasıl kullanabileceğini ele alıyorum. Konu, [Enduring Planet için yaptığımız bir röportajda](https://enduringplanet.com/insights/redeemable-equity) gündeme gelmişti. O röportajda Alethina Impact'in kurucusu, ImpACTNOW Capital'in kurucu ortağı ve Venture Science'ın girişim ortağı olarak konuştum.
 
@@ -16,9 +16,9 @@ Bu yazıda, iklim girişimcilerinin geri alınabilir hisseyi farklı koşullarla
 
 Bazı iklim girişimcilerinin işletmesi 10-15 yıllık bir ufukta olası bir çıkışa sahip olmayabilir. Çıkış, doğru sonuç da olmayabilir. İşletmeyi uzun vadede özel tutmak daha iyi iş sonuçları ve iklim etkisi sağlayabilir. Kurucular da zaman içinde sahipliği geri alma hakkını isteyebilir.
 
-Bu gibi durumlarda standart dışı koşullar her iki taraf için de çözüm sunabilir. Geri alınabilir hisse, kurucuların VC'lerden sahipliği önceden belirlenen koşullarla geri satın almasına imkân verir. Yatırımcı da halka arz veya satın almaya zorlamadan ikna edici bir çıkış elde eder. Getiri üst sınırı daha düşük olabilir, ancak bu yapı geleneksel girişim sermayesine göre daha güçlü bir aşağı yönlü koruma da sağlar.
+Bu gibi durumlarda standart dışı koşullar her iki taraf için de çözüm sunabilir. Geri alınabilir hisse, kurucuların girişim sermayesi yatırımcılarından sahipliği önceden belirlenen koşullarla geri satın almasına imkân verir. Yatırımcı da halka arz veya satın almaya zorlamadan ikna edici bir çıkış elde eder. Getiri üst sınırı daha düşük olabilir, ancak bu yapı geleneksel girişim sermayesine göre daha güçlü bir aşağı yönlü koruma da sağlar.
 
-Finansal getirinin yanında bazı etki yatırımcıları, dezavantajlı topluluklarda yarattıkları servete de değer verir. Geri alınabilir hisse gibi geleneksel olmayan yapılarla yatırımcılar, sermaye sağlayanlara (LP) verdikleri getiri taahhütlerini karşılamaya devam ederken portföy genelinde daha fazla servet yaratımını teşvik edebilir. Bu servet, şirketin hizmet verdiği topluluklara (topluluk sahipliği modeliyle) veya çalışanlara gidebilir. Çalışanlar, şirketin faaliyetlerinden finanse edilen bir emanet hesabı (escrow) aracılığıyla hisselerini geri alabilir.
+Finansal getirinin yanında bazı etki yatırımcıları, dezavantajlı topluluklarda yarattıkları servete de değer verir. Geri alınabilir hisse gibi geleneksel olmayan yapılarla yatırımcılar, sermaye sağlayanlara verdikleri getiri taahhütlerini karşılamaya devam ederken portföy genelinde daha fazla servet yaratımını teşvik edebilir. Bu servet, şirketin hizmet verdiği topluluklara (topluluk sahipliği modeliyle) veya çalışanlara gidebilir. Çalışanlar, şirketin faaliyetlerinden finanse edilen bir emanet hesabı (escrow) aracılığıyla hisselerini geri alabilir.
 
 ## Geri alınabilir hisse yapıları nasıl görünür?
 
@@ -33,7 +33,7 @@ Bu yapı girişimci ve yatırımcı için olumlu sonuçlar yaratabilir. Anlaşma
 
 ## Geleneksel olmayan hisse yapıları nasıl bulunur?
 
-Bu yapı standart bir VC için pek uygun değil. Dolayısıyla geri alınabilir hisse bulmak zor olabilir. Daha esnek hareket edebilen kişi ve kurumlarla konuşmak gerekir: bireysel melek yatırımcılar, aile ofisleri, butik etki yatırımcıları, özel vakıflar veya bu koşullara aşina olabilecek bazı etki VC'leri. Girişiminiz için sermaye toplama görüşmesini başlatın ve bu yapıdan yararlanmak istediğinizi söyleyin. Faydalarını anlatın, bunun yatırımcının rahat edeceği bir şey olup olmadığını öğrenin ve standart dışı koşulları değerlendirmesi için teşvik edin. Yatırımcıya riskin nasıl azaldığını anlatın. Dezavantajlı kurucularda servet yaratarak oluşacak ek etkiyi de, bu geçerliyse, açıklayın.
+Bu yapı standart bir girişim sermayesi yatırımcısı için pek uygun değil. Dolayısıyla geri alınabilir hisse bulmak zor olabilir. Daha esnek hareket edebilen kişi ve kurumlarla konuşmak gerekir: bireysel melek yatırımcılar, aile ofisleri, butik etki yatırımcıları, özel vakıflar veya bu koşullara aşina olabilecek bazı etki odaklı girişim sermayesi fonları. Girişiminiz için sermaye toplama görüşmesini başlatın ve bu yapıdan yararlanmak istediğinizi söyleyin. Faydalarını anlatın, bunun yatırımcının rahat edeceği bir şey olup olmadığını öğrenin ve standart dışı koşulları değerlendirmesi için teşvik edin. Yatırımcıya riskin nasıl azaldığını anlatın. Dezavantajlı kurucularda servet yaratarak oluşacak ek etkiyi de, bu geçerliyse, açıklayın.
 
 ---
 

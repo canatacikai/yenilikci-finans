@@ -50,11 +50,11 @@ Esneklik, büyük yatırım ve etki fırsatlarının kilidini açar. Maalesef bu
 
 Bu yapı dezavantajlı topluluklarda servet yaratmak için tasarlanmıştır.
 
-Kurucular, hisselerini önceden belirlenen bir fiyattan geri satın alma hakkı olan bir call opsiyonu alır. Bu fiyat genellikle yatırım tutarının ılımlı bir para çarpanıdır. Standart VC'ler getiri için en az üç kat (3x) çarpan arar. Ancak vakıf veya misyon odaklı bir kuruluşsanız, etki hedeflerinize de ulaştığınız sürece 1 veya 2 kata razı olabilirsiniz.
+Kurucular, hisselerini önceden belirlenen bir fiyattan geri satın alma hakkı olan bir call opsiyonu alır. Bu fiyat genellikle yatırım tutarının ılımlı bir para çarpanıdır. Standart girişim sermayesi yatırımcıları getiri için en az üç kat (3x) çarpan arar. Ancak vakıf veya misyon odaklı bir kuruluşsanız, etki hedeflerinize de ulaştığınız sürece 1 veya 2 kata razı olabilirsiniz.
 
 Bir varyasyonda hisseyi alma opsiyonu kurucuya değil, önceden belirlenen ölçütlere göre şirket çalışanlarına verilir. Böylece şirketin başarısıyla yaratılan servet, daha geniş bir dezavantajlı topluluğa dağıtılır.
 
-Ek bir fayda var: Kurucular ve çalışanlar için şirketin başarılı olması yönünde, VC'lerin çalışan hisse opsiyonu havuzlarıyla yaptığı gibi, yerleşik bir teşvik oluşturmuş olursunuz.
+Ek bir fayda var: Kurucular ve çalışanlar için şirketin başarılı olması yönünde, girişim sermayesi yatırımcılarının çalışan hisse opsiyonu havuzlarıyla yaptığı gibi, yerleşik bir teşvik oluşturmuş olursunuz.
 
 Yatırımcı yine getiri elde edebilir, ancak yukarı yönlü getirisi sınırlıdır. Bu sınırı etki karşılığında takas eder. Şirket büyür, servet ise kurucularda ve çalışan topluluğunda kalır.
 
@@ -72,9 +72,9 @@ Alıcı (ve fon veren) için avantaj şu: Ödendikten sonra çoğu zaman çok k�
 
 ## Yapı 3: Gelir bazlı finansman
 
-RBF olarak da bilinir. Sabit kredi ödemelerine alternatif sunar ve genellikle şirketin gelirinin bir yüzdesi olarak ödenir. Toplam geri ödeme tutarı çoğunlukla yatırılan tutarın sabit bir katıdır.
+Gelir bazlı finansman, sabit kredi ödemelerine alternatif sunar ve genellikle şirketin gelirinin bir yüzdesi olarak ödenir. Toplam geri ödeme tutarı çoğunlukla yatırılan tutarın sabit bir katıdır.
 
-RBF'ye yatırımcıya yukarı yönlü getiri potansiyeli vermek için bir hisse ekleme (equity kicker) de eşlik edebilir. Ya da kredinin kalan kısmı dönüştürülebilir tahvil olarak değerlendirilebilir. RBF, bankalar için henüz erken, VC'ler için yeterince iddialı olmayan erken aşama şirketler için gerçek bir çözüm sunar. Yapı yatırımcıların ve kurucuların çıkarlarını ve ihtiyaçlarını hizalar.
+Gelir bazlı finansmana yatırımcıya yukarı yönlü getiri potansiyeli vermek için bir hisse ekleme (equity kicker) de eşlik edebilir. Ya da kredinin kalan kısmı dönüştürülebilir tahvil olarak değerlendirilebilir. Gelir bazlı finansman, bankalar için henüz erken, girişim sermayesi yatırımcıları için yeterince iddialı olmayan erken aşama şirketler için gerçek bir çözüm sunar. Yapı yatırımcıların ve kurucuların çıkarlarını ve ihtiyaçlarını hizalar.
 
 Yatırımcıya faydası, kısmi geri ödemelerin çıkıştan önce riski azaltmasıdır. Halka arz veya stratejik satış, etki şirketleri için bazen gerçekçi çıkışlar değildir. Geri alınabilir hissede olduğu gibi, bu tür bir çıkışı ne kurucular ne de yatırımcılar tercih ediyor olabilir. Gelir bazlı finansman araçları "yapılandırılmış çıkış" olarak da görülür. Çıkış yatırımın içine yerleştirilir, bu durumda yatırımın kredi olarak geri ödenmesiyle.
 

@@ -8,9 +8,9 @@ taslak: true
 
 Gezegenin geldiği noktada, dünyanın iyiliği için çalışan paranın çok daha fazla olması gerekiyor. Çözümleri yeterince hızlı ve yeterli ölçekte ilerletmenin başka yolu yok. Bu mümkün. Ama geleneksel finansman yapıları buna her zaman izin vermiyor.
 
-## Konu iletişim ya da CSR değil
+## Konu iletişim ya da KSS değil
 
-Bu konuyu çoğunlukla iletişim ya da kurumsal sosyal sorumluluk (CSR) çerçevesinde konuşuyoruz. Bunların yeri var, ama bu işin tamamını taşıyamazlar. Taşıyacak olan, kredinin, sermayenin ve yatırımın nasıl kurulduğu, yani finansmanın kendisi.
+Bu konuyu çoğunlukla iletişim ya da kurumsal sosyal sorumluluk (KSS) çerçevesinde konuşuyoruz. Bunların yeri var, ama bu işin tamamını taşıyamazlar. Taşıyacak olan, kredinin, sermayenin ve yatırımın nasıl kurulduğu, yani finansmanın kendisi.
 
 ## Geleneksel yapılar eski bir hesaba göre çalışıyor
 
