@@ -79,8 +79,8 @@ nav a[aria-current] { color: var(--ink); border-bottom-color: var(--green); }
 .post-hero .lede { color: var(--blue-light); font-size: 1.1rem; margin: 0 0 1.4rem; max-width: 60ch; }
 .post-hero .wrap { margin-left: auto; margin-right: auto; }
 article.post { padding-bottom: 4rem; }
-.cover { max-width: 900px; margin: 2.4rem auto 0; }
-.cover img { width: 100%; height: auto; display: block; }
+.cover { max-width: 760px; margin: 2rem auto 0; }
+.cover img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: var(--focus, 50% 50%); height: auto; display: block; }
 .cover figcaption { font-size: .8rem; color: var(--ink-soft); margin-top: .5rem; }
 
 /* prose */

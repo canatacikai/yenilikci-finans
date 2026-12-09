@@ -24,7 +24,7 @@ const mins = readingTime(post.body ?? '');
     </header>
     <div class="wrap">
       {post.data.kapak && (
-        <figure class="cover"><img src={base + post.data.kapak} alt={post.data.kapakAciklama ?? ''} />{post.data.kapakKaynak && <figcaption>{post.data.kapakKaynak}</figcaption>}</figure>
+        <figure class="cover" style={post.data.kapakOdak ? `--focus:${post.data.kapakOdak}` : undefined}><img src={base + post.data.kapak} alt={post.data.kapakAciklama ?? ''} />{post.data.kapakKaynak && <figcaption>{post.data.kapakKaynak}</figcaption>}</figure>
       )}
       <div class="prose"><Content /></div>
       <div class="post-end">

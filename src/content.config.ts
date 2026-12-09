@@ -12,6 +12,7 @@ const yazilar = defineCollection({
     kapakAciklama: z.string().optional(),
     kapakKaynak: z.string().optional(),
     kapakBaglanti: z.string().url().optional(),
+    kapakOdak: z.string().optional(),
     taslak: z.boolean().default(false),
   }),
 });
