@@ -4,8 +4,8 @@ ozet: "Yatırımcıların, girişimlerin ve sosyal girişimlerin çoğu finansma
 tarih: 2026-12-08
 etiketler: ["Yenilikçi finansman", "Mezzanine", "Geri bağışlanabilir kredi"]
 kapak: "/gorseller/kapak-borc-ve-hisse.jpg"
-kapakAciklama: "Nehir üzerinde asma yaya köprüsü"
-kapakKaynak: "Fotoğraf: Trougnouf (Benoit Brummer), Wikimedia Commons, CC BY-SA 4.0"
+kapakAciklama: "Boğaz Köprüsü inşaat halinde, 1973: tabliye henüz birleşmemiş"
+kapakKaynak: "Fotoğraf: JoopAnt, Wikimedia Commons, CC BY-SA 4.0"
 ---
 
 Finansman alanında geleneksel fonlar ve kredi verenler baskın. Kendi kısıtları ve sınırlamaları var. Bu kısıtlar onları ya doğrudan sermayeye ya da borca yönlendiriyor. İşlemlerin çoğunu bu kurumlar finanse ettiği için diğer yatırımcıların çoğu onların izinden gidiyor. Ama böyle olmak zorunda değil.
