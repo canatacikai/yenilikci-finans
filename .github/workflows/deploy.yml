@@ -24,6 +24,7 @@ jobs:
         env:
           SITE: https://yenilikcifinans.org
           BASE: /
+          PUBLIC_BULTEN_ENDPOINT: ${{ vars.PUBLIC_BULTEN_ENDPOINT }}
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist

@@ -199,3 +199,4 @@ footer a:hover { color: var(--green); }
 .legal th, .legal td { text-align: left; vertical-align: top; padding: .55rem .7rem; border-bottom: 1px solid var(--line); }
 .legal th { width: 30%; color: var(--ink-soft); font-weight: 600; }
 .legal .meta { color: var(--ink-soft); font-size: .88rem; }
+.hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
