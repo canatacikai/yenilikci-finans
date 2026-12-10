@@ -23,7 +23,6 @@ const ogImage = image ? new URL(u(image), Astro.site) : null;
     {noindex && <meta name="robots" content="noindex" />}
     <link rel="icon" type="image/svg+xml" href={u('/favicon.svg')} />
     <link rel="canonical" href={canonical} />
-    <link rel="alternate" type="application/rss+xml" title={siteName} href={u('/rss.xml')} />
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:locale" content="tr_TR" />
@@ -40,7 +39,6 @@ const ogImage = image ? new URL(u(image), Astro.site) : null;
           <a href={u('/')} aria-current={path === '/' ? 'page' : undefined}>Yazılar</a>
           <a href={u('/medya/')} aria-current={path.startsWith('/medya') ? 'page' : undefined}>Medya</a>
           <a href={u('/hakkinda/')} aria-current={path.startsWith('/hakkinda') ? 'page' : undefined}>Hakkında</a>
-          <a href={u('/rss.xml')}>RSS</a>
           <a class="nav-cta" href="#bulten">Bültene üye olun</a>
         </nav>
       </div>
@@ -66,7 +64,6 @@ const ogImage = image ? new URL(u(image), Astro.site) : null;
           <a href={u('/')}>Yazılar</a>
           <a href={u('/medya/')}>Medya</a>
           <a href={u('/hakkinda/')}>Hakkında</a>
-          <a href={u('/rss.xml')}>RSS</a>
           <a href={u('/kvkk/')}>KVKK</a>
         </div>
       </div>
