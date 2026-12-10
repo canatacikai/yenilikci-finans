@@ -1,0 +1,43 @@
+---
+import Base from '../layouts/Base.astro';
+import { BULTEN_EPOSTA, ONAY_SURUMU, VERI_SORUMLUSU } from '../lib/bulten';
+---
+<Base title="Bülten Aydınlatma ve Açık Rıza Metni" description="Yenilikçi Finans bülten üyeliği kapsamında kişisel verilerin işlenmesine ilişkin KVKK aydınlatma metni ve açık rıza metni.">
+  <section class="hero hero-small">
+    <div class="wrap hero-in"><p class="eyebrow">Kişisel verilerin korunması</p><h1>Bülten Aydınlatma ve Açık Rıza Metni</h1></div>
+  </section>
+  <div class="wrap">
+    <div class="prose legal">
+      <p class="meta">Metin sürümü: {ONAY_SURUMU}</p>
+
+      <h2 id="aydinlatma">Aydınlatma Metni</h2>
+      <p>Bu metin, 6698 sayılı Kişisel Verilerin Korunması Kanunu'nun (KVKK) 10. maddesi ve Aydınlatma Yükümlülüğünün Yerine Getirilmesinde Uyulacak Usul ve Esaslar Hakkında Tebliğ uyarınca, Yenilikçi Finans bülten üyeliği kapsamında kişisel verilerinizin nasıl işlendiğini açıklamak için hazırlanmıştır.</p>
+
+      <table>
+        <tbody>
+          <tr><th>Veri sorumlusu</th><td>{VERI_SORUMLUSU} (Alethina), İstanbul. İletişim: <a href={`mailto:${BULTEN_EPOSTA}`}>{BULTEN_EPOSTA}</a></td></tr>
+          <tr><th>İşlenen kişisel veriler</th><td>E-posta adresi; üyelik durumu; onay kaydı (onay verilen metnin sürümü, onayın tarihi ve saati).</td></tr>
+          <tr><th>İşleme amaçları</th><td>Bültenin e-posta ile gönderilmesi; üyeliğin yönetilmesi ve üyelikten çıkış taleplerinin yerine getirilmesi; verilen onayın kaydının tutulması ve olası bir uyuşmazlıkta ispat edilebilmesi.</td></tr>
+          <tr><th>Hukuki sebep</th><td>Bülten gönderimi için KVKK m. 5/1 uyarınca açık rıza. Onay kaydının saklanması için KVKK m. 5/2-e (bir hakkın tesisi, kullanılması veya korunması) ve m. 5/2-f (veri sorumlusunun meşru menfaati).</td></tr>
+          <tr><th>Toplama yöntemi</th><td>Web sitesindeki bülten üyelik formu aracılığıyla, elektronik ortamda ve otomatik yolla.</td></tr>
+          <tr><th>Aktarım</th><td>Verileriniz, bültenin gönderilmesi için hizmet aldığımız e-posta gönderim hizmeti sağlayıcısına aktarılır. Hizmet sağlayıcının sunucuları yurt dışında bulunabilir. Bu durumda aktarım, KVKK m. 9 kapsamında açık rızanıza dayanır. Kanunen yetkili kurum ve kuruluşların talebi hâlinde, mevzuatın izin verdiği ölçüde bu kurumlara da bilgi verilebilir. Verileriniz bunların dışında üçüncü kişilere satılmaz ve devredilmez.</td></tr>
+          <tr><th>Saklama süresi</th><td>E-posta adresiniz, üyeliğiniz sürdüğü müddetçe saklanır. Üyelikten çıktığınızda silinir veya anonim hâle getirilir. Onay kaydı, ilgili mevzuattaki zamanaşımı süreleri boyunca saklanabilir.</td></tr>
+          <tr><th>Üyelikten çıkış</th><td>Her bülten e-postasındaki bağlantıdan ya da yukarıdaki e-posta adresine yazarak üyelikten çıkabilir ve rızanızı geri alabilirsiniz.</td></tr>
+        </tbody>
+      </table>
+
+      <h3>KVKK m. 11 kapsamındaki haklarınız</h3>
+      <p>Veri sorumlusuna başvurarak şunları talep edebilirsiniz: kişisel verilerinizin işlenip işlenmediğini öğrenmek; işlenmişse buna ilişkin bilgi istemek; işleme amacını ve amacına uygun kullanılıp kullanılmadığını öğrenmek; yurt içinde veya yurt dışında aktarıldığı üçüncü kişileri bilmek; eksik veya yanlış işlenmişse düzeltilmesini istemek; KVKK m. 7 çerçevesinde silinmesini veya yok edilmesini istemek; düzeltme, silme ve yok etme işlemlerinin aktarılan üçüncü kişilere bildirilmesini istemek; işlenen verilerin münhasıran otomatik sistemlerle analiz edilmesi sonucunda aleyhinize bir sonucun ortaya çıkmasına itiraz etmek; kanuna aykırı işleme nedeniyle zarara uğramanız hâlinde zararın giderilmesini talep etmek.</p>
+
+      <h3>Başvuru yöntemi</h3>
+      <p>Başvurularınızı, Veri Sorumlusuna Başvuru Usul ve Esasları Hakkında Tebliğ'e uygun olarak yazılı biçimde, kayıtlı elektronik posta (KEP) adresi, güvenli elektronik imza ya da mobil imza ile veya bültene üye olurken kullandığınız e-posta adresinden <a href={`mailto:${BULTEN_EPOSTA}`}>{BULTEN_EPOSTA}</a> adresine iletebilirsiniz. Başvurunuz en geç otuz gün içinde sonuçlandırılır. Yanıtı yetersiz bulmanız hâlinde, KVKK m. 14 uyarınca yanıtı öğrendiğiniz tarihten itibaren otuz gün içinde Kişisel Verileri Koruma Kurulu'na şikâyette bulunabilirsiniz.</p>
+
+      <h2 id="acik-riza">Açık Rıza Metni</h2>
+      <p>Yukarıdaki Aydınlatma Metni'ni okudum ve anladım.</p>
+      <p>E-posta adresimin, Yenilikçi Finans bülteninin ve {VERI_SORUMLUSU}'nin yenilikçi finansman ve etki yatırımı alanındaki yazı, etkinlik ve yayın duyurularının bana elektronik posta ile gönderilmesi amacıyla bu şirket tarafından işlenmesine açık rıza veriyorum.</p>
+      <p>Bu amaçla verilerimin, bülten gönderim hizmeti sağlayıcısına ve sunucuların yurt dışında bulunması hâlinde yurt dışına aktarılmasına da açık rıza veriyorum.</p>
+      <p>Bu onayın, 6563 sayılı Elektronik Ticaretin Düzenlenmesi Hakkında Kanun kapsamında, adıma ticari elektronik ileti gönderilmesine izin niteliğinde olduğunu kabul ediyorum.</p>
+      <p>Rızamı dilediğim zaman, hiçbir gerekçe göstermeden, bültendeki bağlantıdan veya <a href={`mailto:${BULTEN_EPOSTA}`}>{BULTEN_EPOSTA}</a> adresine yazarak geri alabileceğimi, rızanın geri alınmasının geri almadan önce yapılmış işlemlerin hukuka uygunluğunu etkilemeyeceğini biliyorum.</p>
+    </div>
+  </div>
+</Base>

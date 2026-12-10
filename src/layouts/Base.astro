@@ -1,8 +1,10 @@
 ---
 import '../styles/global.css';
 import { base, u } from '../lib/util';
-interface Props { title?: string; description?: string; image?: string; }
-const { title, description = 'Yenilikçi finans üzerine notlar ve güncellemeler.', image } = Astro.props;
+import Bulten from '../components/Bulten.astro';
+interface Props { title?: string; description?: string; image?: string; keywords?: string; noindex?: boolean; }
+const defaultKeywords = 'etki yatırımı, yenilikçi finansman, sonuç odaklı sözleşme, geri alınabilir hibe, gelir bazlı finansman, karma finansman, etki bağlantılı finansman, Can Atacık, Alethina';
+const { title, description = 'Etki yatırımı ve yenilikçi finans üzerine notlar ve güncellemeler.', image, keywords, noindex } = Astro.props;
 const siteName = 'Yenilikçi Finans';
 const fullTitle = title ? `${title} | ${siteName}` : siteName;
 const path = Astro.url.pathname.slice(base.length) || '/';
@@ -16,12 +18,17 @@ const ogImage = image ? new URL(u(image), Astro.site) : null;
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
+    <meta name="keywords" content={keywords ? `${keywords}, etki yatırımı` : defaultKeywords} />
+    <meta name="author" content="Can Atacık" />
+    {noindex && <meta name="robots" content="noindex" />}
     <link rel="icon" type="image/svg+xml" href={u('/favicon.svg')} />
     <link rel="canonical" href={canonical} />
     <link rel="alternate" type="application/rss+xml" title={siteName} href={u('/rss.xml')} />
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:locale" content="tr_TR" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={siteName} />
     {ogImage && <meta property="og:image" content={ogImage} />}
   </head>
   <body>
@@ -34,6 +41,7 @@ const ogImage = image ? new URL(u(image), Astro.site) : null;
           <a href={u('/medya/')} aria-current={path.startsWith('/medya') ? 'page' : undefined}>Medya</a>
           <a href={u('/hakkinda/')} aria-current={path.startsWith('/hakkinda') ? 'page' : undefined}>Hakkında</a>
           <a href={u('/rss.xml')}>RSS</a>
+          <a class="nav-cta" href="#bulten">Bültene üye olun</a>
         </nav>
       </div>
     </header>
@@ -47,17 +55,19 @@ const ogImage = image ? new URL(u(image), Astro.site) : null;
       </div>
     </aside>
     <main><slot /></main>
+    <Bulten />
     <footer>
       <div class="wrap foot">
         <div>
           <div class="foot-brand">Yenilikçi Finans</div>
-          <p>Yenilikçi finans üzerine notlar ve güncellemeler.</p>
+          <p>Etki yatırımı ve yenilikçi finans üzerine notlar ve güncellemeler.</p>
         </div>
         <div class="foot-links">
           <a href={u('/')}>Yazılar</a>
           <a href={u('/medya/')}>Medya</a>
           <a href={u('/hakkinda/')}>Hakkında</a>
           <a href={u('/rss.xml')}>RSS</a>
+          <a href={u('/kvkk/')}>KVKK</a>
         </div>
       </div>
       <div class="wrap foot-base">

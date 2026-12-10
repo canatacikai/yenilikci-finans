@@ -1,0 +1,53 @@
+---
+import { u } from '../lib/util';
+import { BULTEN_ENDPOINT, BULTEN_EPOSTA, ONAY_SURUMU, VERI_SORUMLUSU } from '../lib/bulten';
+---
+<section class="bulten" id="bulten" aria-labelledby="bulten-baslik">
+  <div class="wrap bulten-in">
+    <div class="bulten-text">
+      <h2 id="bulten-baslik">Bültene üye olun</h2>
+      <p>Yeni yazılar yayımlandığında e-posta ile haberdar olun. İstediğiniz zaman üyelikten çıkabilirsiniz.</p>
+    </div>
+    <form class="bulten-form" method="post" data-endpoint={BULTEN_ENDPOINT} data-to={BULTEN_EPOSTA} data-surum={ONAY_SURUMU} novalidate>
+      <div class="bulten-row">
+        <label class="sr-only" for="bulten-eposta">E-posta adresiniz</label>
+        <input id="bulten-eposta" name="email" type="email" required autocomplete="email" inputmode="email" placeholder="E-posta adresiniz" />
+        <button type="submit">Bültene üye olun</button>
+      </div>
+      <label class="check">
+        <input type="checkbox" name="aydinlatma" required />
+        <span><a href={u('/kvkk/#aydinlatma')} target="_blank" rel="noopener">Aydınlatma Metni</a>'ni okudum.</span>
+      </label>
+      <label class="check">
+        <input type="checkbox" name="acik_riza" required />
+        <span>E-posta adresimin, bülten gönderimi amacıyla {VERI_SORUMLUSU} tarafından işlenmesine ve hizmet sağlayıcıya aktarılmasına, <a href={u('/kvkk/#acik-riza')} target="_blank" rel="noopener">Açık Rıza Metni</a> kapsamında açık rıza veriyorum.</span>
+      </label>
+      <p class="bulten-msg" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+<script is:inline>
+  (function () {
+    var f = document.querySelector('.bulten-form'); if (!f) return;
+    var msg = f.querySelector('.bulten-msg');
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var email = f.email.value.trim();
+      if (!f.email.checkValidity() || !email) { msg.textContent = 'Lütfen geçerli bir e-posta adresi girin.'; msg.className = 'bulten-msg err'; f.email.focus(); return; }
+      if (!f.aydinlatma.checked || !f.acik_riza.checked) { msg.textContent = 'Üye olmak için her iki onay kutusunu da işaretlemeniz gerekir.'; msg.className = 'bulten-msg err'; return; }
+      var now = new Date().toISOString(), surum = f.dataset.surum, ep = f.dataset.endpoint;
+      if (ep) {
+        var d = new FormData(); d.append('email', email); d.append('embed', '1');
+        d.append('aydinlatma_okundu', 'evet'); d.append('acik_riza', 'evet'); d.append('onay_surumu', surum); d.append('onay_zamani', now);
+        fetch(ep, { method: 'POST', body: d, mode: 'no-cors' }).then(function () {
+          msg.textContent = 'Teşekkürler. Üyeliğinizi onaylamak için e-posta kutunuza bakın.'; msg.className = 'bulten-msg ok'; f.reset();
+        }).catch(function () { msg.textContent = 'Gönderilemedi. Lütfen daha sonra tekrar deneyin.'; msg.className = 'bulten-msg err'; });
+      } else {
+        var body = 'Yenilikçi Finans bültenine üye olmak istiyorum.\n\nE-posta: ' + email +
+          '\nAydınlatma Metni okundu: evet\nAçık rıza verildi: evet\nMetin sürümü: ' + surum + '\nTarih: ' + now;
+        location.href = 'mailto:' + f.dataset.to + '?subject=' + encodeURIComponent('Bülten üyeliği') + '&body=' + encodeURIComponent(body);
+        msg.textContent = 'E-posta uygulamanız açıldı. Taslağı göndererek üyeliğinizi tamamlayabilirsiniz.'; msg.className = 'bulten-msg ok';
+      }
+    });
+  })();
+</script>
