@@ -37,19 +37,19 @@ import { BULTEN_ENDPOINT, BULTEN_EPOSTA, ONAY_SURUMU, VERI_SORUMLUSU } from '../
       if (!f.email.checkValidity() || !email) { msg.textContent = 'Lütfen geçerli bir e-posta adresi girin.'; msg.className = 'bulten-msg err'; f.email.focus(); return; }
       if (!f.aydinlatma.checked || !f.acik_riza.checked) { msg.textContent = 'Üye olmak için her iki onay kutusunu da işaretlemeniz gerekir.'; msg.className = 'bulten-msg err'; return; }
       var now = new Date().toISOString(), surum = f.dataset.surum, ep = f.dataset.endpoint;
-      if (ep) {
-        var d = new FormData(); d.append('email', email); d.append('website', f.website.value);
-        d.append('aydinlatma_okundu', 'evet'); d.append('acik_riza', 'evet'); d.append('onay_surumu', surum); d.append('onay_zamani', now); d.append('kaynak', location.href);
-        fetch(ep, { method: 'POST', body: d }).then(function (r) {
-          if (!r.ok) throw new Error('hata');
-          msg.textContent = 'Teşekkürler, üyeliğiniz alındı.'; msg.className = 'bulten-msg ok'; f.reset();
-        }).catch(function () { msg.textContent = 'Gönderilemedi. Lütfen daha sonra tekrar deneyin.'; msg.className = 'bulten-msg err'; });
-      } else {
+      function eposta() {
         var body = 'Yenilikçi Finans bültenine üye olmak istiyorum.\n\nE-posta: ' + email +
           '\nAydınlatma Metni okundu: evet\nAçık rıza verildi: evet\nMetin sürümü: ' + surum + '\nTarih: ' + now;
         location.href = 'mailto:' + f.dataset.to + '?subject=' + encodeURIComponent('Bülten üyeliği') + '&body=' + encodeURIComponent(body);
         msg.textContent = 'E-posta uygulamanız açıldı. Taslağı göndererek üyeliğinizi tamamlayabilirsiniz.'; msg.className = 'bulten-msg ok';
       }
+      if (!ep) { eposta(); return; }
+      var d = new FormData(); d.append('email', email); d.append('website', f.website.value);
+      d.append('aydinlatma_okundu', 'evet'); d.append('acik_riza', 'evet'); d.append('onay_surumu', surum); d.append('onay_zamani', now); d.append('kaynak', location.href);
+      fetch(ep, { method: 'POST', body: d }).then(function (r) {
+        if (!r.ok) throw new Error('hata');
+        msg.textContent = 'Teşekkürler, üyeliğiniz alındı.'; msg.className = 'bulten-msg ok'; f.reset();
+      }).catch(eposta);
     });
   })();
 </script>
