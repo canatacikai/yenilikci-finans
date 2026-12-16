@@ -26,7 +26,7 @@ Ayrıca girişim sermayesi modeli yüksek büyüyen, teknoloji odaklı girişiml
 
 ## Gelir bazlı finansmanın gerekçesi
 
-Gelir bazlı finansman, etki girişimleri ve sosyal girişimler için uygulanabilir ve denenmiş bir alternatif. Geleneksel hisse finansmanından farklı olarak gelir bazlı finansman, üstel büyümeyi hedeflemeyen ama yatırımcılara istikrarlı, piyasa düzeyinde getiri sağlayabilen işletmelerin finansal gerçekleriyle ve hedefleriyle uyumlu. gelir bazlı finansmanda yatırımcı sermaye sağlar ve ilk yatırımın önceden belirlenen bir katı geri ödenene kadar şirketin gelecekteki gelirlerinin belirli bir yüzdesini alır.
+Gelir bazlı finansman, etki girişimleri ve sosyal girişimler için uygulanabilir ve denenmiş bir alternatif. Geleneksel hisse finansmanından farklı olarak gelir bazlı finansman, üstel büyümeyi hedeflemeyen ama yatırımcılara istikrarlı, piyasa düzeyinde getiri sağlayabilen işletmelerin finansal gerçekleriyle ve hedefleriyle uyumlu. Gelir bazlı finansmanda yatırımcı sermaye sağlar ve ilk yatırımın önceden belirlenen bir katı geri ödenene kadar şirketin gelecekteki gelirlerinin belirli bir yüzdesini alır.
 
 ## Gelir bazlı finansman nasıl çalışır
 
@@ -38,7 +38,7 @@ Modelin etki odaklı işletmeler için birkaç avantajı var:
 2. Esneklik: Geri ödemeler gelire bağlı olduğundan, yavaş dönemlerde esneklik sağlar ve işletme üzerindeki finansal baskıyı azaltır.
 3. Kapsayıcılık: gelir bazlı finansman, istikrarlı gelir akışı olan ama geleneksel sermayeye erişimi sınırlı işletmeler için özellikle uygundur. Sosyal girişimler, kadın girişimcilerin işletmeleri ve hizmet almayan sektörlerdeki erken aşama girişimler bu gruba girer.
 
-Latin Amerika'daki [Viwala](https://viwala.com) ve Deetken Impact gibi kuruluşlar, küçük ve orta ölçekli işletmeleri (KOBİ) ve sosyal girişimleri desteklemek için gelir bazlı finansmanı başarıyla kullandı. Bu fonlar sürdürülebilir büyümeye öncelik veriyor ve yatırımcı getirisini şirketlerin finansal performansıyla hizalıyor. gelir bazlı finansmanın farklı piyasalarda ve sektörlerde işleyebileceğini gösteriyorlar.
+Latin Amerika'daki [Viwala](https://viwala.com) ve Deetken Impact gibi kuruluşlar, küçük ve orta ölçekli işletmeleri (KOBİ) ve sosyal girişimleri desteklemek için gelir bazlı finansmanı başarıyla kullandı. Bu fonlar sürdürülebilir büyümeye öncelik veriyor ve yatırımcı getirisini şirketlerin finansal performansıyla hizalıyor. Gelir bazlı finansmanın farklı piyasalarda ve sektörlerde işleyebileceğini gösteriyorlar.
 
 ## Gelişmekte olan piyasalarda etki girişimleri
 
@@ -48,7 +48,7 @@ Türkiye gibi, sosyal girişimlerin çoğunun kâr amacı gütmeyen hukuki yapı
 
 Silikon Vadisi tarzı girişim sermayesi modeli onlarca yıldır girişim sermayesi yatırımlarında baskın yaklaşım oldu. Ancak işletmelerin çoğuna, sosyal ve çevresel etkiye odaklananlara ise daha da az uyduğu giderek daha açık. Gelir bazlı finansman esnek, sürdürülebilir ve misyonla uyumlu bir alternatif sunuyor. Etki girişimlerinin ve sosyal girişimlerin amaçlarından ödün vermeden büyümesini sağlıyor.
 
-Yatırımcılar ve politika yapıcılar geleneksel girişim sermayesinin sınırlarını ve gelir bazlı finansmanın potansiyelini fark ettikçe, girişimciliğin geleceğini yeniden şekillendirmek için bir fırsat doğuyor. gelir bazlı finansman gibi yenilikçi finansman modellerini benimseyerek, toplumsal değişim yaratan işletmelerin hayatta kalmak ve gelişmek için gereken kaynaklara ulaşmasını, yatırımcılara da anlamlı getiri sağlamasını mümkün kılabiliriz. Girişim sermayesi yatırımlarının kurallarını daha iyi hâle getirmek için yeniden yazma zamanı.
+Yatırımcılar ve politika yapıcılar geleneksel girişim sermayesinin sınırlarını ve gelir bazlı finansmanın potansiyelini fark ettikçe, girişimciliğin geleceğini yeniden şekillendirmek için bir fırsat doğuyor. Gelir bazlı finansman gibi yenilikçi finansman modellerini benimseyerek, toplumsal değişim yaratan işletmelerin hayatta kalmak ve gelişmek için gereken kaynaklara ulaşmasını, yatırımcılara da anlamlı getiri sağlamasını mümkün kılabiliriz. Girişim sermayesi yatırımlarının kurallarını daha iyi hâle getirmek için yeniden yazma zamanı.
 
 ---
 
