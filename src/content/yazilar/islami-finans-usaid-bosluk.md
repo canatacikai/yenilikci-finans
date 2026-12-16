@@ -8,7 +8,7 @@ kapakAciklama: "Süleymaniye Camii kubbesi, İstanbul"
 kapakKaynak: "Fotoğraf: Alvesgaspar, Wikimedia Commons, CC BY-SA 4.0"
 ---
 
-Dinlere uygun yatırım anlayışı sermaye piyasalarında yer buluyor. Hristiyanlık, Yahudilik ve İslam gibi geleneklerin hepsi yatırım stratejilerini etik öğretileriyle hizalıyor. Adalet, emanet bilinci ve merhamet ortak değerler. Bunların içinde İslami finans, en büyük ve en hızlı büyüyen sistem olarak öne çıkıyor. Bugün büyüklüğü 4,5 trilyon ABD doları ve 2026'ya kadar 6 trilyona yaklaşması bekleniyor. Sistem adalet, risk paylaşımı ve etik yatırım ilkelerine dayanıyor. Para; alkol, kumar ve silah gibi zararlı sektörlere gitmiyor. Zekât, yani zorunlu bağış, bu sistemin merkezinde duruyor. Dünyada Müslümanlar her yıl, hangi rapora bakıldığına göre 200 milyar ile 1 trilyon ABD doları arasında bağış yapıyor ([UNDP, 2017](https://sdgfinance.undp.org/sites/default/files/2024-04/I%20FOR%20IMPACT%20-%20BLENDING%20ISLAMIC%20FINANCE%20AND%20IMPACT%20INVESTING%20FOR%20THE%20GLOBAL%20GOALS.pdf)). Bu tutar büyük, büyüyor ve her yıl tekrar ediyor. Karşılaştırma için: USAID'in yıllık bütçesi yaklaşık 50 milyar ABD dolarıydı.
+Dinlere uygun yatırım anlayışı sermaye piyasalarında yer buluyor. Hristiyanlık, Yahudilik ve İslam gibi geleneklerin hepsi yatırım stratejilerini etik öğretileriyle hizalıyor. Adalet, emanet bilinci ve merhamet ortak değerler. Bunların içinde İslami finans, en büyük ve en hızlı büyüyen sistem olarak öne çıkıyor. Bugün büyüklüğü 4,5 trilyon doları ve 2026'ya kadar 6 trilyona yaklaşması bekleniyor. Sistem adalet, risk paylaşımı ve etik yatırım ilkelerine dayanıyor. Para; alkol, kumar ve silah gibi zararlı sektörlere gitmiyor. Zekât, yani zorunlu bağış, bu sistemin merkezinde duruyor. Dünyada Müslümanlar her yıl, hangi rapora bakıldığına göre 200 milyar ile 1 trilyon doları arasında bağış yapıyor ([UNDP, 2017](https://sdgfinance.undp.org/sites/default/files/2024-04/I%20FOR%20IMPACT%20-%20BLENDING%20ISLAMIC%20FINANCE%20AND%20IMPACT%20INVESTING%20FOR%20THE%20GLOBAL%20GOALS.pdf)). Bu tutar büyük, büyüyor ve her yıl tekrar ediyor. Karşılaştırma için: USAID'in yıllık bütçesi yaklaşık 50 milyar dolarıydı.
 
 Aynı zamanda kalkınma finansmanında büyük bir değişim yaşanıyor. En büyük yardım kuruluşlarından USAID fiilen devre dışı kaldı. Avrupa hükümetleri uluslararası yardım bütçelerini iç savunma ve güvenlik önceliklerine kaydırıyor. USAID'in kapanmasıyla oluşan boşluğu dolduramayacaklarını açıkça söylediler. Sağlık, eğitim ve yoksulluğun azaltılması gibi alanlarda ciddi bir finansman açığı doğdu. Zekât ve sadaka gibi İslami hayır kaynakları bu boşluğu doldurmada rol alabilir. Bunu yalnızca değer temelli bir alternatif olarak değil, en acil kalkınma hedeflerinin yolda kalmaması için gerekli bir parça olarak yapabilirler.
 
@@ -69,17 +69,17 @@ Kurumsal yatırımcıların burada önemli bir rolü var. Eğitim, sağlık veya
 
 Zekât kurumları ve bireysel bağışçılar bu tür mekanizmalara katılarak cömertliklerinin gerçek ve kalıcı bir değişim yaratmasını sağlayabilir, kurumsal ortaklıkların titizliğinden ve erişiminden de yararlanabilir.
 
-## Gelir bazlı finansman: girişim sermayesine İslami değerlerle uyumlu bir alternatif
+## Gelir bağlantılı finansman: girişim sermayesine İslami değerlerle uyumlu bir alternatif
 
-Gelir bazlı finansman farklı bir yol sunar. Yatırımcı, önceden belirlenmiş bir getiri tutarına ulaşılana kadar işletme gelirinin küçük bir yüzdesi ile geri ödenir. Esnektir, kurucu dostudur ve İslami ilkelerle yakından örtüşür.
+Gelir bağlantılı finansman farklı bir yol sunar. Yatırımcı, önceden belirlenmiş bir getiri tutarına ulaşılana kadar işletme gelirinin küçük bir yüzdesi ile geri ödenir. Esnektir, kurucu dostudur ve İslami ilkelerle yakından örtüşür.
 
-Gelir bazlı finansman, kâr paylaşımına dayanan mudârebe ve müşâreke gibi İslami sözleşmelerle birçok ortak özellik taşır. Faiz yoktur, zorunlu çıkış yoktur, ortaklık payında seyrelme yoktur. Sömürücü bir finansman biçimi değildir. İyilik yapmayı amaçlayan girişimciler ve onları desteklemek isteyen yatırımcılar için iki tarafın da kazandığı bir yapıdır.
+Gelir bağlantılı finansman, kâr paylaşımına dayanan mudârebe ve müşâreke gibi İslami sözleşmelerle birçok ortak özellik taşır. Faiz yoktur, zorunlu çıkış yoktur, ortaklık payında seyrelme yoktur. Sömürücü bir finansman biçimi değildir. İyilik yapmayı amaçlayan girişimciler ve onları desteklemek isteyen yatırımcılar için iki tarafın da kazandığı bir yapıdır.
 
-İslami finans kurumları gelir bazlı finansmanı daha geniş biçimde benimserse, iyilik hedefleyen girişimlerin büyümesine yardımcı olurken etik ve riske göre ayarlanmış getiri de elde edebilirler. ABD veya AB'ye taşınan, orada daha iyi finansman koşulları bulacağını sanan erken aşama etki şirketlerini kendilerine çekebilirler. Bu şirketlerin çoğu Silikon Vadisi beklentilerine uymadığı için ya vazgeçer ya da eli boş geri döner. Güçlü İslami finans kurumlarına sahip ülkeler, bu şirketlere yapılandırılmış çıkış içeren, hisse senedine alternatif finansman sunarak yenilik ve etki için öncü bir merkez hâline gelebilir.
+İslami finans kurumları gelir bağlantılı finansmanı daha geniş biçimde benimserse, iyilik hedefleyen girişimlerin büyümesine yardımcı olurken etik ve riske göre ayarlanmış getiri de elde edebilirler. ABD veya AB'ye taşınan, orada daha iyi finansman koşulları bulacağını sanan erken aşama etki şirketlerini kendilerine çekebilirler. Bu şirketlerin çoğu Silikon Vadisi beklentilerine uymadığı için ya vazgeçer ya da eli boş geri döner. Güçlü İslami finans kurumlarına sahip ülkeler, bu şirketlere yapılandırılmış çıkış içeren, hisse senedine alternatif finansman sunarak yenilik ve etki için öncü bir merkez hâline gelebilir.
 
 ## Öğrenilecek bazı gerçek başarılar
 
-- BMMYK (UNHCR) [Mülteci Zekât Fonu](https://zakat.unhcr.org/en) 192 milyon ABD dolarından fazla kaynak topladı ve 6 milyondan fazla kişiye destek sağladı. Şeffaf raporlama büyük fark yarattı.
+- BMMYK (UNHCR) [Mülteci Zekât Fonu](https://zakat.unhcr.org/en) 192 milyon dolarından fazla kaynak topladı ve 6 milyondan fazla kişiye destek sağladı. Şeffaf raporlama büyük fark yarattı.
 - Sudan ve Bangladeş gibi ülkelerde İslami mikrofinans projeleri, mudârebe ve karz-ı hasen yapılarıyla küçük girişimcileri güçlendirdi. Geri ödeme oranları yüzde 90'ın üzerinde.
 
 ## Sırada ne var

@@ -71,13 +71,13 @@ Hibe verenler genellikle hibe ödendikten sonra, sonuç alınmazsa yeni hibeyi r
 
 Alıcı (ve fon veren) için avantaj şu: Ödendikten sonra çoğu zaman çok kısıtlayıcı biçimlerde kullanılabilen hibelerin aksine, bağışlanabilir krediler girişimcilere işi yönetme ve uygulama sırasında öğrenilen derslere göre sonuç alma esnekliği verir. Hibe koşullarını karşılama çıkmazına sıkışmazlar.
 
-## Yapı 3: Gelir bazlı finansman
+## Yapı 3: Gelir bağlantılı finansman
 
-Gelir bazlı finansman, sabit kredi ödemelerine alternatif sunar ve genellikle şirketin gelirinin bir yüzdesi olarak ödenir. Toplam geri ödeme tutarı çoğunlukla yatırılan tutarın sabit bir katıdır.
+Gelir bağlantılı finansman, sabit kredi ödemelerine alternatif sunar ve genellikle şirketin gelirinin bir yüzdesi olarak ödenir. Toplam geri ödeme tutarı çoğunlukla yatırılan tutarın sabit bir katıdır.
 
-Gelir bazlı finansmana yatırımcıya yukarı yönlü getiri potansiyeli vermek için bir hisse ekleme (equity kicker) de eşlik edebilir. Ya da kredinin kalan kısmı dönüştürülebilir tahvil olarak değerlendirilebilir. Gelir bazlı finansman, bankalar için henüz erken, girişim sermayesi yatırımcıları için yeterince iddialı olmayan erken aşama şirketler için gerçek bir çözüm sunar. Yapı yatırımcıların ve kurucuların çıkarlarını ve ihtiyaçlarını hizalar.
+Gelir bağlantılı finansmana yatırımcıya yukarı yönlü getiri potansiyeli vermek için bir hisse ekleme (equity kicker) de eşlik edebilir. Ya da kredinin kalan kısmı dönüştürülebilir tahvil olarak değerlendirilebilir. Gelir bağlantılı finansman, bankalar için henüz erken, girişim sermayesi yatırımcıları için yeterince iddialı olmayan erken aşama şirketler için gerçek bir çözüm sunar. Yapı yatırımcıların ve kurucuların çıkarlarını ve ihtiyaçlarını hizalar.
 
-Yatırımcıya faydası, kısmi geri ödemelerin çıkıştan önce riski azaltmasıdır. Halka arz veya stratejik satış, etki şirketleri için bazen gerçekçi çıkışlar değildir. Geri alınabilir hissede olduğu gibi, bu tür bir çıkışı ne kurucular ne de yatırımcılar tercih ediyor olabilir. Gelir bazlı finansman araçları "yapılandırılmış çıkış" olarak da görülür. Çıkış yatırımın içine yerleştirilir, bu durumda yatırımın kredi olarak geri ödenmesiyle.
+Yatırımcıya faydası, kısmi geri ödemelerin çıkıştan önce riski azaltmasıdır. Halka arz veya stratejik satış, etki şirketleri için bazen gerçekçi çıkışlar değildir. Geri alınabilir hissede olduğu gibi, bu tür bir çıkışı ne kurucular ne de yatırımcılar tercih ediyor olabilir. Gelir bağlantılı finansman araçları "yapılandırılmış çıkış" olarak da görülür. Çıkış yatırımın içine yerleştirilir, bu durumda yatırımın kredi olarak geri ödenmesiyle.
 
 ## Borç ve sermaye finansmanının ötesine geçin
 
