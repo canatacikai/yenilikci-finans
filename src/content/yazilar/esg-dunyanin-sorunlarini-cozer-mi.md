@@ -1,8 +1,8 @@
 ---
-baslik: "ESG dünyanın sorunlarını çözer mi?"
+baslik: "ÇSY dünyanın sorunlarını çözer mi?"
 ozet: "Şirketler asıl faaliyet alanlarının dışında da değer yaratmaktan ve daha geniş bir etki sağlamaktan sorumlu olmalı mı? Yoksa bu, etki odaklı kuruluşların işi mi?"
 tarih: 2026-12-08
-etiketler: ["ESG", "Etki yatırımı"]
+etiketler: ["ÇSY", "Etki yatırımı"]
 kapak: "/gorseller/kapak-esg.jpg"
 kapakAciklama: "Ascension Adası'nda rüzgar türbinleri"
 kapakKaynak: "Fotoğraf: ABD Hava Kuvvetleri, Lance Chung, Wikimedia Commons, kamu malı"
@@ -10,7 +10,7 @@ kapakKaynak: "Fotoğraf: ABD Hava Kuvvetleri, Lance Chung, Wikimedia Commons, ka
 
 Bu soruyu bir yönetim ekibi bana sordu. Genel düşüncelerimi bu kısa yazıda paylaşmak istiyorum.
 
-Çevresel, Sosyal ve Yönetişim (ESG; Türkçe kısaltmasıyla ÇSY), çevresinde yaratılan beklentiye rağmen toplumun daha geniş sorunlarında sınırlı ilerleme sağlayacak diye düşünüyorum. Buna karşılık, işletmelerin insanlar ve gezegen üzerindeki olumlu ve olumsuz etkisine dair farkındalığın yayılmasını hızlandıracak.
+Çevresel, Sosyal ve Yönetişim (ÇSY; İngilizce ESG), çevresinde yaratılan beklentiye rağmen toplumun daha geniş sorunlarında sınırlı ilerleme sağlayacak diye düşünüyorum. Buna karşılık, işletmelerin insanlar ve gezegen üzerindeki olumlu ve olumsuz etkisine dair farkındalığın yayılmasını hızlandıracak.
 
 Zemin, sosyal sorumlu yatırım (SRI) ve kurumsal sosyal sorumluluk (KSS) dönemlerindeki önceki heyecan dalgalarına göre daha olgun. Sosyal medyanın gücü, öne çıkan adaletsizlik olaylarıyla zaten yükselmiş olan kamuoyu duyarlılığı ve yıkıcı iklim olaylarının haberleri farkındalığı artıracak. İşletmelerden, ÇSY ölçütlerinin çok ötesinde, etkilerine daha fazla odaklanmaları yönünde beklenti de yükselecek.
 
