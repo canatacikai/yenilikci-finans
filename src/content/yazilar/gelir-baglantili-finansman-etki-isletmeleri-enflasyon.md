@@ -1,12 +1,12 @@
 ---
 baslik: "Gelir bağlantılı finansman: teminatsız işletmeler, enflasyon riski ve Türkiye'ye uyarlama koşulları"
 ozet: "Gelir bağlantılı finansmanda yatırımcı parayı verir, işletme cirosunun belirli bir yüzdesi ile geri öder ve toplam ödeme bir tavana ulaşınca ilişki biter. Yazı yapıyı varsayımsal bir örnekle açıyor, yıllık yüzde 30 enflasyonda sabit tavanın yatırımcıya yüklediği riski hesaplıyor ve Türkiye'ye taşınması için gereken koşulları sıralıyor."
-tarih: 2026-12-18
+tarih: "2026-12-16"
 etiketler: ["gelir bağlantılı finansman", "teminatsız işletmeler", "enflasyon", "etki işletmeleri", "Türkiye"]
 kapak: "/gorseller/kapak-gelir-baglantili-finansman-etki-isletmeleri-enflasyon.jpg"
-kapakAciklama: "Bir fırının tezgâhında, taze pişmiş çeşitli ekmekler ve hamur işleri sergileniyor."
-kapakKaynak: "Pexels, Pixabay, Pixabay Content License"
-kapakBaglanti: "https://pixabay.com/photos/bakery-breads-assorted-assortment-1868925/"
+kapakAciklama: "Bir müşterinin banka kartını ödeme terminaline yaklaştırarak temassız ödeme yaptığı elin yakından çekilmiş görüntüsü."
+kapakKaynak: "flyerwerk, Pixabay, Pixabay Content License"
+kapakBaglanti: "https://pixabay.com/photos/ec-cash-card-payment-money-cashless-1750490/"
 ---
 
 Düzenli satış yapan ama teminatı olmayan bir işletme için banka kredisi de risk sermayesi (venture capital) de çoğu zaman uymuyor. Gelir bağlantılı finansman (revenue-based financing) bu işletmelerin finansmana ulaşabilmesi için bir yol olabilir. Yatırımcı parayı verir, işletme cirosunun belirli bir yüzdesi ile geri öder, toplam ödeme önceden konan bir tavana ulaşınca ilişki biter. Önce yapı küçük bir örnekle anlatılıyor. Sonra enflasyonun bu yapıda kimde kaldığına bakılıyor. En sonda yapının kime uyduğu ve Türkiye'ye hangi koşulla taşınabileceği yazılıyor.
