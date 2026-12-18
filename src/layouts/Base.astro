@@ -2,9 +2,10 @@
 import '../styles/global.css';
 import { base, u } from '../lib/util';
 import Bulten from '../components/Bulten.astro';
-interface Props { title?: string; description?: string; image?: string; keywords?: string; noindex?: boolean; }
+import Sidebar from '../components/Sidebar.astro';
+interface Props { current?: string; title?: string; description?: string; image?: string; keywords?: string; noindex?: boolean; }
 const defaultKeywords = 'etki yatırımı, yenilikçi finansman, sonuç odaklı sözleşme, geri alınabilir hibe, gelir bağlantılı finansman, karma finansman, etki bağlantılı finansman, Can Atacık, Alethina';
-const { title, description = 'Etki yatırımı ve yenilikçi finans üzerine notlar ve güncellemeler.', image, keywords, noindex } = Astro.props;
+const { current = '', title, description = 'Etki yatırımı ve yenilikçi finans üzerine notlar ve güncellemeler.', image, keywords, noindex } = Astro.props;
 const siteName = 'Yenilikçi Finans';
 const fullTitle = title ? `${title} | ${siteName}` : siteName;
 const path = Astro.url.pathname.slice(base.length) || '/';
@@ -52,7 +53,10 @@ const ogImage = image ? new URL(u(image), Astro.site) : null;
         </figure>
       </div>
     </aside>
-    <main><slot /></main>
+    <div class="shell">
+      <Sidebar current={current} />
+      <main><slot /></main>
+    </div>
     <Bulten />
     <footer>
       <div class="wrap foot">

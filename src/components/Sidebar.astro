@@ -1,0 +1,36 @@
+---
+import { getCollection } from 'astro:content';
+import { u, slug } from '../lib/util';
+import { kategoriler, digerKategori, kategorilerOf } from '../lib/kategoriler';
+const { current = '' } = Astro.props;
+const posts = (await getCollection('yazilar', ({ data }) => !data.taslak)).sort((a, b) => b.data.tarih.valueOf() - a.data.tarih.valueOf());
+const names = [...kategoriler.map((k) => k.ad), digerKategori];
+const groups = names.map((ad) => ({ ad, items: posts.filter((p) => kategorilerOf(p).includes(ad)) })).filter((g) => g.items.length);
+const activeCat = groups.find((g) => g.items.some((p) => p.id === current))?.ad;
+---
+<details class="side-wrap" open>
+  <summary class="side-toggle">Menü ve arama</summary>
+  <div class="sidebar" role="navigation" aria-label="Yazı menüsü">
+    <div class="side-search">
+      <label for="arama" class="side-label">Sitede ara</label>
+      <div id="search"></div>
+    </div>
+    <a class="side-all" href={u('/')}>Tüm yazılar <span>{posts.length}</span></a>
+    <p class="side-label">Kategoriler</p>
+    {groups.map((g) => (
+      <details class="side-cat" open={g.ad === activeCat}>
+        <summary><a href={u(`/kategori/${slug(g.ad)}/`)}>{g.ad}</a><span>{g.items.length}</span></summary>
+        <ul>{g.items.map((p) => <li><a href={u(`/yazilar/${p.id}/`)} aria-current={p.id === current ? 'page' : undefined}>{p.data.baslik}</a></li>)}</ul>
+      </details>
+    ))}
+  </div>
+</details>
+<link href={u('/pagefind/pagefind-ui.css')} rel="stylesheet" />
+<script is:inline define:vars={{ ph: u('/pagefind/pagefind-ui.js') }}>
+  (function () {
+    var s = document.createElement('script'); s.src = ph;
+    s.onload = function () { new PagefindUI({ element: '#search', showImages: false, showSubResults: false, resetStyles: false, translations: { placeholder: 'Yazılarda ara', clear_search: 'Temizle', load_more: 'Daha fazla sonuç', search_label: 'Sitede ara', zero_results: '[SEARCH_TERM] için sonuç yok', many_results: '[COUNT] sonuç: [SEARCH_TERM]', one_result: '[COUNT] sonuç: [SEARCH_TERM]', searching: '[SEARCH_TERM] aranıyor...' } }); };
+    document.head.appendChild(s);
+    if (window.matchMedia('(max-width: 999px)').matches) { var d = document.querySelector('.side-wrap'); if (d) d.removeAttribute('open'); }
+  })();
+</script>

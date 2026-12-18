@@ -8,6 +8,7 @@ const yazilar = defineCollection({
     ozet: z.string(),
     tarih: z.coerce.date(),
     etiketler: z.array(z.string()).default([]),
+    kategori: z.array(z.string()).optional(),
     kapak: z.string().optional(),
     kapakAciklama: z.string().optional(),
     kapakKaynak: z.string().optional(),

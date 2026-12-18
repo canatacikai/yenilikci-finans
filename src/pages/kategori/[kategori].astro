@@ -1,0 +1,26 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Motif from '../../components/Motif.astro';
+import PostCard from '../../components/PostCard.astro';
+import { slug } from '../../lib/util';
+import { kategoriler, digerKategori, kategorilerOf } from '../../lib/kategoriler';
+export async function getStaticPaths() {
+  const posts = (await getCollection('yazilar', ({ data }) => !data.taslak)).sort((a, b) => b.data.tarih.valueOf() - a.data.tarih.valueOf());
+  const names = [...kategoriler.map((k) => k.ad), digerKategori];
+  return names.map((ad) => ({ ad, items: posts.filter((p) => kategorilerOf(p).includes(ad)) })).filter((g) => g.items.length)
+    .map((g) => ({ params: { kategori: slug(g.ad) }, props: { name: g.ad, aciklama: kategoriler.find((k) => k.ad === g.ad)?.aciklama ?? '', posts: g.items } }));
+}
+const { name, aciklama, posts } = Astro.props;
+---
+<Base title={name} description={aciklama || `${name} kategorisindeki yazılar`}>
+  <section class="hero hero-small">
+    <Motif seed={`kategori-${name}`} rings={10} />
+    <div class="wrap hero-in">
+      <p class="eyebrow">Kategori</p>
+      <h1>{name}</h1>
+      {aciklama && <p class="sub">{aciklama}</p>}
+    </div>
+  </section>
+  <section class="list"><div class="wrap"><div class="grid">{posts.map((p) => <PostCard post={p} />)}</div></div></section>
+</Base>

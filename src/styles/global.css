@@ -200,3 +200,28 @@ footer a:hover { color: var(--green); }
 .legal th { width: 30%; color: var(--ink-soft); font-weight: 600; }
 .legal .meta { color: var(--ink-soft); font-size: .88rem; }
 .hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+
+
+/* shell: left menu + content */
+.shell { display: block; }
+.side-wrap { border-bottom: 1px solid var(--line); background: var(--wash); }
+.side-toggle { cursor: pointer; padding: .8rem 1.5rem; font-size: .8rem; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-soft); }
+.sidebar { padding: .4rem 1.5rem 1.2rem; font-size: .92rem; }
+.side-label { font-size: .7rem; letter-spacing: .16em; text-transform: uppercase; color: var(--ink-soft); margin: 1.1rem 0 .4rem; display: block; }
+.side-all { display: flex; justify-content: space-between; padding: .45rem 0; font-weight: 600; text-decoration: none; border-bottom: 1px solid var(--line); }
+.side-all span, .side-cat summary span { color: var(--ink-soft); font-size: .8rem; }
+.side-cat { border-bottom: 1px solid var(--line); }
+.side-cat summary { display: flex; justify-content: space-between; align-items: center; cursor: pointer; padding: .55rem 0; list-style: none; }
+.side-cat summary::-webkit-details-marker { display: none; }
+.side-cat summary a { text-decoration: none; font-weight: 600; }
+.side-cat ul { list-style: none; margin: 0 0 .6rem; padding: 0; }
+.side-cat li a { display: block; padding: .3rem 0 .3rem .8rem; border-left: 2px solid var(--line); color: var(--ink-soft); text-decoration: none; line-height: 1.35; }
+.side-cat li a:hover { color: var(--ink); border-left-color: var(--green); }
+.side-cat li a[aria-current] { color: var(--ink); border-left-color: var(--ink); font-weight: 600; }
+.side-wrap { --pagefind-ui-scale: .85; --pagefind-ui-primary: #133144; --pagefind-ui-text: #133144; --pagefind-ui-background: #fff; --pagefind-ui-border: #dde5e2; --pagefind-ui-tag: #d8e6eb; --pagefind-ui-border-radius: 6px; --pagefind-ui-font: inherit; }
+@media (min-width: 1000px) {
+  .shell { display: grid; grid-template-columns: 300px minmax(0, 1fr); align-items: start; }
+  .side-wrap { position: sticky; top: 0; max-height: 100vh; overflow-y: auto; border-bottom: 0; border-right: 1px solid var(--line); align-self: stretch; }
+  .side-toggle { display: none; }
+  .sidebar { padding-top: 1.4rem; }
+}

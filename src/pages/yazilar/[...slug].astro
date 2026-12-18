@@ -11,8 +11,8 @@ const { post } = Astro.props;
 const { Content } = await render(post);
 const mins = readingTime(post.body ?? '');
 ---
-<Base title={post.data.baslik} description={post.data.ozet} image={post.data.kapak}>
-  <article class="post">
+<Base current={post.id} title={post.data.baslik} description={post.data.ozet} image={post.data.kapak}>
+  <article class="post" data-pagefind-body>
     <header class="post-hero">
       <Motif seed={post.id} rings={12} />
       <div class="wrap post-hero-in">
