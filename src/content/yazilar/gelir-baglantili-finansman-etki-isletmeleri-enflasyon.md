@@ -4,9 +4,9 @@ ozet: "Gelir bağlantılı finansmanda yatırımcı parayı verir, işletme ciro
 tarih: "2026-12-16"
 etiketler: ["gelir bağlantılı finansman", "teminatsız işletmeler", "enflasyon", "etki işletmeleri", "Türkiye"]
 kapak: "/gorseller/kapak-gelir-baglantili-finansman-etki-isletmeleri-enflasyon.jpg"
-kapakAciklama: "Bir müşterinin banka kartını ödeme terminaline yaklaştırarak temassız ödeme yaptığı elin yakından çekilmiş görüntüsü."
-kapakKaynak: "flyerwerk, Pixabay, Pixabay Content License"
-kapakBaglanti: "https://pixabay.com/photos/ec-cash-card-payment-money-cashless-1750490/"
+kapakAciklama: "Ofis masasında duran bir hesap makinesi ile yanındaki fiş ya da fatura belgesinin yakından çekilmiş fotoğrafı."
+kapakKaynak: "blickpixel, Pixabay, Pixabay Content License"
+kapakBaglanti: "https://pixabay.com/photos/calculator-pay-receipt-bills-debts-453792/"
 ---
 
 Düzenli satış yapan ama teminatı olmayan bir işletme için banka kredisi de risk sermayesi (venture capital) de çoğu zaman uymuyor. Gelir bağlantılı finansman (revenue-based financing) bu işletmelerin finansmana ulaşabilmesi için bir yol olabilir. Yatırımcı parayı verir, işletme cirosunun belirli bir yüzdesi ile geri öder, toplam ödeme önceden konan bir tavana ulaşınca ilişki biter. Önce yapı küçük bir örnekle anlatılıyor. Sonra enflasyonun bu yapıda kimde kaldığına bakılıyor. En sonda yapının kime uyduğu ve Türkiye'ye hangi koşulla taşınabileceği yazılıyor.
