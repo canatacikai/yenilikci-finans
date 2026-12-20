@@ -1,5 +1,5 @@
 ---
-baslik: "Sosyal etki tahvili iki örnekte: Peterborough'da sosyal yatırımcı, Gergedan Tahvili'nde ana parası korunan ihraç"
+baslik: "İki örnekte sosyal etki tahvili: Peterborough'da sosyal yatırımcı, Gergedan Tahvili'nde ana parası korunan ihraç"
 ozet: "Sosyal etki tahvili, sonuç doğrulanmadan önce gereken parayı yatırımcıdan alır ve sonuç fonlayıcının ödemesiyle geri döndürür. Yazı, Peterborough'daki sosyal yatırımcı modelini Dünya Bankası'nın ana parası korunan Gergedan Tahvili ile karşılaştırıyor ve Türkiye için koşulları tartışıyor."
 tarih: 2026-12-20
 etiketler: ["sosyal etki tahvili", "sonuç odaklı sözleşme", "Dünya Bankası", "Peterborough", "Gergedan Tahvili"]
