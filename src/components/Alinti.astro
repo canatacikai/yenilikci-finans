@@ -1,0 +1,13 @@
+---
+interface Props { variant?: 'band' | 'line'; }
+const { variant = 'line' } = Astro.props;
+---
+<aside class={`alinti alinti-${variant}`} aria-label="Alıntı">
+  <div class="wrap alinti-in">
+    <span class="alinti-mark" aria-hidden="true">&ldquo;</span>
+    <figure>
+      <blockquote lang="tr">Ekonomi bir kere tasarlandıysa, yeniden tasarlanabilir. Şu anki işleyişte doğal, değişemez ya da kaçınılamaz hiçbir şey yok. İşler hep böyle olmadı ve başka seçenekler mümkün.</blockquote>
+      <figcaption class="alinti-src">Kate Raworth'un önsözünden. Kitap: <a href="https://bravenewcapital.co" rel="noopener"><cite>Brave New Capital</cite></a>, Aunnie Patton Power ve Erinch Sahan</figcaption>
+    </figure>
+  </div>
+</aside>

@@ -3,13 +3,14 @@ import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import Motif from '../components/Motif.astro';
 import PostCard from '../components/PostCard.astro';
+import Alinti from '../components/Alinti.astro';
 import { u, slug } from '../lib/util';
 const posts = (await getCollection('yazilar', ({ data }) => !data.taslak))
   .sort((a, b) => b.data.tarih.valueOf() - a.data.tarih.valueOf());
 const [first, ...rest] = posts;
 const tags = [...new Set(posts.flatMap((p) => p.data.etiketler))];
 ---
-<Base>
+<Base hideFooterQuote>
   <section class="hero">
     <Motif seed="yenilikci-finans-hero" rings={14} />
     <div class="wrap hero-in">
@@ -31,6 +32,7 @@ const tags = [...new Set(posts.flatMap((p) => p.data.etiketler))];
   <section class="list">
     <div class="wrap">
       {first && <div class="reveal"><PostCard post={first} featured /></div>}
+      <Alinti variant="band" />
       {rest.length > 0 && (
         <div class="grid">{rest.map((p) => <div class="reveal"><PostCard post={p} /></div>)}</div>
       )}
