@@ -233,3 +233,9 @@ footer a:hover { color: var(--green); }
 .alinti-line blockquote { font-size: .9rem; line-height: 1.5; max-width: 90ch; }
 .alinti-line .alinti-src { margin: .25rem 0 0; font-size: .72rem; }
 @media (max-width: 560px) { .alinti-band .alinti-in { grid-template-columns: 1fr; } .alinti-band .alinti-mark { font-size: 3.2rem; height: 1.8rem; } }
+
+@media (max-width: 700px) {
+  .topics .wrap { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+  .topics .wrap::-webkit-scrollbar { display: none; }
+  .topics .tag, .topics-label { flex: 0 0 auto; white-space: nowrap; }
+}

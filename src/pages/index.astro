@@ -8,7 +8,12 @@ import { u, slug } from '../lib/util';
 const posts = (await getCollection('yazilar', ({ data }) => !data.taslak))
   .sort((a, b) => b.data.tarih.valueOf() - a.data.tarih.valueOf());
 const [first, ...rest] = posts;
-const tags = [...new Set(posts.flatMap((p) => p.data.etiketler))];
+const counts = new Map<string, { ad: string; n: number }>();
+for (const t of posts.flatMap((p) => p.data.etiketler)) {
+  const k = slug(t); const c = counts.get(k);
+  if (c) c.n++; else counts.set(k, { ad: t, n: 1 });
+}
+const tags = [...counts.values()].sort((a, b) => b.n - a.n || a.ad.localeCompare(b.ad, 'tr')).map((c) => c.ad);
 ---
 <Base hideFooterQuote>
   <section class="hero">
