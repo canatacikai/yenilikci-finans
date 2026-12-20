@@ -2,7 +2,7 @@
 baslik: "İslami finans için beklenmedik bir fırsat: USAID'in bıraktığı boşluk"
 ozet: "Kalkınma finansmanında açılan boşluk, İslami finans için yeni bir rol ve fırsat yaratıyor. Bu iki taraf için de iyi bir gelişme."
 tarih: 2026-12-08
-etiketler: ["İslami finans", "Zekât", "Sonuç odaklı sözleşme"]
+etiketler: ["İslami finans", "Sonuç odaklı sözleşme"]
 kapak: "/gorseller/kapak-islami-finans.jpg"
 kapakAciklama: "Süleymaniye Camii kubbesi, İstanbul"
 kapakKaynak: "Fotoğraf: Alvesgaspar, Wikimedia Commons, CC BY-SA 4.0"

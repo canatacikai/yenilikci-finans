@@ -13,7 +13,7 @@ for (const t of posts.flatMap((p) => p.data.etiketler)) {
   const k = slug(t); const c = counts.get(k);
   if (c) c.n++; else counts.set(k, { ad: t, n: 1 });
 }
-const tags = [...counts.values()].sort((a, b) => b.n - a.n || a.ad.localeCompare(b.ad, 'tr')).map((c) => c.ad);
+const tags = [...counts.values()].sort((a, b) => b.n - a.n || a.ad.localeCompare(b.ad, 'tr')).slice(0, 8);
 ---
 <Base hideFooterQuote>
   <section class="hero">
@@ -29,7 +29,7 @@ const tags = [...counts.values()].sort((a, b) => b.n - a.n || a.ad.localeCompare
     <section class="topics">
       <div class="wrap">
         <span class="topics-label">Konular</span>
-        {tags.map((t) => <a class="tag" href={u(`/etiketler/${slug(t)}/`)}>{t}</a>)}
+        {tags.map((t) => <a class="tag" href={u(`/etiketler/${slug(t.ad)}/`)}>{t.ad} <small>{t.n}</small></a>)}
       </div>
     </section>
   )}

@@ -2,7 +2,7 @@
 baslik: "Borç ve sermaye finansmanının ötesine geçin"
 ozet: "Yatırımcıların, girişimlerin ve sosyal girişimlerin çoğu finansmana ulaşmanın tek yolunun borç almak ya da hisse satışıyla sermaye almak olduğunu düşünür. Oysa durum böyle değil."
 tarih: 2026-12-08
-etiketler: ["Yenilikçi finansman", "Mezzanine", "Geri bağışlanabilir kredi"]
+etiketler: ["Yenilikçi finansman", "Hisse benzeri araçlar"]
 kapak: "/gorseller/kapak-borc-ve-hisse.jpg"
 kapakAciklama: "Boğaz Köprüsü inşaat halinde, 1973: tabliye henüz birleşmemiş"
 kapakKaynak: "Fotoğraf: JoopAnt, Wikimedia Commons, CC BY-SA 4.0"

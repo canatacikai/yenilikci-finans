@@ -239,3 +239,15 @@ footer a:hover { color: var(--green); }
   .topics .wrap::-webkit-scrollbar { display: none; }
   .topics .tag, .topics-label { flex: 0 0 auto; white-space: nowrap; }
 }
+
+/* alignment pass: header, sidebar and content share one grid */
+.site-header .wrap { max-width: none; padding-left: 1.5rem; padding-right: 2rem; }
+.topics .tag small { opacity: .6; margin-left: .25rem; font-size: .85em; }
+.sidebar { --row: 2.9rem; }
+.side-search { margin-bottom: 1.2rem; }
+.side-label { margin: 0 0 .5rem; line-height: 1.2; }
+.side-all, .side-cat summary { min-height: var(--row); padding: 0; align-items: center; display: flex; justify-content: space-between; box-sizing: border-box; font-size: .95rem; }
+.side-all { margin-bottom: 1.4rem; border-top: 1px solid var(--line); }
+.side-cat summary a, .side-all { font-weight: 600; }
+.side-cat summary span, .side-all span { min-width: 1.2rem; text-align: right; }
+@media (min-width: 1000px) { .sidebar { padding: 1.6rem 1.5rem 2rem; } .hero { padding-top: 3.9rem; } }

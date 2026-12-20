@@ -2,7 +2,7 @@
 baslik: "Girişim sermayesi yatırımlarını yeniden düşünmek: etki girişimleri için gelir bağlantılı finansman"
 ozet: "Girişim sermayesi girişimlerin ve yatırımcıların yalnızca küçük bir kısmına hizmet edecek şekilde tasarlandı. Geri kalanlar kaynaksız kalıyor."
 tarih: 2026-12-08
-etiketler: ["Gelir bağlantılı finansman", "Girişim sermayesi"]
+etiketler: ["Gelir bağlantılı finansman"]
 kapak: "/gorseller/kapak-gelir-bazli.jpg"
 kapakAciklama: "Tepsideki fidanlar"
 kapakKaynak: "Fotoğraf: Dr. Chinchu C., Wikimedia Commons, CC BY-SA 3.0"

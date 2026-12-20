@@ -2,7 +2,7 @@
 baslik: "Geleneksel girişim sermayesine alternatifler: geri alınabilir hisse"
 ozet: "Bazı girişimciler sahipliği ve karar verme gücünü süresiz olarak devretmek istemez. Geri alınabilir hisse, yatırımcıya halka arz ya da satın alma gerektirmeyen bir çıkış sunar."
 tarih: 2026-12-08
-etiketler: ["Geri alınabilir hisse", "Girişim sermayesi", "İklim girişimleri"]
+etiketler: ["Hisse benzeri araçlar", "İklim finansmanı"]
 kapak: "/gorseller/kapak-geri-alinabilir-hisse.jpg"
 kapakAciklama: "Pera Palace Hôtel de Constantinople hisse senedi, 1922"
 kapakKaynak: "Tarama: EDHAM e.V., Wikimedia Commons, kamu malı"

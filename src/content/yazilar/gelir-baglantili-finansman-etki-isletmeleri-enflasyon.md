@@ -2,7 +2,7 @@
 baslik: "Gelir bağlantılı finansmanda yapılandırılmış çıkış: yatırımcı satış ya da halka arz olmadan nasıl çıkar"
 ozet: "Şirketin tamamının satılmasını ya da yatırımcının hisselerini satmasını planlamayan ve nakit akışı düzensiz olan şirketler çıkış beklentisi nedeniyle hisse yatırımına, ödeme düzensizliği nedeniyle de banka kredisine uymuyor. Gelir bağlantılı finansman, çıkışı ciro yüzdesi ve geri ödeme tavanıyla sözleşmeye yazarak bu boşluğu dolduruyor. Yazı varsayımsal bir örnekle yapıyı, enflasyonun etkisini ve Türkiye'ye taşınma koşullarını ele alıyor."
 tarih: 2026-12-18
-etiketler: ["gelir bağlantılı finansman", "yapılandırılmış çıkış", "geri ödeme tavanı", "enflasyon", "etki işletmeleri"]
+etiketler: ["Gelir bağlantılı finansman"]
 kapak: "/gorseller/kapak-gelir-baglantili-finansman-etki-isletmeleri-enflasyon.jpg"
 kapakAciklama: "Bir mağazada bir kişi POS cihazını kullanarak ödeme işlemi yapıyor."
 kapakKaynak: "Simon Kadula, Unsplash, Unsplash License"

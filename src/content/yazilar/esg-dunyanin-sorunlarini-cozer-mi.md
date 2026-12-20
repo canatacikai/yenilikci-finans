@@ -2,7 +2,7 @@
 baslik: "ÇSY dünyanın sorunlarını çözer mi?"
 ozet: "Şirketler asıl faaliyet alanlarının dışında da değer yaratmaktan ve daha geniş bir etki sağlamaktan sorumlu olmalı mı? Yoksa bu, etki odaklı kuruluşların işi mi?"
 tarih: 2026-12-08
-etiketler: ["ÇSY", "Etki yatırımı"]
+etiketler: ["Etki yatırımı"]
 kapak: "/gorseller/kapak-esg.jpg"
 kapakAciklama: "Ascension Adası'nda rüzgar türbinleri"
 kapakKaynak: "Fotoğraf: ABD Hava Kuvvetleri, Lance Chung, Wikimedia Commons, kamu malı"
