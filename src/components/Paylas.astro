@@ -1,0 +1,28 @@
+---
+const { baslik, url } = Astro.props;
+const metin = `${baslik}`;
+const li = `https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(url)}`;
+const x = `https://twitter.com/intent/tweet?text=${encodeURIComponent(metin)}&url=${encodeURIComponent(url)}`;
+---
+<div class="share" data-url={url} data-text={metin}>
+  <span class="share-label">Yazıyı paylaş</span>
+  <a class="share-btn" href={li} target="_blank" rel="noopener noreferrer" aria-label="LinkedIn'de paylaş">LinkedIn</a>
+  <a class="share-btn" href={x} target="_blank" rel="noopener noreferrer" aria-label="X'te paylaş">X</a>
+  <button class="share-btn" type="button" data-instagram aria-label="Instagram için paylaş">Instagram</button>
+  <span class="share-note" role="status" aria-live="polite"></span>
+</div>
+<script>
+  document.querySelectorAll<HTMLElement>('.share').forEach((box) => {
+    const btn = box.querySelector<HTMLButtonElement>('[data-instagram]');
+    const note = box.querySelector<HTMLElement>('.share-note');
+    btn?.addEventListener('click', async () => {
+      const url = box.dataset.url ?? location.href;
+      const text = box.dataset.text ?? document.title;
+      try {
+        if (navigator.share && /Android|iPhone|iPad/i.test(navigator.userAgent)) { await navigator.share({ title: text, text, url }); return; }
+      } catch { return; }
+      try { await navigator.clipboard.writeText(`${text}\n${url}`); if (note) note.textContent = 'Metin ve bağlantı kopyalandı. Instagram\'da hikâyeye veya mesaja yapıştırılabilir.'; }
+      catch { if (note) note.textContent = url; }
+    });
+  });
+</script>

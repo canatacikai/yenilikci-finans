@@ -2,6 +2,7 @@
 import { getCollection, render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import Motif from '../../components/Motif.astro';
+import Paylas from '../../components/Paylas.astro';
 import { base, u, fmtDate, readingTime, slug } from '../../lib/util';
 export async function getStaticPaths() {
   const posts = await getCollection('yazilar', ({ data }) => !data.taslak);
@@ -9,6 +10,7 @@ export async function getStaticPaths() {
 }
 const { post } = Astro.props;
 const { Content } = await render(post);
+const sayfa = new URL(u(`/yazilar/${post.id}/`), Astro.site).href;
 const mins = readingTime(post.body ?? '');
 ---
 <Base current={post.id} title={post.data.baslik} description={post.data.ozet} image={post.data.kapak}>
@@ -27,6 +29,7 @@ const mins = readingTime(post.body ?? '');
         <figure class="cover" style={post.data.kapakOdak ? `--focus:${post.data.kapakOdak}` : undefined}><img src={base + post.data.kapak} alt={post.data.kapakAciklama ?? ''} />{post.data.kapakKaynak && <figcaption>{post.data.kapakKaynak}</figcaption>}</figure>
       )}
       <div class="prose"><Content /></div>
+      <Paylas baslik={post.data.baslik} url={sayfa} />
       <div class="post-end">
         {post.data.kapak && post.data.kapakKaynak && (
           <p class="credit"><span>Kapak görseli</span> {post.data.kapakAciklama}. {post.data.kapakBaglanti ? <a href={post.data.kapakBaglanti} rel="noopener">{post.data.kapakKaynak}</a> : post.data.kapakKaynak}.</p>
