@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yenilikcifinans.org/sitemap-index.xml
