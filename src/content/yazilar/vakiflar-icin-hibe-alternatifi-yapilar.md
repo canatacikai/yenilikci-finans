@@ -2,7 +2,7 @@
 baslik: "Hibenin ötesinde vakıf finansmanı: sonuç odaklı sözleşme, etki bağlantılı finansman ve geri bağışlanabilir hibe"
 ozet: "Resmi kalkınma yardımlarının düştüğü bir dönemde vakıfların hibe dışındaki üç yapıda nasıl yer alabileceği, Educate Girls, Root Capital, Revolve Fund ve İstanbul Kodluyor örnekleriyle anlatılıyor. Yazı her yapının maliyetini ve sınırlarını da ele alıp Türkiye için koşulları değerlendiriyor."
 tarih: 2026-12-20
-etiketler: ["vakıflar", "karma finansman", "sonuç odaklı sözleşme", "etki bağlantılı finansman", "geri bağışlanabilir hibe"]
+etiketler: ["Vakıflar ve hayırseverlik", "Sonuç odaklı sözleşme", "Geri bağışlanabilir hibe ve kredi"]
 kapak: "/gorseller/kapak-vakiflar-icin-hibe-alternatifi-yapilar.jpg"
 kapakAciklama: "Soldaki büyük daireden (vakıf) üç yola ayrılan oklar; basamaklı çubuklara (sonuç odaklı sözleşme), birbirine bağlı düğümlere (etki bağlantılı finansman) ve kendi etrafında dönen halkaya (geri bağışlanabilir hibe) ulaşıyor."
 kapakKaynak: "Alethina tasarımı"
