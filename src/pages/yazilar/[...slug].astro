@@ -25,6 +25,7 @@ const mins = readingTime(post.body ?? '');
       </div>
     </header>
     <div class="wrap">
+      <Paylas baslik={post.data.baslik} url={sayfa} konum="ust" />
       {post.data.kapak && (
         <figure class="cover" style={post.data.kapakOdak ? `--focus:${post.data.kapakOdak}` : undefined}><img src={base + post.data.kapak} alt={post.data.kapakAciklama ?? ''} />{post.data.kapakKaynak && <figcaption>{post.data.kapakKaynak}</figcaption>}</figure>
       )}

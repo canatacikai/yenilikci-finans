@@ -257,8 +257,11 @@ footer a:hover { color: var(--green); }
 .grid .card p { display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; flex: none; min-height: calc(4 * 1.6em); line-height: 1.6; }
 .grid .card .tags { margin-top: auto; }
 
-.share { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; max-width: var(--measure); margin: 2.5rem 0 1rem; padding-top: 1.2rem; border-top: 1px solid var(--line); }
-.share-label { font-size: .8rem; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-soft); margin-right: .3rem; }
-.share-btn { font: inherit; font-size: .85rem; line-height: 1; padding: .55rem .95rem; border: 1px solid var(--ink); border-radius: 999px; background: transparent; color: var(--ink); text-decoration: none; cursor: pointer; }
-.share-btn:hover { background: var(--ink); color: #fff; }
+.share { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; max-width: var(--measure); }
+.share-alt { margin: 2.5rem 0 1rem; padding-top: 1.2rem; border-top: 1px solid var(--line); }
+.share-ust { margin: 1.2rem 0 1.4rem; }
+.share-btn { display: inline-flex; align-items: center; justify-content: center; width: 2.4rem; height: 2.4rem; padding: 0; border: 1px solid var(--ink); border-radius: 50%; background: transparent; color: var(--ink); cursor: pointer; }
+.share-btn svg { width: 1.05rem; height: 1.05rem; }
+.share-btn:hover, .share-btn:focus-visible { background: var(--ink); color: #fff; }
 .share-note { flex-basis: 100%; font-size: .8rem; color: var(--ink-soft); min-height: 1.2em; }
+.share-ust .share-note:empty { display: none; }
