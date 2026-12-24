@@ -1,4 +1,5 @@
 User-agent: *
+Disallow: /dikte/
 Allow: /
 
 Sitemap: https://yenilikcifinans.org/sitemap-index.xml
