@@ -7,6 +7,7 @@ kapak: "/gorseller/kapak-sosyal-etki-tahvilleri-sonuc-odakli-sozlesme-ticari-yat
 kapakAciklama: "Açık bir arazide yan yana duran gri bir gergedan ile yavrusu."
 kapakKaynak: "David Clode, Unsplash, Unsplash License"
 kapakBaglanti: "https://unsplash.com/photos/gray-rhinoceros-parent-and-offspring-on-field-zsalJqyCY8M?utm_source=yenilikcifinans&utm_medium=referral"
+taslak: true
 ---
 
 Sosyal etki tahvili (social impact bond), sonuç alınmadan önce harcanması gereken parayı bir sosyal yatırımcıdan alır. Sonuç bağımsız olarak doğrulandıktan sonra bu para, sonuç fonlayıcının (outcome funder) ödemesiyle yatırımcıya döner. Adında tahvil geçse de her örnekte klasik bir borç senedi yoktur: ilkinde yatırımcı parasını kaybetme riskini üstleniyor, ikincisinde ise gerçek bir tahvil çıkarılıyor. Bu yazıda iki örnek karşılaştırılıyor. İlkinde sosyal yatırımcı parayı veriyor. İkincisinde aynı iş, bir bankanın çıkardığı ve ana parası korunan bir tahvil üzerinden kurumsal yatırımcılara açılıyor.
