@@ -4,9 +4,9 @@ ozet: "Sonuç odaklı sözleşmede parayı sosyal yatırımcı önden koyuyor, f
 tarih: 2026-12-26
 etiketler: ["Sonuç odaklı sözleşme"]
 kapak: "/gorseller/kapak-sonuc-odakli-sozlesmede-riski-kim-tasiyor.jpg"
-kapakAciklama: "Ekranın önünde oturan bir kadın ve bir erkek görülüyor."
-kapakKaynak: "X, Unsplash, Unsplash License"
-kapakBaglanti: "https://unsplash.com/photos/woman-and-man-sitting-in-front-of-monitor-IgUR1iX0mqM?utm_source=yenilikcifinans&utm_medium=referral"
+kapakAciklama: "İki genç çocuk bir masada oturmuş, önlerindeki kitaba birlikte bakıyor."
+kapakKaynak: "Swastik Arora, Unsplash, Unsplash License"
+kapakBaglanti: "https://unsplash.com/photos/two-young-boys-sitting-at-a-desk-with-a-book-xMYq46yAetM?utm_source=yenilikcifinans&utm_medium=referral"
 ---
 
 İngiltere'deki Peterborough Cezaevi'nde 2010'da başlayan bir programda ödeme, verilen hizmete değil çıkan sonuca bağlandı. Yatırımcılar parayı baştan koydu. Paralarını geri alıp alamayacakları, tahliye olanların yeniden suç işleme oranına göre belli oldu.
