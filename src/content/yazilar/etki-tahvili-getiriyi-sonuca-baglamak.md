@@ -3,6 +3,10 @@ baslik: "Etki tahvili: Tahvil getirisinin bir kısmını sonuca bağlamak"
 ozet: "Gergedan, Amazon ve Cape Water tahvillerinde yatırımcı getirisinin bir kısmını çevresel sonuca bağlıyor. Yazı, projeye ne kadar para gittiğini ve başarı ödemesinin kaynağını karşılaştırıyor."
 tarih: 2026-12-26
 etiketler: ["Etki yatırımı", "İklim finansmanı"]
+kapak: "/gorseller/kapak-etki-tahvili-getiriyi-sonuca-baglamak.jpg"
+kapakAciklama: "Kuru otların arasında yan yana duran bir gergedan ile yavrusu."
+kapakKaynak: "David Clode, Unsplash, Unsplash License"
+kapakBaglanti: "https://unsplash.com/photos/gray-rhinoceros-parent-and-offspring-on-field-zsalJqyCY8M?utm_source=yenilikcifinans&utm_medium=referral"
 ---
 
 Dünya Bankası 23 Mart 2022'de 150 milyon dolarlık bir tahvil fiyatladı. [İhraç duyurusuna](https://www.worldbank.org/en/news/press-release/2022/03/23/wildlife-conservation-bond-boosts-south-africa-s-efforts-to-protect-black-rhinos-and-support-local-communities) göre bu tahvil yatırımcıya beş yıl boyunca faiz ödemiyor. Ödemeler Güney Afrika'da kara gergedanların yaşadığı iki koruma alanına gidiyor.
