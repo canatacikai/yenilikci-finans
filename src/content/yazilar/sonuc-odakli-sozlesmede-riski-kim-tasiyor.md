@@ -1,6 +1,6 @@
 ---
 baslik: "Sonuç odaklı sözleşme nasıl işler: Taraflar, risk paylaşımı ve örnekler"
-ozet: "Sonuç odaklı sözleşmede parayı sosyal yatırımcı önden koyuyor, fonlayıcı yalnızca doğrulanan sonuca ödüyor. Peterborough'dan Ruanda'ya örneklerle riskin kimde kaldığı anlatılıyor."
+ozet: "Sonuç odaklı sözleşmede parayı sosyal yatırımcı önden koyuyor, fonlayıcı yalnızca doğrulanan sonuca ödüyor. Peterborough'dan Ruanda'ya örneklerle performans riskinin nasıl paylaşıldığı ve ödemenin neye bağlandığı anlatılıyor."
 tarih: 2026-12-26
 etiketler: ["Sonuç odaklı sözleşme"]
 kapak: "/gorseller/kapak-sonuc-odakli-sozlesmede-riski-kim-tasiyor.jpg"
@@ -15,11 +15,11 @@ Bu düzenin adı sonuç odaklı sözleşme (outcomes-based contract). Sosyal bir
 
 ## Hizmeti veren kurumun finansman sorunu
 
-İşsiz gençlere eğitim veren bir dernek eğitmene, salona ve danışmana bugün para ödüyor. Gencin işe girip o işte kalması ise aylar sonra görülüyor.
+İşsiz gençlere eğitim veren bir sivil toplum kuruluşu eğitmene, salona ve danışmana bugün para ödüyor. Gencin işe girip o işte kalması ise aylar sonra görülüyor.
 
-Bir vakıf ya da kamu kurumu yalnızca sonuca ödeme yapmak isterse derneğin aradaki masrafı karşılaması gerekiyor. Birikimi olmayan dernek bunu yapamıyor. Klasik hibede ise para baştan geliyor ama program işe yaramazsa kaybı hibeyi veren taşıyor. O yüzden denenmemiş programlara para ayırmak zorlaşıyor.
+Bir vakıf ya da kamu kurumu yalnızca sonuca ödeme yapmak isterse hizmeti veren kuruluşun aradaki masrafı karşılaması gerekiyor. Birikimi olmayan kuruluş bunu yapamıyor. Klasik hibede ise para baştan geliyor ama program işe yaramazsa kaybı hibeyi veren taşıyor. O yüzden denenmemiş programlara para ayırmak zorlaşıyor.
 
-Sonuç odaklı sözleşme iki türlü kurulabiliyor. Birincisinde hizmet sağlayıcı, yani programı yürüten kurum, masrafı kendisi karşılıyor ve sonuç riskini üstleniyor. İkincisinde araya bir sosyal yatırımcı giriyor. Bu yazı ikinci türü anlatıyor. Burada dernek parayı baştan alıyor. Ödemeyi yapacak kurum, yani sonuç fonlayıcı, yalnızca gerçekleşen sonuç için ödüyor.
+Sonuç odaklı sözleşme iki türlü kurulabiliyor. Birincisinde hizmet sağlayıcı, yani programı yürüten kurum, masrafı kendisi karşılıyor ve performans riskini üstleniyor. İkincisinde araya bir sosyal yatırımcı giriyor. Bu yazı ikinci türü anlatıyor. Burada hizmet sağlayıcı parayı baştan alıyor. Ödemeyi yapacak kurum, yani sonuç fonlayıcı, yalnızca gerçekleşen sonuç için ödüyor.
 
 ## Sözleşmede kim ne yapıyor
 
@@ -38,7 +38,7 @@ Rakamlar varsayımsal. Yüz gence yönelik bir istihdam programı 10 milyon biri
 - 30 genç işte kalırsa ödeme 6 milyon birimde kalıyor. Yatırımcı 4 milyon birim kaybediyor.
 - Hiçbir genç işte kalmazsa fonlayıcı sonuç için ödeme yapmıyor. Yatırımcı 10 milyon birimin tamamını kaybediyor.
 
-Hizmet sağlayıcı bu örnekte masrafını her durumda almış oluyor. Yatırımcı olmasaydı aynı kaybı dernek taşıyacaktı.
+Hizmet sağlayıcı bu örnekte masrafını her durumda almış oluyor. Yatırımcı olmasaydı aynı kaybı hizmet sağlayıcı taşıyacaktı.
 
 ## Peterborough'da eşik ve bekleme süresi
 
@@ -52,7 +52,7 @@ Program, bir yıla kadar hapis cezası alıp tahliye olanlara destek verdi. Kat�
 
 Üçüncü grup ise sonuca bağlı ödemenin dışında kaldı. Aynı habere göre hükümet yeni bir programa geçti ve karşılaştırma yapılacak grup ortadan kalktı. Yani sözleşme, sonuçla ilgisi olmayan bir politika değişikliğinden de etkilendi.
 
-## Educate Girls'te başarının faturası
+## Educate Girls'te sonuçlar ve ödeme
 
 Hindistan'ın Racastan eyaletindeki Educate Girls programı 2015-2018 arasında yürüdü. Amaç, okul dışındaki kız çocuklarını okula kaydetmek ve çocukların okuma ve matematik düzeyini yükseltmekti.
 
@@ -60,7 +60,7 @@ Hindistan'ın Racastan eyaletindeki Educate Girls programı 2015-2018 arasında 
 
 Öğrenmede hedefin yüzde 160'ına, kayıtta yüzde 116'sına ulaşıldı. Fonlayıcı, yatırımcının koyduğu parayı 144 bin dolar getiriyle birlikte ödedi. Bu getirinin yaklaşık 46 bin doları teşvik olarak hizmet sağlayıcıya geçti.
 
-Hizmet sağlayıcının program bütçesi sonuca bağlı değildi. O yüzden hedef tutmasaydı mali kaybı yatırımcı taşıyacaktı. Hedef aşılınca da fonlayıcı daha fazla ödedi, ama getirinin bir üst sınırı vardı.
+Hizmet sağlayıcının program bütçesi sonuca bağlı değildi. O yüzden hedef tutmasaydı mali kaybı yatırımcı taşıyacaktı. Hedef aşıldı. Yatırımcı parasını getirisiyle geri aldı, hizmet sağlayıcı da teşvik aldı. Fonlayıcı ödemeyi gerçekleşen sonuca göre yaptı. Ödeme sonuçla birlikte artıyordu, ama getirinin bir üst sınırı vardı.
 
 ## Daha yeni iki program
 
@@ -78,7 +78,7 @@ Bridges Outcomes Partnerships projenin sosyal yatırımcısı. Alethina sözleş
 
 ## Yatırımcıya geçmeyen riskler
 
-Sonuç gelmezse yatırımcı para kaybediyor. Ama iş bulamayan genç ya da okumayı öğrenemeyen çocuk da kaybediyor. Sözleşme bu kaybı karşılamıyor.
+Sonuç gelmezse yatırımcı para kaybediyor. Sözleşme bu mali riskin kimde olduğunu belirliyor. Katılımcıların programdan beklenen faydayı görememesi ise sözleşmenin karşıladığı bir kayıp değil.
 
 Fonlayıcının masrafı da sıfıra inmiyor. Hazırlık ve ölçüm için baştan para ve zaman gidiyor. Educate Girls'te hazırlık yaklaşık 18 ay sürdü. [Aynı çalışmaya](https://discovery.ucl.ac.uk/10153710/1/2022%20Working%20Paper%20Pancholi.pdf) göre değerlendirmenin maliyetinin 300 bin doları aştığı tahmin ediliyor. Bu tutar, yatırımcının koyduğu paradan fazla.
 

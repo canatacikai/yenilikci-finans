@@ -13,7 +13,7 @@ Dünya Bankası 23 Mart 2022'de 150 milyon dolarlık bir tahvil fiyatladı. [İh
 
 Gergedan Tahvili diye anılan bu işlem, getirisi sonuca bağlı gerçek bir tahvil. Tahvil bir borçlanma aracı. Yatırımcı, tahvili çıkaran kuruma (ihraççı) borç veriyor ve vade sonunda ana parasını geri alıyor. Dünya Bankası, getirisi sonuca bağlanan türe [sonuç tahvili (outcome bond)](https://www.worldbank.org/en/news/press-release/2024/08/13/investors-support-amazon-reforestation-through-record-breaking-usd-225-million-world-bank-outcome-bond) diyor. Bu yazıda etki tahvili (impact bond) yalnızca bu anlamda kullanılıyor.
 
-Sosyal etki tahvili (social impact bond) denen yapı ise adına rağmen tahvil değil. O yapı, yatırımcının parasını kaybedebildiği bir sonuç odaklı sözleşme.
+Sosyal etki tahvili (social impact bond) denen yapı ise adına rağmen tahvil değil. O yapı bir sonuç odaklı sözleşme. Sonuç gerçekleşirse yatırımcı parasını geri alıyor ve getiri elde edebiliyor, gerçekleşmezse parasını kaybedebiliyor.
 
 Buradaki anlamıyla etki tahvilinde getirinin bir kısmı toplumsal ya da çevresel bir sonuca bağlanıyor. Gergedan Tahvili, Amazon tahvili ve Cape Water tahvili bunu üç farklı yoldan yapıyor.
 
@@ -67,7 +67,7 @@ Bu bölüm, üç örneğe dayanan bir değerlendirme. Bu yapı küçük projeler
 
 İkinci sınır, yatırımcının üstlendiği sonuç riskinin boyutu. Proje hedefine ulaşmazsa yatırımcı yalnızca getirisinden kaybediyor. Ama bu sınır yalnızca sonuç riski için geçerli. İhraççının kredi riski sürüyor, yani ihraççı borcunu ödeyemezse ana para da tehlikeye giriyor.
 
-Sonuç riski getiriyle sınırlı kaldığı için yapı emeklilik fonu gibi temkinli kurumlara uyuyor. Ama aynı nedenle projeye giden para da vazgeçilen getiri kadar oluyor. Üstelik sonuç gerçekleşmezse yatırımcı bu getiriyi kaybediyor, doğa da beklenen faydayı görmüyor.
+Sonuç riski getiriyle sınırlı kaldığı için yapı emeklilik fonu gibi temkinli kurumlara uyuyor. Ama aynı nedenle projeye giden para da vazgeçilen getiri kadar oluyor. Sonuç gerçekleşmezse yatırımcı bu getiriyi kaybediyor, beklenen çevresel fayda da sağlanmıyor.
 
 ## Türkiye'de uygulama için üç koşul
 

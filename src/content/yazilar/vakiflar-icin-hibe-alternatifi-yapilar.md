@@ -26,7 +26,7 @@ Aşağıdaki üç yapı bu iki boşluğa farklı yönlerden yaklaşıyor.
 
 ## Yatırımcılı sonuç odaklı sözleşme: vakıf yatırımcı ya da sonuç fonlayıcı olarak
 
-Sonuç odaklı sözleşmede ödeme, yalnızca önceden tanımlanmış ve bağımsız ölçümle doğrulanmış sonuçlar gerçekleşirse yapılıyor. Sözleşme iki biçimde kurulabiliyor. Birincisinde hizmet sağlayıcı masrafı kendi karşılıyor ve riski kendi taşıyor. İkincisinde araya bir sosyal yatırımcı giriyor, hizmetin parasını peşin veriyor ve sonuç riskini üstleniyor. Aşağıdaki Educate Girls örneği bu ikinci, yatırımcılı biçimde kuruldu.
+Sonuç odaklı sözleşmede ödeme, yalnızca önceden tanımlanmış ve bağımsız ölçümle doğrulanmış sonuçlar gerçekleşirse yapılıyor. Sözleşme iki biçimde kurulabiliyor. Birincisinde hizmet sağlayıcı masrafı kendi karşılıyor ve riski kendi taşıyor. İkincisinde araya bir sosyal yatırımcı giriyor, hizmetin parasını peşin veriyor ve performans riskini üstleniyor. Aşağıdaki Educate Girls örneği bu ikinci, yatırımcılı biçimde kuruldu.
 
 Yatırımcılı biçimde yatırımcının parası ve getirisi sonuca bağlı. Sonuç gelmezse yatırımcı, koyduğu ilk paranın (anaparanın) bir kısmını ya da tamamını kaybedebiliyor. Paranın ne kadarının risk altında olduğu sözleşmenin şartlarına bağlı. Bu işlemlere İngilizcede çoğu zaman "impact bond" deniyor ([GO Lab](https://golab.bsg.ox.ac.uk/the-basics/impact-bonds/)), ama ortada ihraç edilmiş bir tahvil yok.
 
