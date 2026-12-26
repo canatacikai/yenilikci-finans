@@ -54,7 +54,7 @@ Program, bir yıla kadar hapis cezası alıp tahliye olanlara destek verdi. Kat�
 
 ## Educate Girls'te başarının faturası
 
-Hindistan'ın Racastan eyaletindeki Educate Girls programı 2015-2018 arasında yürüdü. Amaç, okul dışındaki kızları okula kaydetmek ve çocukların okuma ve matematik düzeyini yükseltmekti.
+Hindistan'ın Racastan eyaletindeki Educate Girls programı 2015-2018 arasında yürüdü. Amaç, okul dışındaki kız çocuklarını okula kaydetmek ve çocukların okuma ve matematik düzeyini yükseltmekti.
 
 [University College London'da yayımlanan çalışma metnine](https://discovery.ucl.ac.uk/10153710/1/2022%20Working%20Paper%20Pancholi.pdf) göre UBS Optimus Foundation 277 bin dolar ön finansman sağladı. Sonuç fonlayıcı Children's Investment Fund Foundation oldu. Ödemenin yüzde 80'i öğrenme düzeyine, yüzde 20'si okul kaydına bağlandı.
 
