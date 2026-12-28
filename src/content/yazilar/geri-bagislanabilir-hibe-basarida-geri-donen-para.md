@@ -4,9 +4,9 @@ ozet: "Geri bağışlanabilir hibe, hedef tutarsa fona döner ve yeniden kullan�
 tarih: 2026-12-26
 etiketler: ["Geri bağışlanabilir hibe ve kredi", "Vakıflar ve hayırseverlik"]
 kapak: "/gorseller/kapak-geri-bagislanabilir-hibe-basarida-geri-donen-para.jpg"
-kapakAciklama: "Mavi spot ışıklarıyla aydınlatılmış, boyalı bir fonun önünde sandalyeler ve masalar bulunan tiyatro sahnesi."
-kapakKaynak: "stefano stacchini, Unsplash, Unsplash License"
-kapakBaglanti: "https://unsplash.com/photos/stage-set-with-chairs-and-tables-jhPSJDhiRyQ?utm_source=yenilikcifinans&utm_medium=referral"
+kapakAciklama: "Bir tarlada yan yana duran bir grup kadın."
+kapakKaynak: "EqualStock, Unsplash, Unsplash License"
+kapakBaglanti: "https://unsplash.com/photos/a-group-of-women-standing-next-to-each-other-in-a-field-71L0v2kw424?utm_source=yenilikcifinans&utm_medium=referral"
 ---
 
 Geri bağışlanabilir hibe (recoverable grant), belirlenen hedefe ulaşılırsa tamamı ya da bir bölümü fona geri dönen hibedir. Adventure Finance (Springer, 2021) kitabındaki [bir bölüm](https://econpapers.repec.org/RePEc:spr:sprchp:978-3-030-72428-3_15) bu aracı projenin başarısına bağlı olarak fonlayıcıya geri ödenen hibe diye tanımlıyor. Vakıflar, kamu kurumları ve diğer hibe verenler bu araçla kâr amacı gütmeyen kuruluşlara esnek ve düşük maliyetli kaynak sağlayabiliyor.
