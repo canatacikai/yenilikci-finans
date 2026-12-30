@@ -11,17 +11,17 @@ kapakBaglanti: "https://unsplash.com/photos/gray-rhinoceros-parent-and-offspring
 
 [Dünya Bankası](https://www.worldbank.org) 23 Mart 2022'de 150 milyon dolarlık bir tahvil fiyatladı. [İhraç duyurusuna](https://www.worldbank.org/en/news/press-release/2022/03/23/wildlife-conservation-bond-boosts-south-africa-s-efforts-to-protect-black-rhinos-and-support-local-communities) göre bu tahvil yatırımcıya beş yıl boyunca faiz ödemiyor. Ödemeler Güney Afrika'da kara gergedanların yaşadığı iki koruma alanına gidiyor.
 
-Gergedan Tahvili diye anılan bu işlem, getirisi sonuca bağlı gerçek bir tahvil. Tahvil bir borçlanma aracı. Yatırımcı, tahvili çıkaran kuruma (ihraççı) borç veriyor ve vade sonunda ana parasını geri alıyor. Dünya Bankası, getirisi sonuca bağlanan türe [sonuç tahvili (outcome bond)](https://www.worldbank.org/en/news/press-release/2024/08/13/investors-support-amazon-reforestation-through-record-breaking-usd-225-million-world-bank-outcome-bond) diyor. Bu yazıda etki tahvili (impact bond) yalnızca bu anlamda kullanılıyor.
+Gergedan Tahvili diye anılan bu işlem, getirisi sonuca bağlı gerçek bir tahvil. Tahvil bir borçlanma aracı. Yatırımcı, tahvili çıkaran kuruma (ihraççı) borç verir ve vade sonunda ana parasını geri alır. Dünya Bankası, getirisi sonuca bağlanan türe [sonuç tahvili (outcome bond)](https://www.worldbank.org/en/news/press-release/2024/08/13/investors-support-amazon-reforestation-through-record-breaking-usd-225-million-world-bank-outcome-bond) diyor. Bu yazıda etki tahvili (impact bond) yalnızca bu anlamda kullanılıyor.
 
-Sosyal etki tahvili (social impact bond) denen yapı ise adına rağmen tahvil değil. O yapı bir sonuç odaklı sözleşme. Sonuç gerçekleşirse yatırımcı parasını geri alıyor ve getiri elde edebiliyor, gerçekleşmezse parasını kaybedebiliyor.
+Sosyal etki tahvili (social impact bond) denen yapı ise adına rağmen tahvil değil. O yapı bir sonuç odaklı sözleşme. Sonuç gerçekleşirse yatırımcı parasını geri alır ve getiri elde edebilir, gerçekleşmezse parasını kaybedebilir.
 
-Buradaki anlamıyla etki tahvilinde getirinin bir kısmı toplumsal ya da çevresel bir sonuca bağlanıyor. Gergedan Tahvili, Amazon tahvili ve Cape Water tahvili bunu üç farklı yoldan yapıyor.
+Buradaki anlamıyla etki tahvilinde getirinin bir kısmı toplumsal ya da çevresel bir sonuca bağlanır. Gergedan Tahvili, Amazon tahvili ve Cape Water tahvili getiriyi sonuca üç farklı yoldan bağlıyor.
 
-## Doğa projeleri borçla finanse edilemiyor
+## Doğa projeleri borçla finanse edilemez
 
-Bir milli park gergedan nüfusunu artırdığında bundan herkes yararlanıyor, ama parkın kasasına borç ödeyecek bir gelir girmiyor. Su havzasını istilacı bitkilerden temizleyen bir vakıf da aynı durumda. Orman kuran bir şirketin geliri ise ağaçlar büyüdükçe, yıllar sonra oluşuyor. Bu yüzden böyle projeler banka kredisine pek uymuyor ve çoğunlukla bağışa bağlı kalıyor. Bu bir değerlendirme.
+Bir milli park gergedan nüfusunu artırdığında bundan herkes yararlanır, ama parkın kasasına borç ödeyecek bir gelir girmez. Su havzasını istilacı bitkilerden temizleyen bir vakıf da aynı durumda. Orman kuran bir şirketin geliri ise ağaçlar büyüdükçe, yıllar sonra oluşur. Borcu ödeyecek gelir hiç olmadığı ya da geç oluştuğu için böyle projeler banka kredisine pek uymaz ve çoğunlukla bağışa bağlı kalır. Bu bir değerlendirme.
 
-Etki tahvilinde borcu proje değil, güçlü bir ihraççı alıyor. Yatırımcı ihraççının ödeme gücüne bakıyor. Projeye giden para ise yatırımcının vazgeçtiği getiriden, bazen de bağışlardan geliyor. O yüzden tahvilin toplam tutarı ile projeye ulaşan para aynı şey değil.
+Etki tahvilinde borcu proje değil, güçlü bir ihraççı alır. Yatırımcı ihraççının ödeme gücüne bakar. Projeye giden para ise yatırımcının vazgeçtiği getiriden, bazen de bağışlardan gelir. O yüzden tahvilin toplam tutarı ile projeye ulaşan para aynı şey değil.
 
 ## Gergedan Tahvili: faizin tamamı sahaya gidiyor
 
@@ -63,17 +63,17 @@ Amazon tahvilinin duyurusunda [Nuveen](https://www.nuveen.com), [T. Rowe Price](
 
 ## Yapının maliyeti ve uymadığı yerler
 
-Bu bölüm, üç örneğe dayanan bir değerlendirme. Bu yapı küçük projelere uymaz. Gergedan Tahvili'nde projeye yaklaşık 10 milyon dolar ulaştırmak için 150 milyon dolarlık ihraç yapıldı. İhraççı, aracı banka, hesaplama kuruluşu, doğrulayıcı ve sonuç fonlayıcı aynı işlemde yer alıyor. Bu hazırlığın gideri küçük bir projede faydayı aşabilir.
+Bu bölüm, üç örneğe dayanan bir değerlendirme. Bu yapı küçük projelere uymaz. Gergedan Tahvili'nde projeye yaklaşık 10 milyon dolar ulaştırmak için 150 milyon dolarlık ihraç yapıldı. İhraççı, aracı banka, hesaplama kuruluşu, doğrulayıcı ve sonuç fonlayıcı aynı işlemde yer alıyor. Bu kadar tarafın yer aldığı bir işlemin hazırlık gideri, küçük bir projede faydayı aşabilir.
 
-İkinci sınır, yatırımcının üstlendiği sonuç riskinin boyutu. Proje hedefine ulaşmazsa yatırımcı yalnızca getirisinden kaybediyor. Ama bu sınır yalnızca sonuç riski için geçerli. İhraççının kredi riski sürüyor, yani ihraççı borcunu ödeyemezse ana para da tehlikeye giriyor.
+İkinci sınır, yatırımcının üstlendiği sonuç riskinin boyutu. Proje hedefine ulaşmazsa yatırımcı yalnızca getirisinden kaybeder. Ama bu sınır yalnızca sonuç riski için geçerli. İhraççının kredi riski sürer, yani ihraççı borcunu ödeyemezse ana para da tehlikeye girer.
 
-Sonuç riski getiriyle sınırlı kaldığı için yapı emeklilik fonu gibi temkinli kurumlara uyuyor. Ama aynı nedenle projeye giden para da vazgeçilen getiri kadar oluyor. Sonuç gerçekleşmezse yatırımcı bu getiriyi kaybediyor, beklenen çevresel fayda da sağlanmıyor.
+Sonuç riski getiriyle sınırlı kaldığı için yapı emeklilik fonu gibi temkinli kurumlara uyar. Ama aynı nedenle projeye giden para da vazgeçilen getiri kadar olur. Sonuç gerçekleşmezse yatırımcı bu getiriyi kaybeder, beklenen çevresel fayda da sağlanmaz.
 
 ## Türkiye'de uygulama için üç koşul
 
-Bu bölüm bir değerlendirme. Yapı, Türkiye'de su havzalarının korunması ya da yanan ormanların onarımı gibi alanlara uyabilir. Bunun için önce yatırımcının ana parasını güvenle emanet edeceği bir ihraççı gerekiyor. Kalkınma bankaları ve büyük ticari bankalar bu rolü üstlenebilecek gibi görünüyor.
+Bu bölüm bir değerlendirme. Yapı, Türkiye'de su havzalarının korunması ya da yanan ormanların onarımı gibi alanlara uyabilir. Böyle bir tahvil için önce yatırımcının ana parasını güvenle emanet edeceği bir ihraççı gerekir. Kalkınma bankaları ve büyük ticari bankalar bu rolü üstlenebilecek gibi görünüyor.
 
-İkinci koşul, tek ve sayılabilir bir sonuç. Gergedan sayısı, karbon birimi ve temizlenen hektar bu işi görüyor. Üçüncü koşul ise sonucun parasını ödeyecek taraf. Projenin satılabilir bir çıktısı varsa Amazon örneği daha uygun görünüyor. Böyle bir çıktı yoksa Gergedan örneği öne çıkıyor. Bu durumda başarı ödemesini bir vakıf veya uluslararası fon üstleniyor.
+İkinci koşul, tek ve sayılabilir bir sonuç. Gergedan sayısı, karbon birimi ve temizlenen hektar bu koşulu karşılıyor. Üçüncü koşul ise sonucun parasını ödeyecek taraf. Projenin satılabilir bir çıktısı varsa Amazon örneği daha uygun görünüyor. Böyle bir çıktı yoksa Gergedan örneği öne çıkar. Bu durumda başarı ödemesini bir vakıf veya uluslararası fon üstlenir.
 
 İhraççısı ve sonuç fonlayıcısı belli olmayan bir projede etki tahvili için henüz erken. Böyle bir projede önce sonucun nasıl ölçüleceği ve kimin ödeyeceği netleşmeli.
 

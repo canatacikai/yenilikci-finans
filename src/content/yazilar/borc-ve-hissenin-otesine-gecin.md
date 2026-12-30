@@ -19,7 +19,7 @@ Her yatırımcının ve her şirketin kendi beklentileri ve gereksinimleri var. 
 
 Borç ile sermaye arasında geniş bir alan var. Önce geleneksel araçların yatırımcı ve kurucu açısından açık özelliklerine bakalım.
 
-Yatırımcı için sermaye yatırımı, belirsiz bir çıkış ama yukarı yönlü getiri şansı demek. Kurucu için sermaye en pahalı finansman biçimi. Borç ise yatırımcıya yukarı yönlü getiri sağlamıyor, girişime gereksiz derecede sıkı ödeme ve teminat yükü bindiriyor. Bu da çoğu kurucu için borca erişimi zorlaştırıyor.
+Yatırımcı için sermaye yatırımı, belirsiz bir çıkış ama yukarı yönlü getiri şansı demek. Kurucu için sermaye en pahalı finansman biçimi. Borç ise yatırımcıya yukarı yönlü getiri sağlamaz, girişime gereksiz derecede sıkı ödeme ve teminat yükü bindirir. Bu yük de çoğu kurucu için borca erişimi zorlaştırır.
 
 Yatırımın yalnızca sermaye ya da borç olması gerektiği varsayımı kaçırılmış bir fırsat. Bunun yerine uyarlanmış yapılar kurmalıyız.
 
@@ -43,9 +43,9 @@ Her işletmenin ve girişimcinin özelliklerini anlamak uyumlu yapılara götür
 
 Mevcut finansal seçenekleri öğrenin ve size uygun karışımı bulun. Bu yalnızca yatırımcının ve şirketin değil, bazen hukuk ekibinin de bilgilenmesini gerektirir.
 
-Bu yapılarla kimsenin işe başlamadığını unutmayalım. Yatırımları çalıştırmak için gerçek ihtiyaçlardan doğdular ve tarafların yaratıcılığıyla ortaya çıktılar. Finans dünyası geniş bir olasılıklar yelpazesi sunuyor. Doğru danışmanlarla çalışmak yeni ufuklar ve seçenekler açar.
+Bu yapılarla kimsenin işe başlamadığını unutmayalım. Bu yapılar, yatırımları çalıştırmak için gerçek ihtiyaçlardan doğdu ve tarafların yaratıcılığıyla ortaya çıktı. Finans dünyası geniş bir olasılıklar yelpazesi sunar. Doğru danışmanlarla çalışmak yeni ufuklar ve seçenekler açar.
 
-Esneklik, büyük yatırım ve etki fırsatlarının kilidini açar. Maalesef bunu yapmayı öğretmiyorlar. Aşağıda, etki yatırımcılarının hedeflenen etki için ve amaca uygun yapılar olarak kullandığı yenilikçi yapılardan bazı örnekler var.
+Esneklik, büyük yatırım ve etki fırsatlarının kilidini açar. Maalesef esnek yapılar kurmayı öğretmiyorlar. Aşağıda, etki yatırımcılarının hedeflenen etki için ve amaca uygun yapılar olarak kullandığı yenilikçi yapılardan bazı örnekler var.
 
 ## Yapı 1: Geri alınabilir hisse
 

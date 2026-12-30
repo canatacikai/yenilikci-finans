@@ -15,11 +15,11 @@ Bu örnek, [Miller Center for Global Impact](https://millercenterglobal.org)'in 
 
 ## Finansman bulamayan küçük sosyal girişimler
 
-Etki öncelikli yatırım (impact-first investing), sosyal veya çevresel sonucu getirinin önüne koyan yatırımdır. Yatırımcı bunun için piyasanın altında bir getiriyi kabul edebiliyor. Etki yatırımlarının tümü böyle değil, [getiriyi öne koyan](https://millercenterglobal.org/wp-content/uploads/2026/06/Report-True-Cost-of-Impact-First-Investing.pdf) etki yatırımcıları da var. Kırsalda su hizmeti veren küçük bir girişim, bu yatırımı alanlara tipik bir örnek.
+Etki öncelikli yatırım (impact-first investing), sosyal veya çevresel sonucu getirinin önüne koyan yatırımdır. Yatırımcı bu sonuç için piyasanın altında bir getiriyi kabul edebilir. Etki yatırımlarının tümü böyle değil, [getiriyi öne koyan](https://millercenterglobal.org/wp-content/uploads/2026/06/Report-True-Cost-of-Impact-First-Investing.pdf) etki yatırımcıları da var. Kırsalda su hizmeti veren küçük bir girişim, bu yatırımı alanlara tipik bir örnek.
 
 Bu girişimler ilk desteği bulsa bile büyümek için gereken parayı bulmakta zorlanıyor. Sektörde bu boşluğa "ölüm vadisi" (valley of death) deniyor. Miller Center'ın yöneticisi [NextBillion'daki yazısında](https://nextbillion.net/when-competitors-collaborate-how-eight-impact-first-investors-came-together-to-confront-the-valley-of-death/) girişimlerin etkisi zayıf olduğu için değil, uygun sermaye bulamadığı için durduğunu savunuyor.
 
-Rapor bu boşluğun bir nedenini fonların kendi bütçesinde arıyor. Küçük girişime yatırım yapan fon da giderini karşılayamıyorsa girişime ulaşacak para azalıyor.
+Rapor bu boşluğun bir nedenini fonların kendi bütçesinde arıyor. Küçük girişime yatırım yapan fon da giderini karşılayamıyorsa girişime ulaşacak para azalır.
 
 ## Sekiz kurumun gider rakamları
 
@@ -35,15 +35,15 @@ Karşılaştırma grubunda geleneksel fonlar, yani 10 ila 100 milyon dolar büy�
 
 Geleneksel fonların gider rakamları gerçekleşmiş tutarlar değil, [raporun yazarlarının](https://millercenterglobal.org/wp-content/uploads/2026/06/Report-True-Cost-of-Impact-First-Investing.pdf) varsayımlarla yaptığı bir tahmin.
 
-İlk iki satır, etki öncelikli fonların yavaş veya savurgan çalıştığı görüşünü desteklemiyor. Bu fonlar daha çok yatırım yapıyor ve tahmine göre her birine daha az harcıyor. Fark üçüncü satırda ortaya çıkıyor.
+İlk iki satır, etki öncelikli fonların yavaş veya savurgan çalıştığı görüşünü desteklemiyor. Bu fonlar daha çok yatırım yapmış ve tahmine göre her birine daha az harcamış. Fark üçüncü satırda ortaya çıkıyor.
 
-## Tutar küçülünce dolar başına gider artıyor
+## Tutar küçülünce dolar başına gider artar
 
-Bir yatırımın giderlerinin büyük bölümü tutarla birlikte küçülmüyor. Fon 100 bin dolar için de 1 milyon dolar için de girişimi inceliyor, sözleşme hazırlıyor ve sonrasında takip ediyor. Aynı gider küçük tutara bölününce dolar başına düşen pay yükseliyor.
+Bir yatırımın giderlerinin büyük bölümü tutarla birlikte küçülmez. Fon 100 bin dolar için de 1 milyon dolar için de girişimi inceler, sözleşme hazırlar ve sonrasında takip eder. Aynı gider küçük tutara bölününce dolar başına düşen pay yükselir.
 
-Etki öncelikli fonlar girişime ayrıca yakından destek veriyor. Raporda saha ziyaretleri, çeviri ve iş danışmanlığı bu destekler arasında sayılıyor. Girişimin ödeme gücüne uygun bir finansman yapısı kurmak da zaman alıyor.
+Etki öncelikli fonlar girişime ayrıca yakından destek verir. Raporda saha ziyaretleri, çeviri ve iş danışmanlığı bu destekler arasında sayılıyor. Girişimin ödeme gücüne uygun bir finansman yapısı kurmak da zaman alır.
 
-Yatırım tutarı yine de farkın tamamını açıklamıyor. [Rapordaki analizde](https://millercenterglobal.org/wp-content/uploads/2026/06/Report-True-Cost-of-Impact-First-Investing.pdf) tutar ile dolar başına gider arasında zayıf bir ilişki var. Dolar başına giderdeki farkların yalnızca yüzde 28 kadarı yatırım tutarıyla açıklanabiliyor ve yazarlar bunu neden-sonuç kanıtı saymıyor.
+Yatırım tutarı yine de dolar başına gider farkının tamamını açıklamıyor. [Rapordaki analizde](https://millercenterglobal.org/wp-content/uploads/2026/06/Report-True-Cost-of-Impact-First-Investing.pdf) tutar ile dolar başına gider arasında zayıf bir ilişki var. Dolar başına giderdeki farkların yalnızca yüzde 28 kadarının yatırım tutarıyla açıklanabildiği görülmüş, yazarlar bu ilişkiyi neden-sonuç kanıtı saymıyor.
 
 ## On yatırımlık bir fonda ek gider
 
@@ -51,13 +51,13 @@ Raporun oranlarıyla basit bir hesap yapılabilir. Bir fon, her biri 380 bin dol
 
 1. Yatırım başına 80 bin dolar giderle fonun toplam gideri 800 bin dolar olur.
 2. Dolar başına 8 sentlik geleneksel oranla aynı fonun gideri yaklaşık 300 bin dolar olurdu.
-3. Aradaki yaklaşık 500 bin dolar, geleneksel orana göre ek giderdir. Fonun faiz ve ücret geliri bunun bir bölümünü karşılayabilir. Bu hesap o geliri içermiyor.
+3. İki gider arasındaki yaklaşık 500 bin dolarlık fark, geleneksel orana göre ek giderdir. Fonun faiz ve ücret geliri bu ek giderin bir bölümünü karşılayabilir. Bu hesap o geliri içermiyor.
 
-Fon karşılayamadığı gideri girişimlere yüksek faiz olarak yansıtırsa hizmet vermek istediği girişimler krediyi ödeyemez. Yatırımcının getirisinden keserse piyasa getirisi arayan yatırımcı gelmez. Daha büyük yatırımlara yönelirse dolar başına gideri düşebilir, ama küçük girişim yine dışarıda kalır.
+Fon karşılayamadığı gideri girişimlere yüksek faiz olarak yansıtırsa hizmet vermek istediği girişimler krediyi ödeyemez. Fon bu gideri yatırımcının getirisinden keserse piyasa getirisi arayan yatırımcı gelmez. Daha büyük yatırımlara yönelirse dolar başına gideri düşebilir, ama küçük girişim yine dışarıda kalır.
 
 ## Karşılanamayan gider ve risk için üç yol
 
-[Rapora göre](https://millercenterglobal.org/wp-content/uploads/2026/06/Report-True-Cost-of-Impact-First-Investing.pdf) bu fonların sermayesinin çoğu zaman yarısı veya fazlası ticari olmayan kaynaktan geliyor. Bazı fonlarda sermayenin tamamı böyle. Bu kaynak üç biçimde verilebiliyor ve her biri başka bir sorunu çözüyor.
+[Rapora göre](https://millercenterglobal.org/wp-content/uploads/2026/06/Report-True-Cost-of-Impact-First-Investing.pdf) bu fonların sermayesinin çoğu zaman yarısı veya fazlası ticari olmayan kaynaktan geliyor. Bazı fonlarda sermayenin tamamı ticari olmayan kaynaktan geliyor. Bu kaynak üç biçimde verilebilir ve her biri başka bir sorunu çözer.
 
 **Hibe.** Vakıf, inceleme ve destek giderlerinin bir bölümünü doğrudan öder. Yukarıdaki örnekte fonun geliri ek gideri hiç karşılamıyorsa 500 bin dolarlık hibe farkı kapatır. Gelir bir bölümünü karşılıyorsa daha küçük bir hibe yeter. Hibe vakfa geri dönmez.
 
@@ -65,7 +65,7 @@ Fon karşılayamadığı gideri girişimlere yüksek faiz olarak yansıtırsa hi
 
 **Düşük getiri.** Vakıf parasını geri ister, ama piyasanın altında bir getiriye razı olur. Örneğin girişimler yüzde 8 faiz öderken vakıf yüzde 2 getiri alırsa aradaki 6 puan giderlere ve olası zararlara kalır.
 
-Fonlar bu indirimi girişimlere de yansıtıyor. [Raporda](https://millercenterglobal.org/wp-content/uploads/2026/06/Report-True-Cost-of-Impact-First-Investing.pdf) yer alan borç fonları, küçük ve orta ölçekli işletmelere (KOBİ) uygulanan piyasa faizinin yaklaşık 4 ila 20 puan altında kredi veriyor. Rapor, bu fonların tümünün kendi yatırımcılarının getiri beklentisini karşıladığını veya karşılama yolunda olduğunu belirtiyor. Bu beklenti piyasa getirisi anlamına gelmiyor.
+Fonlar bu düşük getiriyi girişimlere de düşük faiz olarak yansıtıyor. [Raporda](https://millercenterglobal.org/wp-content/uploads/2026/06/Report-True-Cost-of-Impact-First-Investing.pdf) yer alan borç fonları, küçük ve orta ölçekli işletmelere (KOBİ) uygulanan piyasa faizinin yaklaşık 4 ila 20 puan altında kredi veriyor. Rapor, bu fonların tümünün kendi yatırımcılarının getiri beklentisini karşıladığını veya karşılama yolunda olduğunu belirtiyor. Bu beklenti piyasa getirisi anlamına gelmiyor.
 
 ## Türkiye'deki vakıflar için anlamı
 

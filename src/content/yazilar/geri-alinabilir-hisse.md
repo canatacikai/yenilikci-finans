@@ -9,7 +9,7 @@ kapakKaynak: "Tarama: EDHAM e.V., Wikimedia Commons, kamu malı"
 kapakBaglanti: "https://commons.wikimedia.org/wiki/File:Pera_Palace_Hotel_de_Constantinople_1922_100_ff.jpg"
 ---
 
-Geleneksel girişim sermayesi yatırımcıları, belirli bir zaman çizelgesinde hedef bir çarpanla çıkış arar. Bu model bazıları için işliyor. Ancak bazı girişimciler sahipliği ve karar verme gücünü süresiz olarak devretmek istemeyebilir. İşletmeleri de girişim sermayesi yatırımcılarının beklediği takvimde bir çıkışa uygun olmayabilir. Böyle durumlarda geri alınabilir hisse gibi geleneksel olmayan hisse yapıları, tüm taraflar için uygulanabilir bir çözüm olabilir.
+Geleneksel girişim sermayesi yatırımcıları, belirli bir zaman çizelgesinde hedef bir çarpanla çıkış arar. Bu model bazıları için işler. Ancak bazı girişimciler sahipliği ve karar verme gücünü süresiz olarak devretmek istemeyebilir. İşletmeleri de girişim sermayesi yatırımcılarının beklediği takvimde bir çıkışa uygun olmayabilir. Böyle durumlarda geri alınabilir hisse gibi geleneksel olmayan hisse yapıları, tüm taraflar için uygulanabilir bir çözüm olabilir.
 
 Bu yazıda, iklim girişimcilerinin geri alınabilir hisseyi farklı koşullarla sermaye toplamak için nasıl kullanabileceğini ele alıyorum. Konu, [Enduring Planet için yaptığımız bir röportajda](https://enduringplanet.com/insights/redeemable-equity) gündeme gelmişti. O röportajda [Alethina Impact](https://alethina.com)'in kurucusu, [ImpACTNOW Capital](https://impactnowcapital.com)'in kurucu ortağı ve Venture Science'ın girişim ortağı olarak konuştum.
 
@@ -30,7 +30,7 @@ Bu yapı girişimci ve yatırımcı için olumlu sonuçlar yaratabilir. Anlaşma
    - Put opsiyonu: Yatırımcı veya hisse sahibi başka bir taraf, şirketi hisselerini geri almaya zorlama hakkına sahiptir.
 2. Her iki durumda da geri alım olayının tetikleyicisi açık bir zaman çizelgesine, para çarpanına ve/veya hedef değerlemeye dayanır.
 3. Önceden belirlenen hedefler karşılandığında ve taraflardan biri call/put opsiyonunu kullandığında şirket ya (a) operasyonel performansı olumsuz etkilemeden yatırımcılarla geri alım yükümlülüğünü karşılamak için emanet hesabına ödeme yapmaya başlar ya da (b) hepsini bir seferde geri almaya yetecek bilanço sermayesine sahiptir. (b) için hazırlanmak amacıyla bazen şirketten, daha önceki bazı hedefler (gelir veya serbest nakit akışı eşiği gibi) aşıldığında emanet hesabını doldurmaya başlaması istenir. Böylece yeterli fon önceden birikir.
-4. Tasfiye olayları da yapıya eklenebilir. Tasfiye durumunda yatırımcı genellikle geri alım fiyatı ile şirketin satış fiyatı üzerinden hisselerinin tasfiyesinden doğan tutardan hangisi yüksekse onu alır. Bu girişimci için riskli olabilir. Olası senaryolara göre tüm sonuçları açıkça müzakere etmek gerekir.
+4. Tasfiye olayları da yapıya eklenebilir. Tasfiye durumunda yatırımcı genellikle geri alım fiyatı ile şirketin satış fiyatı üzerinden hisselerinin tasfiyesinden doğan tutardan hangisi yüksekse onu alır. Bu koşul girişimci için riskli olabilir. Olası senaryolara göre tüm sonuçları açıkça müzakere etmek gerekir.
 
 ## Geleneksel olmayan hisse yapıları nasıl bulunur?
 

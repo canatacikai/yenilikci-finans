@@ -9,19 +9,19 @@ kapakKaynak: "Simon Kadula, Unsplash, Unsplash License"
 kapakBaglanti: "https://unsplash.com/photos/a-person-is-using-a-pos-machine-in-a-store--gkndM1GvSA?utm_source=yenilikcifinans&utm_medium=referral"
 ---
 
-Gelir bağlantılı finansman (revenue-based financing), düzenli satış yapan ama şirketin tamamının satılmasını, yatırımcının hisselerini satmasını ya da halka açılmayı planlamayan şirketler için kurulmuş bir yapı. Bu şirketlere hisse yatırımı da banka kredisi de çoğu zaman uymuyor. Yatırımcı parayı verir, şirket cirosunun belirli bir yüzdesiyle geri öder, toplam ödeme önceden konan bir tavana ulaşınca ilişki biter. Yatırımcının çıkışı, şirketin tamamının satılmasına ya da yatırımcının hisselerini satmasına bağlanmak yerine sözleşmeye yazılıyor. Yazıda önce bu yapılandırılmış çıkış (structured exit) anlatılıyor, sonra küçük bir örnek ve enflasyonun yapıdaki etkisi geliyor. En sonda yapının kime uyduğuna ve Türkiye'ye hangi koşulla taşınabileceğine bakılıyor.
+Gelir bağlantılı finansman (revenue-based financing), düzenli satış yapan ama şirketin tamamının satılmasını, yatırımcının hisselerini satmasını ya da halka açılmayı planlamayan şirketler için kurulmuş bir yapı. Bu şirketlere hisse yatırımı da banka kredisi de çoğu zaman uymaz. Yatırımcı parayı verir, şirket cirosunun belirli bir yüzdesiyle geri öder, toplam ödeme önceden konan bir tavana ulaşınca ilişki biter. Yatırımcının çıkışı, şirketin tamamının satılmasına ya da yatırımcının hisselerini satmasına bağlanmak yerine sözleşmeye yazılır. Yazıda önce bu yapılandırılmış çıkış (structured exit) anlatılıyor, sonra küçük bir örnek ve enflasyonun yapıdaki etkisi geliyor. En sonda yapının kime uyduğuna ve Türkiye'ye hangi koşulla taşınabileceğine bakılıyor.
 
 ## Bu iki kanalı kullanmayanlar
 
-Hisse yatırımı, özellikle risk sermayesi (venture capital), yatırımcının, şirketin tamamının satılmasıyla, hisselerini satmasıyla ya da halka arzla çıkacağı varsayımına dayanıyor. Hızlı büyüyüp değer kazanacak bir şirket için bu mantık işliyor. Yavaş ama düzenli büyüyen, sahibi şirketi elinde tutmak isteyen bir şirkette çıkış yolu görünmüyor. O yüzden hisse yatırımcısı gelmiyor gibi görünüyor.
+Hisse yatırımı, özellikle risk sermayesi (venture capital), yatırımcının, şirketin tamamının satılmasıyla, hisselerini satmasıyla ya da halka arzla çıkacağı varsayımına dayanır. Hızlı büyüyüp değer kazanacak bir şirket için bu mantık işler. Yavaş ama düzenli büyüyen, sahibi şirketi elinde tutmak isteyen bir şirkette çıkış yolu görünmez. O yüzden hisse yatırımcısı gelmiyor gibi görünüyor.
 
-Banka kredisi ise sabit taksit ister. Satışları mevsime ya da müşteri sipariş döngüsüne göre dalgalanan bir şirket, zayıf bir çeyrekte aynı taksiti ödemekte zorlanıyor. Bankanın gözünde bu düzensiz nakit akışı bir risk sayılıyor.
+Banka kredisi ise sabit taksit ister. Satışları mevsime ya da müşteri sipariş döngüsüne göre dalgalanan bir şirket, zayıf bir çeyrekte aynı taksiti ödemekte zorlanır. Bankanın gözünde bu düzensiz nakit akışı bir risk sayılır.
 
 Bruce Katz, Michael Belles ve Bryan Fike'nin [The New Localism'de Ocak 2024'te yayımlanan yazısı](https://www.thenewlocalism.com/newsletter/innovative-capital-for-small-businesses-the-rise-of-revenue-based-financing/), girişimcilerin yüzde 83'ünün geleneksel banka borcuna ve risk sermayesine başvurmadığını ya da bunları kullanmadığını söylüyor. [Kauffman](https://www.kauffman.org) raporlarının bu rakamı [ABD Nüfus Sayımı Bürosu](https://www.census.gov)'nun girişimci anketine (Annual Survey of Entrepreneurs) dayandırdığı ve rakamın ABD'de girişimin başlangıcında kullanılan finansmanı ölçtüğü bildiriliyor. Rakam finansmandan dışlanmayı ölçmüyor, kullanılmayan kanalı gösteriyor. Bu kanalları tercih etmeyen ya da hiç düşünmeyen girişimciler de içinde. O yüzden rakam sorunun boyutunu göstermiyor, bu iki kanalın çoğu girişimci için ana yol olmadığını gösteriyor. Türkiye için karşılığı olan bir rakam kaynaklarda yer almıyor.
 
 Etki işletmeleri (impact enterprises) bu boşlukta kalabilecek gruplardan gibi görünüyor. Atık değerlendiren bir şirket, bir kadın kooperatifinin kurduğu gıda markası ya da okullara yazılım satan küçük bir şirket düşünülebilir. Satışları var, marjları dar, şirketin tamamını ya da hisselerini satarak çıkma planları yok. Etki işletmeleri için Türkiye'ye ait ayrı bir veri kaynaklarda yer almıyor. Bu bir gözlem, ölçülmüş bir bulgu değil.
 
-## Yapı nasıl çalışıyor
+## Yapı nasıl çalışır
 
 Adımlar şöyle:
 
@@ -30,29 +30,29 @@ Adımlar şöyle:
 3. Toplam ödeme, verilen tutarın belirli bir katına (geri ödeme tavanı, repayment cap) ulaşınca ödemeler durur ve yatırımcı çıkmış olur.
 4. Satış düşerse ödeme de düşer, satış artarsa ödeme de artar. Taksit sabit değildir, vade satışlara göre uzar ya da kısalır.
 
-Burada çıkışı belirleyen şey şirketin tamamının ya da hisselerin satılması değil, tavanın dolması. Yatırımcı getirisini bir satış anında değil, ödemeler boyunca alıyor. Şirket sahibi de şirketin kontrolünü elinde tutuyor. Bu bir değerlendirme, kaynakta bu sözlerle geçmiyor.
+Burada çıkışı belirleyen şey şirketin tamamının ya da hisselerin satılması değil, tavanın dolması. Yatırımcı getirisini bir satış anında değil, ödemeler boyunca alır. Şirket sahibi de şirketin kontrolünü elinde tutar. Bu bir değerlendirme, kaynakta bu sözlerle geçmiyor.
 
-Yapı geri alınabilir hisse (redeemable equity) biçiminde de kurulabiliyor. Aşağıda ikisi için de "geri ödeme tavanı" ifadesi kullanılıyor. [Impact Terms sayfası](https://www.impactterms.org/revenue-based-financing/) ciro yüzdesi ve katsayı tavanı mantığını benzer biçimde anlatıyor.
+Yapı geri alınabilir hisse (redeemable equity) biçiminde de kurulabilir. Aşağıda ikisi için de "geri ödeme tavanı" ifadesi kullanılıyor. [Impact Terms sayfası](https://www.impactterms.org/revenue-based-financing/) ciro yüzdesi ve katsayı tavanı mantığını benzer biçimde anlatıyor.
 
 ## Küçük bir örnek
 
 Rakamlar varsayımsal. Para birimi yok, tutar 100 birim. Amaç mekanizmayı göstermek.
 
-Yatırımcı 100 birim veriyor, ciro payı yüzde 5, tavan 2 kat, yani 200 birim. [Innovative Finance Playbook](https://playbook.innovative.finance/wp-content/uploads/2022/11/Capital-Entrepreneurs-Playbook-Nov-2022.pdf) (Kasım 2022) geri alınabilir hissede ciro payını genellikle yüzde 3-10 aralığında gösteriyor. Örnekteki yüzde 5 bu aralığın içinde, ama yine de bir varsayım.
+Yatırımcı 100 birim verir, ciro payı yüzde 5, tavan 2 kat, yani 200 birim. [Innovative Finance Playbook](https://playbook.innovative.finance/wp-content/uploads/2022/11/Capital-Entrepreneurs-Playbook-Nov-2022.pdf) (Kasım 2022) geri alınabilir hissede ciro payını genellikle yüzde 3-10 aralığında gösteriyor. Örnekteki yüzde 5 bu aralığın içinde, ama yine de bir varsayım.
 
-Şirketin yıllık cirosu 1.000 birim ve çeyreklere şöyle dağılıyor: 100, 400, 300, 200. Yüzde 5 ile ödemeler 5, 20, 15 ve 10 birim, yıllık toplam 50. Aynı 50 birimlik yıllık yük sabit taksitli bir kredide çeyrek başına 12,5 birim olurdu. Zayıf çeyrekte bu, cironun yüzde 12,5'ine denk geliyor. Gelir bağlantılı yapıda aynı çeyrekte yük yüzde 5. Tavan dört yılda doluyor ve yatırımcı hiçbir satış olmadan çıkıyor.
+Şirketin yıllık cirosu 1.000 birim ve çeyreklere şöyle dağılır: 100, 400, 300, 200. Yüzde 5 ile ödemeler 5, 20, 15 ve 10 birim, yıllık toplam 50. Aynı 50 birimlik yıllık yük sabit taksitli bir kredide çeyrek başına 12,5 birim olurdu. Zayıf çeyrekte bu taksit, cironun yüzde 12,5'ine denk gelir. Gelir bağlantılı yapıda aynı çeyrekte yük yüzde 5. Tavan dört yılda dolar ve yatırımcı hiçbir satış olmadan çıkar.
 
 Ciro 600'e düşerse yıllık ödeme 30 birim olur ve tavan yaklaşık yedi yılda dolar. Şirket kötü bir yılda nakit sıkışmasına girmez, yatırımcı ise daha uzun bekler. Düzensiz nakit akışı olan şirket için asıl fark bu esneklik gibi görünüyor. Ölçülmüş bir sonuç değil.
 
-## Enflasyon bu yapıda kimde kalıyor
+## Enflasyon bu yapıda kimde kalır
 
-Basına yansıyan Türkiye İstatistik Kurumu ([TÜİK](https://www.tuik.gov.tr)) verisine göre Kasım 2026'da [yıllık enflasyon yüzde 30,08](https://www.forbes.com.tr/ekonomi/kasim-ayi-enflasyonu-yuzde-1-11-yillik-enflasyon-yuzde-30-08-oldu) oldu. TÜİK bültenine ayrıca bakılmadı. Aynı örnek buna yakın bir oranla, yüzde 30 ile yeniden hesaplandı. Şirketin cirosu sadece fiyat artışıyla yüzde 30 büyüyor, gerçek satış hacmi değişmiyor. İlk yılın cirosu 1.000 birim, ödemeler yıl sonunda yapılıyor. Ödemeler 50, 65 ve 84,5 birim oluyor, toplam 199,5. Üç yıl sonunda toplam ödeme tavanın 0,5 birim altında kalıyor, dördüncü yıl küçük bir son ödemeyle tavan doluyor.
+Basına yansıyan Türkiye İstatistik Kurumu ([TÜİK](https://www.tuik.gov.tr)) verisine göre Kasım 2026'da [yıllık enflasyon yüzde 30,08](https://www.forbes.com.tr/ekonomi/kasim-ayi-enflasyonu-yuzde-1-11-yillik-enflasyon-yuzde-30-08-oldu) oldu. TÜİK bültenine ayrıca bakılmadı. Aynı örnek buna yakın bir oranla, yüzde 30 ile yeniden hesaplandı. Şirketin cirosu sadece fiyat artışıyla yüzde 30 büyür, gerçek satış hacmi değişmez. İlk yılın cirosu 1.000 birim, ödemeler yıl sonunda yapılır. Ödemeler 50, 65 ve 84,5 birim olur, toplam 199,5. Üç yıl sonunda toplam ödeme tavanın 0,5 birim altında kalır, dördüncü yıl küçük bir son ödemeyle tavan dolar.
 
-Ödemeler ilk yılın parasına çevrilince her biri yaklaşık 38,5 birim ediyor, toplam 115 civarında kalıyor. Yatırımcı kâğıt üzerinde 2 kat alıyor, gerçekte yaklaşık 1,15 kat. Bu sonuç ödemelerin yıl sonunda alındığı varsayımına bağlı. Ödemeler o yılın başındaki fiyatlarla sayılırsa reel ödeme her yıl 50 olur ve üç yılda 150'ye, yani 1,5 kata çıkar. Hangi hesap seçilirse seçilsin, tavan sabit kaldığında enflasyonu yatırımcı taşıyor.
+Ödemeler ilk yılın parasına çevrilince her biri yaklaşık 38,5 birim eder, toplam 115 civarında kalır. Yatırımcı kâğıt üzerinde 2 kat alır, gerçekte yaklaşık 1,15 kat. Bu sonuç ödemelerin yıl sonunda alındığı varsayımına bağlı. Ödemeler o yılın başındaki fiyatlarla sayılırsa reel ödeme her yıl 50 olur ve üç yılda 150'ye, yani 1,5 kata çıkar. Hangi hesap seçilirse seçilsin, tavan sabit kaldığında enflasyonu yatırımcı taşır.
 
 Burada iki ayar var. Birincisi tavanı enflasyona endekslemek. Bu durumda yatırımcı gerçek değerde 2 kata ulaşana kadar ödeme almaya devam eder. Ödemeler yıl sonunda alınırsa süre beş yılın biraz üstüne çıkar, yıl başı fiyatlarıyla sayılırsa dört yıl olur. Şirketin nakit yükü aynı yüzdede kalır, süre uzar. İkincisi tavanı baştan yüksek koymak, ama bu şirkete daha pahalıya gelir. Hangisinin seçileceği, enflasyonu kimin taşıyacağı konusunda tarafların neyi kabul ettiğine bağlı. Yapı bu konuyu gizlemiyor, tarafları açıkça konuşmaya zorluyor gibi görünüyor.
 
-## Neye mal oluyor, nerede işlemiyor
+## Neye mal olur, nerede işlemez
 
 Bu yapıyı ucuz sermaye diye anlatmak doğru olmaz. Playbook gelir bağlantılı kredilerin maliyetini yıllık yüzde 10-20 iç verim oranı (internal rate of return) aralığında gösteriyor. Geri alınabilir hisse için aralık yüzde 15-30. Aynı kaynak banka kredisi için yüzde 10'un altında bir maliyet veriyor. Kaynağın ağırlıklı olarak ABD'deki programlara dayandığı bağlamdan anlaşılıyor, metinde bunu açıkça söyleyen bir cümle görülmedi. Türkiye'deki kredi maliyetiyle karşılaştırma yapılmadı, bu yüzden rakamlar Türkiye için kıyas olarak alınmamalı.
 
@@ -60,16 +60,16 @@ Kaynaklar birbirinden bağımsız değil. The New Localism yazısı ile Playbook
 
 Maliyet şirketin büyümesine de bağlı. Ciro hızlı büyürse geri ödeme kısalır ve yıllık iç verim yükselir. Yani başarılı olan şirket, yıllık hesapla daha pahalı sermaye kullanmış olabilir. Bu bir değerlendirme, örneğin mantığından çıkıyor.
 
-Düzenli kayıt tutmak da gerekiyor. [Techmoonshot'taki bir yazıya](https://techmoonshot.com/2026/04/27/revenue-based-financing-what-it-is-and-why-african-startups-are-turning-to-it/) (27 Nisan 2026) göre yatırımcılar temiz, denetlenebilir gelir kaydı istiyor. Mali kayıtları dağınık olan birçok Afrikalı küçük ve orta ölçekli işletme (KOBİ) bu yüzden eleniyor. Yazı bir teknoloji blogu, birincil kaynak değil. Düzenli raporlama yükünün de buna eklendiği gibi görünüyor, ama bu kaynakta yazmıyor, bir çıkarım.
+Düzenli kayıt tutmak da gerekir. [Techmoonshot'taki bir yazıya](https://techmoonshot.com/2026/04/27/revenue-based-financing-what-it-is-and-why-african-startups-are-turning-to-it/) (27 Nisan 2026) göre yatırımcılar temiz, denetlenebilir gelir kaydı istiyor. Mali kayıtları dağınık olan birçok Afrikalı küçük ve orta ölçekli işletme (KOBİ) bu yüzden eleniyor. Yazı bir teknoloji blogu, birincil kaynak değil. Düzenli raporlama yükünün de buna eklendiği gibi görünüyor, ama bu kaynakta yazmıyor, bir çıkarım.
 
-Satış düşüşü mevsimsel değil kalıcıysa, küçük bir yüzde bile dar bir marjı eziyor. Cirosunun yüzde 5'ini ödeyemeyecek kadar düşük marjlı bir şirkete bu yapı uymuyor. Satışı henüz olmayan şirkete de uymuyor, çünkü ödemeyi taşıyacak bir gelir yok.
+Satış düşüşü mevsimsel değil kalıcıysa, küçük bir yüzde bile dar bir marjı ezer. Cirosunun yüzde 5'ini ödeyemeyecek kadar düşük marjlı bir şirkete bu yapı uymaz. Satışı henüz olmayan şirkete de uymaz, çünkü ödemeyi taşıyacak bir gelir yok.
 
-## Kime uyuyor
+## Kime uyar
 
-Bu bölüm bir kaynağa dayanmıyor, bir değerlendirme. Fon verenler arasında vakıflara ve kalkınma ajanslarına uyuyor gibi görünüyor: parası geri dönsün ve yeniden kullanılsın isteyen ama piyasa getirisi aramayan kurumlar. Yatırımcılar arasında küçük tutarlarla sabırla çalışabilen, şirketin tamamının ya da hisselerin satılmasını beklemeyen fonlara uyuyor. Projeler arasında en çok şu şirketlere uyuyor: geliri tekrarlıyor, marjı makul, ama gelir düzensiz aktığı için kredi alamıyor, çıkış yolu olmadığı için de hisse yatırımcısı bulamıyor.
+Bu bölüm bir kaynağa dayanmıyor, bir değerlendirme. Fon verenler arasında vakıflara ve kalkınma ajanslarına uyuyor gibi görünüyor: parası geri dönsün ve yeniden kullanılsın isteyen ama piyasa getirisi aramayan kurumlar. Yatırımcılar arasında küçük tutarlarla sabırla çalışabilen, şirketin tamamının ya da hisselerin satılmasını beklemeyen fonlara uyar. Projeler arasında en çok şu şirketlere uyar: geliri tekrarlıyor, marjı makul, ama gelir düzensiz aktığı için kredi alamıyor, çıkış yolu olmadığı için de hisse yatırımcısı bulamıyor.
 
 ## Türkiye'ye ne taşınır
 
-Üç koşul öne çıkıyor gibi görünüyor. Birincisi hukuki biçim. Impact Terms sayfası yapının yerel hukuka göre borç ya da hisse olarak kurulabildiğini söylüyor. Sayfanın tarihi belirtilmemiş. Türkiye'de borcun mu hissenin mi, hangi vergi sonucuyla daha uygun olduğu hukuki ve vergisel inceleme gerektiriyor. İkincisi gelirin izlenebilmesi. E-fatura gibi kayıtlar bunu kolaylaştırabilir, ama bunun bir şirkette denendiğine dair bir kayıt görülmedi.
+Üç koşul öne çıkıyor gibi görünüyor. Birincisi hukuki biçim. Impact Terms sayfası yapının yerel hukuka göre borç ya da hisse olarak kurulabildiğini söylüyor. Sayfanın tarihi belirtilmemiş. Türkiye'de borcun mu hissenin mi, hangi vergi sonucuyla daha uygun olduğu hukuki ve vergisel inceleme gerektirir. İkincisi gelirin izlenebilmesi. E-fatura gibi kayıtlar gelirin izlenmesini kolaylaştırabilir, ama bu yöntemin bir şirkette denendiğine dair bir kayıt görülmedi.
 
 Üçüncüsü fon verenin tutumu. Ödeme zamanı satışlara bağlı olduğu için fon belirsiz bir vadeyi kabul etmek zorunda. Bu bir değerlendirme, bir kaynağa dayanmıyor.

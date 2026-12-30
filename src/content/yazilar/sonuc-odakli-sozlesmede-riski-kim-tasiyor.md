@@ -11,34 +11,34 @@ kapakBaglanti: "https://unsplash.com/photos/two-young-boys-sitting-at-a-desk-wit
 
 İngiltere'deki [Peterborough Cezaevi](https://www.gov.uk/guidance/peterborough-prison)'nde 2010'da başlayan bir programda ödeme, verilen hizmete değil çıkan sonuca bağlandı. Yatırımcılar parayı baştan koydu. Paralarını geri alıp alamayacakları, tahliye olanların yeniden suç işleme oranına göre belli oldu.
 
-Bu düzenin adı sonuç odaklı sözleşme (outcomes-based contract). Sosyal bir programın sonuç vermeme riskini kimin taşıyacağı sözleşmede baştan yazılıyor. Ama riskin tamamı hiçbir zaman tek bir tarafa geçmiyor.
+Bu düzenin adı sonuç odaklı sözleşme (outcomes-based contract). Sosyal bir programın sonuç vermeme riskini kimin taşıyacağı sözleşmede baştan yazılır. Ama riskin tamamı hiçbir zaman tek bir tarafa geçmez.
 
 ## Hizmeti veren kurumun finansman sorunu
 
-İşsiz gençlere eğitim veren bir sivil toplum kuruluşu eğitmene, salona ve danışmana bugün para ödüyor. Gencin işe girip o işte kalması ise aylar sonra görülüyor.
+İşsiz gençlere eğitim veren bir sivil toplum kuruluşu eğitmene, salona ve danışmana bugün para öder. Gencin işe girip o işte kalması ise aylar sonra görülür.
 
-Bir vakıf ya da kamu kurumu yalnızca sonuca ödeme yapmak isterse hizmeti veren kuruluşun aradaki masrafı karşılaması gerekiyor. Birikimi olmayan kuruluş bunu yapamıyor. Klasik hibede ise para baştan geliyor ama program işe yaramazsa kaybı hibeyi veren taşıyor. O yüzden denenmemiş programlara para ayırmak zorlaşıyor.
+Bir vakıf ya da kamu kurumu yalnızca sonuca ödeme yapmak isterse hizmeti veren kuruluşun sonuç görülene kadar çıkan masrafı karşılaması gerekir. Birikimi olmayan kuruluş bu masrafı karşılayamaz. Klasik hibede ise para baştan gelir ama program işe yaramazsa kaybı hibeyi veren taşır. Kayıp hibeyi verende kaldığı için denenmemiş programlara para ayırmak zorlaşır.
 
-Sonuç odaklı sözleşme iki türlü kurulabiliyor. Birincisinde hizmet sağlayıcı, yani programı yürüten kurum, masrafı kendisi karşılıyor ve performans riskini üstleniyor. İkincisinde araya bir sosyal yatırımcı giriyor. Bu yazı ikinci türü anlatıyor. Burada hizmet sağlayıcı parayı baştan alıyor. Ödemeyi yapacak kurum, yani sonuç fonlayıcı, yalnızca gerçekleşen sonuç için ödüyor.
+Sonuç odaklı sözleşme iki türlü kurulabilir. Birincisinde hizmet sağlayıcı, yani programı yürüten kurum, masrafı kendisi karşılar ve performans riskini üstlenir. İkincisinde araya bir sosyal yatırımcı girer. Bu yazı ikinci türü anlatıyor. Burada hizmet sağlayıcı parayı baştan alır. Ödemeyi yapacak kurum, yani sonuç fonlayıcı, yalnızca gerçekleşen sonuç için öder.
 
-## Sözleşmede kim ne yapıyor
+## Sözleşmede kim ne yapar
 
-İkinci türde önce sonuç fonlayıcı hangi sonuca ne kadar ödeyeceğini belirliyor. Fonlayıcı bir kamu kurumu, vakıf ya da kalkınma kuruluşu olabiliyor. Sosyal yatırımcı programın masrafını önden karşılıyor. Buna ön finansman deniyor.
+İkinci türde önce sonuç fonlayıcı hangi sonuca ne kadar ödeyeceğini belirler. Fonlayıcı bir kamu kurumu, vakıf ya da kalkınma kuruluşu olabilir. Sosyal yatırımcı programın masrafını önden karşılar. Buna ön finansman denir.
 
-Hizmet sağlayıcı programı yürütüyor. Bağımsız bir kurum sonucu ölçüyor. Sonuç doğrulanırsa fonlayıcı ödemeyi yapıyor, yatırımcı da parasını bu ödemeden geri alıyor.
+Hizmet sağlayıcı programı yürütür. Bağımsız bir kurum sonucu ölçer. Sonuç doğrulanırsa fonlayıcı ödemeyi yapar, yatırımcı da parasını bu ödemeden geri alır.
 
 Bu sözleşmelere çoğu zaman "etki tahvili" (impact bond) dendi. Oysa buradaki örneklerde sermaye piyasasında ihraç edilmiş bir tahvil yok, taraflar arasında yapılmış sözleşmeler var.
 
 ## Yüz gençlik bir örnek
 
-Rakamlar varsayımsal. Yüz gence yönelik bir istihdam programı 10 milyon birime mal oluyor ve bu parayı sosyal yatırımcı koyuyor. Sonuç fonlayıcı, işe girip altı ay çalışan her genç için 200 bin birim ödemeyi kabul ediyor. Ödeme en fazla 60 genç için yapılıyor.
+Rakamlar varsayımsal. Yüz gence yönelik bir istihdam programı 10 milyon birime mal olur ve bu parayı sosyal yatırımcı koyar. Sonuç fonlayıcı, işe girip altı ay çalışan her genç için 200 bin birim ödemeyi kabul eder. Ödeme en fazla 60 genç için yapılır.
 
-- 60 genç işte kalırsa fonlayıcı 12 milyon birim ödüyor. Yatırımcı 2 milyon birim kazanıyor.
-- 50 genç işte kalırsa ödeme 10 milyon birim oluyor. Yatırımcı yalnızca koyduğu parayı geri alıyor.
-- 30 genç işte kalırsa ödeme 6 milyon birimde kalıyor. Yatırımcı 4 milyon birim kaybediyor.
-- Hiçbir genç işte kalmazsa fonlayıcı sonuç için ödeme yapmıyor. Yatırımcı 10 milyon birimin tamamını kaybediyor.
+- 60 genç işte kalırsa fonlayıcı 12 milyon birim öder. Yatırımcı 2 milyon birim kazanır.
+- 50 genç işte kalırsa ödeme 10 milyon birim olur. Yatırımcı yalnızca koyduğu parayı geri alır.
+- 30 genç işte kalırsa ödeme 6 milyon birimde kalır. Yatırımcı 4 milyon birim kaybeder.
+- Hiçbir genç işte kalmazsa fonlayıcı sonuç için ödeme yapmaz. Yatırımcı 10 milyon birimin tamamını kaybeder.
 
-Hizmet sağlayıcı bu örnekte masrafını her durumda almış oluyor. Yatırımcı olmasaydı aynı kaybı hizmet sağlayıcı taşıyacaktı.
+Hizmet sağlayıcı bu örnekte masrafını her durumda almış olur. Yatırımcı olmasaydı aynı kaybı hizmet sağlayıcı taşıyacaktı.
 
 ## Peterborough'da eşik ve bekleme süresi
 
@@ -78,21 +78,21 @@ Bridges Outcomes Partnerships projenin sosyal yatırımcısı. [Alethina](https:
 
 ## Yatırımcıya geçmeyen riskler
 
-Sonuç gelmezse yatırımcı para kaybediyor. Sözleşme bu mali riskin kimde olduğunu belirliyor. Katılımcıların programdan beklenen faydayı görememesi ise sözleşmenin karşıladığı bir kayıp değil.
+Sonuç gelmezse yatırımcı para kaybeder. Sözleşme bu mali riskin kimde olduğunu belirler. Katılımcıların programdan beklenen faydayı görememesi ise sözleşmenin karşıladığı bir kayıp değil.
 
-Fonlayıcının masrafı da sıfıra inmiyor. Hazırlık ve ölçüm için baştan para ve zaman gidiyor. Educate Girls'te hazırlık yaklaşık 18 ay sürdü. [Aynı çalışmaya](https://discovery.ucl.ac.uk/10153710/1/2022%20Working%20Paper%20Pancholi.pdf) göre değerlendirmenin maliyetinin 300 bin doları aştığı tahmin ediliyor. Bu tutar, yatırımcının koyduğu paradan fazla.
+Fonlayıcının masrafı da sıfıra inmez. Hazırlık ve ölçüm için baştan para ve zaman gider. Educate Girls'te hazırlık yaklaşık 18 ay sürdü. [Aynı çalışmaya](https://discovery.ucl.ac.uk/10153710/1/2022%20Working%20Paper%20Pancholi.pdf) göre değerlendirmenin maliyetinin 300 bin doları aştığı tahmin ediliyor. Bu tutar, yatırımcının koyduğu paradan fazla.
 
-Ödemenin yapılması, etkinin kalıcı olduğunu da göstermiyor. Çalışma, öğrenmedeki kazanımların pandemide okulların uzun süre kapalı kalmasıyla büyük ölçüde silindiğini tahmin ediyor. Çalışmada program sonrasına ait resmi bir ölçüm yer almıyor. Okul kaydında da karşılaştırma grubu yoktu. O yüzden kayıttaki artışın ne kadarının programdan geldiği bilinmiyor.
+Ödemenin yapılması, etkinin kalıcı olduğunu da göstermez. Çalışma, öğrenmedeki kazanımların pandemide okulların uzun süre kapalı kalmasıyla büyük ölçüde silindiğini tahmin ediyor. Çalışmada program sonrasına ait resmi bir ölçüm yer almıyor. Okul kaydında da karşılaştırma grubu yoktu. O yüzden kayıttaki artışın ne kadarının programdan geldiği bilinmiyor.
 
-Yanlış seçilen bir gösterge de hizmeti bozabiliyor. Yalnızca işe girene ödeme yapılırsa en kolay iş bulacak gençleri seçmek daha kârlı oluyor. Hedef grubun sözleşmede baştan tarif edilmesi bu riski azaltıyor gibi görünüyor.
+Yanlış seçilen bir gösterge de hizmeti bozabilir. Yalnızca işe girene ödeme yapılırsa en kolay iş bulacak gençleri seçmek daha kârlı olur. Hedef grubun sözleşmede baştan tarif edilmesi bu riski azaltıyor gibi görünüyor.
 
 ## Türkiye'de hangi işe uyar
 
-Yapı, sonucu birkaç yıl içinde görülen ve kayıtla izlenebilen işlere uyuyor. İstihdam, okula devam ve temel öğrenme becerileri bu gruba giriyor. Sonucu on yıl sonra görülecek ya da ölçüsü tartışmalı işlerde hibe daha uygun gibi görünüyor. Küçük bütçeli programlarda da ölçüm masrafı yüzünden yapı pahalıya geliyor.
+Yapı, sonucu birkaç yıl içinde görülen ve kayıtla izlenebilen işlere uyar. İstihdam, okula devam ve temel öğrenme becerileri bu gruba girer. Sonucu on yıl sonra görülecek ya da ölçüsü tartışmalı işlerde hibe daha uygun gibi görünüyor. Küçük bütçeli programlarda da ölçüm masrafı yüzünden yapı pahalıya gelir.
 
 Türkiye için üç koşul öne çıkıyor. Fonlayıcı birkaç yıl sonrası için bugünden ödeme sözü verebilmeli. Sonuç, kişisel veriler korunarak güvenilir bir kayıttan doğrulanmalı. Yatırımcı da kaybı gerçekten göze almalı. Bu bir değerlendirme.
 
-Vakıf ve kamu kurumları için bu yapı, işe yarayıp yaramayacağı belli olmayan ama sonucu ölçülebilen programlarda mantıklı görünüyor. İşe yaradığı zaten bilinen bir hizmette yatırımcıya getiri ödemek gereksiz bir masraf olabilir. Hizmet sağlayıcının ise imzadan önce kendi payına düşen kaybı sözleşmede görmesi gerekiyor.
+Vakıf ve kamu kurumları için bu yapı, işe yarayıp yaramayacağı belli olmayan ama sonucu ölçülebilen programlarda mantıklı görünüyor. İşe yaradığı zaten bilinen bir hizmette yatırımcıya getiri ödemek gereksiz bir masraf olabilir. Hizmet sağlayıcının ise imzadan önce kendi payına düşen kaybı sözleşmede görmesi gerekir.
 
 ## Ek okuma
 
