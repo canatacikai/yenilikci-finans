@@ -38,7 +38,7 @@ Modelin etki odaklı işletmeler için birkaç avantajı var:
 2. Esneklik: Geri ödemeler gelire bağlı olduğundan, yavaş dönemlerde esneklik sağlar ve işletme üzerindeki finansal baskıyı azaltır.
 3. Kapsayıcılık: gelir bağlantılı finansman, istikrarlı gelir akışı olan ama geleneksel sermayeye erişimi sınırlı işletmeler için özellikle uygundur. Sosyal girişimler, kadın girişimcilerin işletmeleri ve hizmet almayan sektörlerdeki erken aşama girişimler bu gruba girer.
 
-Latin Amerika'daki [Viwala](https://viwala.com) ve Deetken Impact gibi kuruluşlar, küçük ve orta ölçekli işletmeleri (KOBİ) ve sosyal girişimleri desteklemek için gelir bağlantılı finansmanı başarıyla kullandı. Bu fonlar sürdürülebilir büyümeye öncelik veriyor ve yatırımcı getirisini şirketlerin finansal performansıyla hizalıyor. Gelir bağlantılı finansmanın farklı piyasalarda ve sektörlerde işleyebileceğini gösteriyorlar.
+Latin Amerika'daki [Viwala](https://viwala.com) ve [Deetken Impact](https://deetkenimpact.com) gibi kuruluşlar, küçük ve orta ölçekli işletmeleri (KOBİ) ve sosyal girişimleri desteklemek için gelir bağlantılı finansmanı başarıyla kullandı. Bu fonlar sürdürülebilir büyümeye öncelik veriyor ve yatırımcı getirisini şirketlerin finansal performansıyla hizalıyor. Gelir bağlantılı finansmanın farklı piyasalarda ve sektörlerde işleyebileceğini gösteriyorlar.
 
 ## Gelişmekte olan piyasalarda etki girişimleri
 

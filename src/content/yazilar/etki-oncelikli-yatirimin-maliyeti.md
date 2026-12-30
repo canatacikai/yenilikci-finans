@@ -23,7 +23,7 @@ Rapor bu boşluğun bir nedenini fonların kendi bütçesinde arıyor. Küçük 
 
 ## Sekiz kurumun gider rakamları
 
-Çalışmaya aralarında [Acumen](https://acumen.org), [Kiva](https://www.kiva.org) ve Village Capital'ın da bulunduğu sekiz kurum katıldı. [Rapora göre](https://millercenterglobal.org/wp-content/uploads/2026/06/Report-True-Cost-of-Impact-First-Investing.pdf) bu kurumların fonları 362 yatırımda toplam 197,2 milyon dolar yönetiyor. Yatırımlar 7 bin dolar ile 4 milyon dolar arasında değişiyor, ortalama tutar ise 571 bin dolar.
+Çalışmaya aralarında [Acumen](https://acumen.org), [Kiva](https://www.kiva.org) ve [Village Capital](https://vilcap.com)'ın da bulunduğu sekiz kurum katıldı. [Rapora göre](https://millercenterglobal.org/wp-content/uploads/2026/06/Report-True-Cost-of-Impact-First-Investing.pdf) bu kurumların fonları 362 yatırımda toplam 197,2 milyon dolar yönetiyor. Yatırımlar 7 bin dolar ile 4 milyon dolar arasında değişiyor, ortalama tutar ise 571 bin dolar.
 
 Karşılaştırma grubunda geleneksel fonlar, yani 10 ila 100 milyon dolar büyüklüğünde özel borç (private debt) ve girişim sermayesi (venture capital) fonları var. Bu fonlar 2015-2020 dönemine ait. [Raporun](https://millercenterglobal.org/wp-content/uploads/2026/06/Report-True-Cost-of-Impact-First-Investing.pdf) ortalamaları şöyle:
 

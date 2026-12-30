@@ -29,7 +29,7 @@ Türkiye de [Dünya Bankası sınıflandırmasında](https://datahelpdesk.worldb
 
 Convergence, [SDG Loan Fund](https://www.fmo.nl/project-detail/62975)'ı bugüne kadar kurulan en büyük karma finansman fonlarından biri olarak [tanıtıyor](https://www.convergence.finance/resource/SDG-Loan-Fund/view). Fonun büyüklüğü 1,111 milyar dolar. Hollanda kalkınma bankası [FMO](https://www.fmo.nl), bunun 111 milyon dolarını ilk zarar sermayesi (first-loss capital) olarak koydu. Fon zarar ederse kayıp önce bu paradan düşüyor.
 
-[MacArthur Vakfı](https://www.macfound.org) da 25 milyon dolarlık bir garanti verdi. Vakıf bu parayı baştan fona yatırmadı, gerektiğinde ödemeyi taahhüt etti. [Allianz'ın Aralık 2023 tarihli açıklamasına göre](https://www.allianz.com/en/press/news/commitment/environment/231201-allianz-sdg-loan-fund-mobilizes-over-usd-one-billion-of-investor-capital.html) fonda Allianz ve Skandia gibi kurumsal yatırımcılar yer alıyor.
+[MacArthur Vakfı](https://www.macfound.org) da 25 milyon dolarlık bir garanti verdi. Vakıf bu parayı baştan fona yatırmadı, gerektiğinde ödemeyi taahhüt etti. [Allianz'ın Aralık 2023 tarihli açıklamasına göre](https://www.allianz.com/en/press/news/commitment/environment/231201-allianz-sdg-loan-fund-mobilizes-over-usd-one-billion-of-investor-capital.html) fonda Allianz ve [Skandia](https://www.skandia.se) gibi kurumsal yatırımcılar yer alıyor.
 
 Bu örnekte koruma tek kaynaktan gelmiyor. FMO ilk zararı üstleniyor, MacArthur Vakfı garanti veriyor, kurumsal yatırımcılar da bu yapıya katılıyor. Ama SDG Loan Fund kredi veriyor. Düzenli geliri olmayan genç bir girişimin ihtiyacı ise çoğu zaman kredi değil, özkaynak (equity).
 

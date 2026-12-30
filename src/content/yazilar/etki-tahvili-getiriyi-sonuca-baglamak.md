@@ -27,7 +27,7 @@ Etki tahvilinde borcu proje değil, güçlü bir ihraççı alıyor. Yatırımc�
 
 [Dünya Bankası'nın duyurusuna](https://www.worldbank.org/en/news/press-release/2022/03/23/wildlife-conservation-bond-boosts-south-africa-s-efforts-to-protect-black-rhinos-and-support-local-communities) göre 150 milyon dolarlık tahvilin vadesi 31 Mart 2027'de doluyor. Ana paranın tamamı o gün ödeniyor. Faiz yerine iki parkın yöneticilerine taksitlerle toplam 152 milyon rand aktarılıyor. Bir dolar 15 rand kabul edilirse bu tutar yaklaşık 10 milyon dolar ediyor.
 
-Sonuç, iki alandaki kara gergedan nüfusunun büyüme hızıyla ölçülüyor. Hesabı Conservation Alpha yapıyor, doğrulamayı [Londra Zooloji Derneği (ZSL)](https://www.zsl.org) üstleniyor. Başarı ödemesini Dünya Bankası yapıyor, ama kaynağı Küresel Çevre Fonu'nun (GEF) hibesi. Sonuç gerçekleştiğinde ödemenin parasını karşılayan tarafa sonuç fonlayıcı (outcome funder) deniyor. Burada bu taraf GEF. Ödemenin üst sınırı 13,76 milyon dolar.
+Sonuç, iki alandaki kara gergedan nüfusunun büyüme hızıyla ölçülüyor. Hesabı Conservation Alpha yapıyor, doğrulamayı [Londra Zooloji Derneği (ZSL)](https://www.zsl.org) üstleniyor. Başarı ödemesini Dünya Bankası yapıyor, ama kaynağı [Küresel Çevre Fonu](https://www.thegef.org)'nun (GEF) hibesi. Sonuç gerçekleştiğinde ödemenin parasını karşılayan tarafa sonuç fonlayıcı (outcome funder) deniyor. Burada bu taraf GEF. Ödemenin üst sınırı 13,76 milyon dolar.
 
 Aynı duyurudaki koşullar küçük bir örnekle daha kolay anlaşılıyor. Tahvil, vade sonunda ödenecek tutarın yüzde 94,84'ünden satıldı. Vade sonunda 1.000 dolar alacak yatırımcı baştan 948,40 dolar ödedi. Nüfus hiç artmazsa yalnızca 1.000 doları alıyor. Büyüme yıllık yüzde 4'ü aşarsa buna 91,73 dolar ekleniyor.
 
@@ -37,15 +37,15 @@ Yıllık getiri başarısızlıkta yaklaşık yüzde 1,1, en iyi sonuçta yakla�
 
 [Dünya Bankası'nın 13 Ağustos 2024 tarihli duyurusuna](https://www.worldbank.org/en/news/press-release/2024/08/13/investors-support-amazon-reforestation-through-record-breaking-usd-225-million-world-bank-outcome-bond) göre Amazon tahvili 225 milyon dolar büyüklüğünde. Vadesi 31 Temmuz 2033'te doluyor ve ana para korunuyor. Yatırımcı burada faizin tamamından vazgeçmiyor. İlk ödemeden sonra yılda yüzde 1,745 sabit faiz alıyor, normal getirinin kalan kısmını riske atıyor.
 
-Vazgeçilen kısım, HSBC ile yapılan bir riskten korunma işlemi (hedge) aracılığıyla projeye aktarılıyor. Böylece Brezilyalı ağaçlandırma şirketi Mombak'a yaklaşık 36 milyon dolar gidiyor. [Dünya Bankası'nın modeli anlatan yazısına](https://www.worldbank.org/en/news/feature/2024/08/12/new-model-for-conservation-finance-to-accelerate-reforestation-efforts-in-the-amazon) göre ödeme belirli aşamaların tamamlanmasına bağlı.
+Vazgeçilen kısım, [HSBC](https://www.hsbc.com) ile yapılan bir riskten korunma işlemi (hedge) aracılığıyla projeye aktarılıyor. Böylece Brezilyalı ağaçlandırma şirketi [Mombak](https://www.mombak.com)'a yaklaşık 36 milyon dolar gidiyor. [Dünya Bankası'nın modeli anlatan yazısına](https://www.worldbank.org/en/news/feature/2024/08/12/new-model-for-conservation-finance-to-accelerate-reforestation-efforts-in-the-amazon) göre ödeme belirli aşamaların tamamlanmasına bağlı.
 
-Sonuç ölçüsü, ağaçlandırmadan doğan karbon giderim birimleri (Carbon Removal Units). Her birim atmosferden çekilen karbonu temsil ediyor. Aynı yazıya göre birimleri Mombak'tan Microsoft satın alıyor. Yatırımcıya değişken ödemeyi Dünya Bankası yapıyor, tutar ise üretilip satılan birimlerin değerine göre belirleniyor.
+Sonuç ölçüsü, ağaçlandırmadan doğan karbon giderim birimleri (Carbon Removal Units). Her birim atmosferden çekilen karbonu temsil ediyor. Aynı yazıya göre birimleri Mombak'tan [Microsoft](https://www.microsoft.com) satın alıyor. Yatırımcıya değişken ödemeyi Dünya Bankası yapıyor, tutar ise üretilip satılan birimlerin değerine göre belirleniyor.
 
 Burada bağışçı bir sonuç fonlayıcı yok, ek getirinin dayanağı karbon satışı. Proje beklendiği gibi yürürse yatırımcı sıradan bir Dünya Bankası tahvilinden daha fazla kazanabiliyor. Birim üretilmezse değişken ödeme gelmiyor. Karbon birimlerini hangi kuruluşun doğruladığı bu iki duyuruda yer almıyor.
 
 ## Cape Water tahvili: ihraççı ticari bir banka
 
-Üçüncü örnekte ihraççı Dünya Bankası değil, Güney Afrika'dan FirstRand Bank. [FSD Africa'nın yazısına](https://fsdafrica.org/behind-the-investment-africas-first-nature-linked-outcomes-bond/) göre tahvil 31 Mart 2026'da ihraç edildi ve Johannesburg Borsası'nda (JSE) işlem görüyor. Büyüklüğü 2,5 milyar rand. Bu tutar [The Nature Conservancy'nin (TNC) duyurusuna](https://www.nature.org/en-us/newsroom/cape-water-performance-based-bond-launched/) göre yaklaşık 150 milyon dolar.
+Üçüncü örnekte ihraççı Dünya Bankası değil, Güney Afrika'dan [FirstRand Bank](https://www.firstrand.co.za). [FSD Africa'nın yazısına](https://fsdafrica.org/behind-the-investment-africas-first-nature-linked-outcomes-bond/) göre tahvil 31 Mart 2026'da ihraç edildi ve [Johannesburg Borsası](https://www.jse.co.za)'nda (JSE) işlem görüyor. Büyüklüğü 2,5 milyar rand. Bu tutar [The Nature Conservancy'nin (TNC) duyurusuna](https://www.nature.org/en-us/newsroom/cape-water-performance-based-bond-launched/) göre yaklaşık 150 milyon dolar.
 
 Tahvilin 2,5 milyar randının tamamı arazi temizliğine gitmiyor. TNC, Cape Town'a su sağlayan havzalarda istilacı bitkileri temizlemek için beş yılda 150 milyon rand, yani yaklaşık 8,8 milyon dolar alacak. Bu tutar tahvilin yüzde 6'sı kadar ve TNC'ye göre bağışlardan ve ilgili destek kaynaklarından oluşuyor.
 
@@ -57,7 +57,7 @@ Ana para konusunda da fark var. Tahvilin teminatı yok, yatırımcı da bankanı
 
 ## Bireysel yatırımcının sınırlı payı
 
-Üç tahvilin alıcıları ağırlıkla kurumsal yatırımcılar. Gergedan Tahvili'nde [yatırımcı duyurusu](https://www.worldbank.org/en/news/press-release/2022/03/31/investors-join-landmark-wildlife-conservation-bond-to-support-black-rhinos-and-local-communities-in-south-africa) varlık yöneticilerinin yanında [Credit Suisse](https://www.ubs.com) ve Citi'nin özel bankacılık müşterilerini de sayıyor. Yani bireyler alıcılar arasında var, ama bunlar yüksek varlıklı kişiler. Duyuruda küçük tasarruf sahiplerine satıştan söz edilmiyor.
+Üç tahvilin alıcıları ağırlıkla kurumsal yatırımcılar. Gergedan Tahvili'nde [yatırımcı duyurusu](https://www.worldbank.org/en/news/press-release/2022/03/31/investors-join-landmark-wildlife-conservation-bond-to-support-black-rhinos-and-local-communities-in-south-africa) varlık yöneticilerinin yanında Credit Suisse ve [Citi](https://www.citigroup.com)'nin özel bankacılık müşterilerini de sayıyor. Yani bireyler alıcılar arasında var, ama bunlar yüksek varlıklı kişiler. Duyuruda küçük tasarruf sahiplerine satıştan söz edilmiyor.
 
 Amazon tahvilinin duyurusunda [Nuveen](https://www.nuveen.com), [T. Rowe Price](https://www.troweprice.com) ve [Velliv Pension](https://velliv.dk) gibi kurumlar geçiyor. Cape Water tahvilinde öne çıkan yatırımcılar [Uluslararası Finans Kurumu (IFC)](https://www.ifc.org) ve [FSD Africa Investments](https://fsdafrica.org/department/fsd-africa-investments/). Bu iki tahvilin kamuya açık açıklamalarında bireysel alıcıdan söz edilmiyor.
 
