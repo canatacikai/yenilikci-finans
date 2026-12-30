@@ -1,6 +1,6 @@
 ---
 baslik: "Fon düzeyinde karma finansman: Klasik VC'lere uymayan girişimlere yatırım için bir yaklaşım"
-ozet: "Vakıflar ve kalkınma kuruluşları bir fonda riskin büyük bölümünü üstlenince özel sermaye, klasik VC modeline uymayan bazı girişimlere yapılan yatırıma da katılabiliyor. Yazı, bu yapının nasıl işlediğini, sınırlarını ve Türkiye'de kimlerin yer alabileceğini anlatıyor."
+ozet: "Fon kurulurken vakıflar ve kalkınma kuruluşları ilk zararı üstlenince özel yatırımcının riski azalıyor. Yazı, klasik VC'lere uymayan girişimlere yatırımda yapının işleyişini ve sınırlarını anlatıyor."
 tarih: 2026-12-28
 etiketler: ["Karma finansman", "Etki yatırımı", "Vakıflar ve hayırseverlik"]
 kapak: "/gorseller/kapak-fon-duzeyinde-karma-finansman-girisimlere-ozkaynak.jpg"
@@ -11,7 +11,7 @@ kapakBaglanti: "https://unsplash.com/photos/ice-cream-scoops-in-five-bowls-66IZa
 
 Afrika'da erken aşamadaki iklim teknolojisi girişimlerine yatırım yapan Catalyst Fund, 3 Temmuz 2026'da ikinci kapanışını duyurdu. [FSD Africa'nın duyurusuna göre](https://fsdafrica.org/?p=10098) yatırımcıların fona taahhüdü 30 milyon dolara ulaştı. Yatırımcıların bir bölümü fona bilerek daha riskli koşullarla girdi. Böylece diğer yatırımcıların riski azaldı.
 
-Bu yaklaşıma karma finansman (blended finance) deniyor. Karma finansman, kredi veya hisse gibi ayrı bir araç değil, farklı kaynakları aynı yatırımda birleştirme yöntemi. Kamu, vakıf veya kalkınma kaynağı riskin büyük bölümünü alıyor, özel sermaye de bu sayede yatırıma katılabiliyor. Bu paylaşım tek bir proje yerine bir fonda yapılınca aynı koruma onlarca girişime ulaşabiliyor. Fon, klasik girişim sermayesine (venture capital, VC) uymayan bazı girişimlere de yatırım yapabiliyor. Girişim sermayesi, hızlı büyümesi beklenen genç şirketlere ortak olan yatırım türü.
+Bu yaklaşıma karma finansman (blended finance) deniyor. Karma finansman, kredi veya hisse gibi ayrı bir araç değil, farklı kaynakları aynı yatırımda birleştirme yöntemi. Kamu, vakıf veya kalkınma kaynağı riskin büyük bölümünü alıyor, özel sermaye de bu sayede yatırıma katılabiliyor. Bu paylaşım tek bir proje için değil, bir fon kurulurken yapılınca aynı koruma onlarca girişime ulaşabiliyor. Fon, klasik girişim sermayesine (venture capital, VC) uymayan bazı girişimlere de yatırım yapabiliyor. Girişim sermayesi, hızlı büyümesi beklenen genç şirketlere ortak olan yatırım türü.
 
 ## Karma finansmanda 2025 tablosu
 
@@ -51,7 +51,7 @@ Miller Center'ın [Haziran 2026 tarihli raporu](https://millercenterglobal.org/w
 
 Bu fonlar yatırdıkları her 1 dolar için ortalama 0,21 dolar harcıyor. Ticari borç ve girişim sermayesi fonlarında ise bu gider, yüzde 2 yönetim ücreti varsayımıyla tahminen 0,08 dolar. Tutar küçüldükçe 1 dolar başına gider artma eğiliminde, ama bu ilişki zayıf. Örneklem küçük olduğu için sonuçlar bütün pazarı temsil etmiyor.
 
-Zararın bir bölümünü imtiyazlı kaynak üstlenince fon, klasik bir fonun riskli bulduğu girişimlere de bakabiliyor. Küçük yatırımların yüksek gideri için ise ayrıca hibe veya başka bir destek gerekebiliyor. Hisselere alıcı bulma sorunu da kendiliğinden çözülmüyor. Yani karma finansman her girişimi özkaynağa uygun hale getirmiyor. Bu bir değerlendirme.
+Zararın bir bölümünü imtiyazlı kaynak üstlenince özel yatırımcının olası kaybı azalıyor. Böylece fon, klasik bir fonun riskli bulduğu girişimlere de bakabiliyor. Küçük yatırımların yüksek gideri için ise ayrıca hibe veya başka bir destek gerekebiliyor. Hisselere alıcı bulma sorunu da kendiliğinden çözülmüyor. Yani karma finansman her girişimi özkaynağa uygun hale getirmiyor. Bu bir değerlendirme.
 
 ## Catalyst Fund: Girişimlere ortak olan karma finansman fonu
 
@@ -65,24 +65,29 @@ Uluslararası Finans Kurumu (IFC) ise yatırımını üst dilim için planladı.
 
 Catalyst Fund da klasik fonlar gibi özkaynak yatırıyor. Farkı, sermayesinin bir bölümünün daha yüksek riski baştan kabul etmesi. Bu fon, yavaş büyüyen şirketlere değil, sermayenin az bulunduğu erken aşamaya örnek. Fon henüz yatırım döneminde olduğu için yatırımcıların kazancı ileride belli olacak.
 
-## Dilimlerin işleyişi: 50 milyon dolarlık varsayımsal örnek
+## Fon kurulurken riskin paylaşılması: 50 milyon dolarlık varsayımsal örnek
 
-Aşağıdaki rakamlar varsayımsal, Catalyst Fund'ın gerçek dilim dağılımını göstermiyor. Fon giderleri de hesaba katılmıyor. Örnekteki fonda 10 milyon dolar alt dilimde, 40 milyon dolar üst dilimde duruyor.
+Aşağıdaki rakamlar varsayımsal, Catalyst Fund'ın gerçek dilim dağılımını göstermiyor. Fon giderleri de hesaba katılmıyor. Örnekte dilimler ve ödeme sırası, fon kurulurken sözleşmeyle belirleniyor. 10 milyon dolar alt dilimde, 40 milyon dolar üst dilimde duruyor.
 
 1. Vakıf ve kalkınma kuruluşu alt dilime, kurumsal yatırımcı üst dilime giriyor.
 2. Fon yöneticisi 50 milyon doları çok sayıda girişime özkaynak olarak yatırıyor.
 3. Girişimlerin bir bölümü kapanıyor, bir bölümü büyüyor. Fon, büyüyen şirketlerdeki hisselerini yıllar içinde satıyor.
 4. Bu örnekte gelen para önce üst dilime gidiyor, alt dilim ancak bundan sonra pay alıyor. Ödeme sırası fondan fona değişebiliyor.
 
-Fona toplam 36 milyon dolar dönerse para tümüyle üst dilime gidiyor. Kurumsal yatırımcının kaybı 4 milyon dolar, yani yüzde 10 oluyor. Alt dilimdeki 10 milyon dolar ise tamamen kayboluyor. Fon dilimlere ayrılmasaydı herkes parasının yüzde 28'ini kaybederdi.
+Fona toplam 36 milyon dolar dönerse kayıp 14 milyon dolar oluyor. Bu kaybı kimin taşıdığı, kuruluşta seçilen yapıya bağlı:
+
+- **Fon dilimlere ayrılmazsa** herkes parasının yüzde 28'ini kaybediyor. Kurumsal yatırımcının kaybı 11,2 milyon dolar, vakıf ve kalkınma kuruluşunun toplam kaybı 2,8 milyon dolar oluyor.
+- **Fon dilimlere ayrılırsa** 36 milyon doların tümü üst dilime gidiyor. Kurumsal yatırımcının kaybı 4 milyon dolara, yani yüzde 10'a iniyor. Vakıf ve kalkınma kuruluşu ise alt dilimdeki 10 milyon doların tamamını kaybediyor.
+
+Yani toplam kayıp aynı kalıyor, taraflar arasındaki dağılımı değişiyor. Bu örnekte kurumsal yatırımcı, ancak fonun kaybı 10 milyon doları, yani yüzde 20'yi aşınca para kaybediyor.
 
 Fona 70 milyon dolar dönerse iki dilim de koyduğu parayı geri alıyor. Kalan 20 milyon dolar, baştan yapılan sözleşmeye göre paylaşılıyor. Vakıf parasını yeni bir fonda tekrar kullanabiliyor.
 
 ## Yapının maliyeti ve sınırları
 
-Alt dilim, zayıf bir fonu iyi bir fona çevirmiyor. Kaybı ortadan kaldırmıyor, yalnızca kimin taşıyacağını belirliyor. Girişimler büyümezse vakfın parası bitiyor, üst dilim de zarar ediyor.
+Alt dilim, zayıf bir fonu iyi bir fona çevirmiyor. Girişimler büyümezse alt dilimdeki para bitiyor, üst dilim de zarar edebiliyor.
 
-Bir risk de imtiyazlı kaynağın gereğinden fazla kullanılması. Özel yatırımcı zaten gelecekse vakıf, onun kazancını desteklemiş oluyor. O yüzden alt dilimin büyüklüğünü ve gerekçesini baştan açıklamak yerinde gibi görünüyor.
+Bir risk de imtiyazlı kaynağın gereğinden fazla kullanılması. Özel yatırımcı zaten gelecekse vakıf, onun kazancını desteklemiş oluyor. O yüzden alt dilimin büyüklüğünü ve gerekçesini fon kurulurken açıklamak yerinde gibi görünüyor.
 
 ## Türkiye'de bu yapıya kimler katılabilir
 
