@@ -9,7 +9,7 @@ kapakKaynak: "Swastik Arora, Unsplash, Unsplash License"
 kapakBaglanti: "https://unsplash.com/photos/two-young-boys-sitting-at-a-desk-with-a-book-xMYq46yAetM?utm_source=yenilikcifinans&utm_medium=referral"
 ---
 
-İngiltere'deki Peterborough Cezaevi'nde 2010'da başlayan bir programda ödeme, verilen hizmete değil çıkan sonuca bağlandı. Yatırımcılar parayı baştan koydu. Paralarını geri alıp alamayacakları, tahliye olanların yeniden suç işleme oranına göre belli oldu.
+İngiltere'deki [Peterborough Cezaevi](https://www.gov.uk/guidance/peterborough-prison)'nde 2010'da başlayan bir programda ödeme, verilen hizmete değil çıkan sonuca bağlandı. Yatırımcılar parayı baştan koydu. Paralarını geri alıp alamayacakları, tahliye olanların yeniden suç işleme oranına göre belli oldu.
 
 Bu düzenin adı sonuç odaklı sözleşme (outcomes-based contract). Sosyal bir programın sonuç vermeme riskini kimin taşıyacağı sözleşmede baştan yazılıyor. Ama riskin tamamı hiçbir zaman tek bir tarafa geçmiyor.
 
@@ -54,9 +54,9 @@ Program, bir yıla kadar hapis cezası alıp tahliye olanlara destek verdi. Kat�
 
 ## Educate Girls'te sonuçlar ve ödeme
 
-Hindistan'ın Racastan eyaletindeki Educate Girls programı 2015-2018 arasında yürüdü. Amaç, okul dışındaki kız çocuklarını okula kaydetmek ve çocukların okuma ve matematik düzeyini yükseltmekti.
+Hindistan'ın Racastan eyaletindeki [Educate Girls](https://www.educategirls.ngo) programı 2015-2018 arasında yürüdü. Amaç, okul dışındaki kız çocuklarını okula kaydetmek ve çocukların okuma ve matematik düzeyini yükseltmekti.
 
-[University College London'da yayımlanan çalışma metnine](https://discovery.ucl.ac.uk/10153710/1/2022%20Working%20Paper%20Pancholi.pdf) göre UBS Optimus Foundation 277 bin dolar ön finansman sağladı. Sonuç fonlayıcı Children's Investment Fund Foundation oldu. Ödemenin yüzde 80'i öğrenme düzeyine, yüzde 20'si okul kaydına bağlandı.
+[University College London'da yayımlanan çalışma metnine](https://discovery.ucl.ac.uk/10153710/1/2022%20Working%20Paper%20Pancholi.pdf) göre [UBS Optimus Foundation](https://ubs.com/global/en/sustainability-impact/social-impact-and-philanthropy/optimus-foundation/our-focus-area/education.html) 277 bin dolar ön finansman sağladı. Sonuç fonlayıcı [Children's Investment Fund Foundation](https://ciff.org) oldu. Ödemenin yüzde 80'i öğrenme düzeyine, yüzde 20'si okul kaydına bağlandı.
 
 Öğrenmede hedefin yüzde 160'ına, kayıtta yüzde 116'sına ulaşıldı. Fonlayıcı, yatırımcının koyduğu parayı 144 bin dolar getiriyle birlikte ödedi. Bu getirinin yaklaşık 46 bin doları teşvik olarak hizmet sağlayıcıya geçti.
 
@@ -66,13 +66,13 @@ Hizmet sağlayıcının program bütçesi sonuca bağlı değildi. O yüzden hed
 
 Ruanda'da Ekim 2025'te 13 milyon dolarlık bir okul öncesi programı başladı. [Education Outcomes Fund'ın duyurusuna](https://www.educationoutcomesfund.org/insight/rwanda-launches-13-million-outcomes-based-programme) göre program dört yıl sürecek. 390 merkezde 3-5 yaş arası 25 binden fazla çocuğa ulaşılması planlanıyor.
 
-Ödemeler bağımsız doğrulamaya bağlı. Üç ayrı grup hizmet veriyor ve ikisinde Bridges Outcomes Partnerships da yer alıyor. Duyuruda ön finansmanın koşulları yer almıyor.
+Ödemeler bağımsız doğrulamaya bağlı. Üç ayrı grup hizmet veriyor ve ikisinde [Bridges Outcomes Partnerships](https://bridgesoutcomespartnerships.org) da yer alıyor. Duyuruda ön finansmanın koşulları yer almıyor.
 
 [Devex'in Mayıs 2024 tarihli haberi](https://www.devex.com/news/results-based-funds-aim-to-boost-preschool-access-in-rwanda-sierra-leone-107673), Ruanda ve Sierra Leone'deki fonların genel kuralını aktarıyor. Hizmet sağlayıcılar sosyal yatırımcılardan para bulabiliyor. Hedef tutmazsa kaybı yatırımcı taşıyor.
 
-Türkiye'deki örnek ise İstanbul Kodluyor. [Bridges Outcomes Partnerships'in proje sayfasına](https://bridgesoutcomespartnerships.org/work/adults/education-employment-housing/turkiye-outcomes-partnership/) göre program iki yıllık pilot olarak başladı. En az 12 aydır işsiz olan 18-35 yaş arası gençlere, özellikle kadınlara, bilişim sektöründe iş bulmaları için eğitim verildi. Eğitimi Enocta, Tobeto markasıyla yürüttü.
+Türkiye'deki örnek ise [İstanbul Kodluyor](https://bridgesoutcomespartnerships.org/work/adults/education-employment-housing/turkiye-outcomes-partnership/). [Bridges Outcomes Partnerships'in proje sayfasına](https://bridgesoutcomespartnerships.org/work/adults/education-employment-housing/turkiye-outcomes-partnership/) göre program iki yıllık pilot olarak başladı. En az 12 aydır işsiz olan 18-35 yaş arası gençlere, özellikle kadınlara, bilişim sektöründe iş bulmaları için eğitim verildi. Eğitimi Enocta, Tobeto markasıyla yürüttü.
 
-Bridges Outcomes Partnerships projenin sosyal yatırımcısı. Alethina sözleşmenin tasarlanmasına ve yapılandırılmasına destek verdi, ardından Bridges'in performans yöneticisi olarak projede yer aldı. Proje sayfasında ödeme koşulları açıklanmıyor.
+Bridges Outcomes Partnerships projenin sosyal yatırımcısı. [Alethina](https://alethina.com) sözleşmenin tasarlanmasına ve yapılandırılmasına destek verdi, ardından Bridges'in performans yöneticisi olarak projede yer aldı. Proje sayfasında ödeme koşulları açıklanmıyor.
 
 [Bridges'in yayımladığı kendi verilerine](https://bridgesoutcomespartnerships.org/work/adults/education-employment-housing/turkiye-outcomes-partnership/) göre program Ağustos 2023'te 600 katılımcı hedefiyle başladı. Programa 874 genç katıldı ve 351'i işe girdi. İşe girenlerin 276'sı altı ay boyunca çalışmayı sürdürdü. Sayfada bir karşılaştırma grubundan söz edilmiyor. O yüzden bu gençlerin kaçının program olmadan da iş bulacağı bilinmiyor.
 

@@ -9,17 +9,17 @@ kapakKaynak: "Courtney Cook, Unsplash, Unsplash License"
 kapakBaglanti: "https://unsplash.com/photos/ice-cream-scoops-in-five-bowls-66IZaW9LIpI?utm_source=yenilikcifinans&utm_medium=referral"
 ---
 
-Afrika'da erken aşamadaki iklim teknolojisi girişimlerine yatırım yapan Catalyst Fund, 3 Temmuz 2026'da ikinci kapanışını duyurdu. [FSD Africa'nın duyurusuna göre](https://fsdafrica.org/?p=10098) yatırımcıların fona taahhüdü 30 milyon dolara ulaştı. Yatırımcıların bir bölümü fona bilerek daha riskli koşullarla girdi. Böylece diğer yatırımcıların riski azaldı.
+Afrika'da erken aşamadaki iklim teknolojisi girişimlerine yatırım yapan [Catalyst Fund](https://www.thecatalystfund.com), 3 Temmuz 2026'da ikinci kapanışını duyurdu. [FSD Africa'nın duyurusuna göre](https://fsdafrica.org/?p=10098) yatırımcıların fona taahhüdü 30 milyon dolara ulaştı. Yatırımcıların bir bölümü fona bilerek daha riskli koşullarla girdi. Böylece diğer yatırımcıların riski azaldı.
 
 Bu yaklaşıma karma finansman (blended finance) deniyor. Karma finansman, kredi veya hisse gibi ayrı bir araç değil, farklı kaynakları aynı yatırımda birleştirme yöntemi. Kamu, vakıf veya kalkınma kaynağı riskin büyük bölümünü alıyor, özel sermaye de bu sayede yatırıma katılabiliyor. Bu paylaşım tek bir proje için değil, bir fon kurulurken yapılınca aynı koruma onlarca girişime ulaşabiliyor. Fon, klasik girişim sermayesine (venture capital, VC) uymayan bazı girişimlere de yatırım yapabiliyor. Girişim sermayesi, hızlı büyümesi beklenen genç şirketlere ortak olan yatırım türü.
 
 ## Karma finansmanda 2025 tablosu
 
-Convergence, karma finansman işlemlerini izleyen bir kuruluş. [Kuruluşun 7 Ekim 2026 tarihli açıklamasına göre](https://www.convergence.finance/news/2Nh10qhaT970kBkp2F8zZt/view) 2025'te 181 işlem tamamlandı. Toplam hacim 25,8 milyar dolarla yatay kaldı.
+[Convergence](https://www.convergence.finance), karma finansman işlemlerini izleyen bir kuruluş. [Kuruluşun 7 Ekim 2026 tarihli açıklamasına göre](https://www.convergence.finance/news/2Nh10qhaT970kBkp2F8zZt/view) 2025'te 181 işlem tamamlandı. Toplam hacim 25,8 milyar dolarla yatay kaldı.
 
 Özel yatırımcı tarafında ise artış var. Aynı açıklamaya göre özel yatırım 8,8 milyar dolardan 11,2 milyar dolara çıktı. İmtiyazlı kaynak, piyasaya göre daha düşük getiriyi veya daha yüksek riski kabul eden para demek. Bu kaynağın her 1 dolarına karşılık 5,33 dolar ticari finansman geldi. Bunun 2,57 dolarını özel yatırımcılar koydu.
 
-Ama bu artış her yere eşit dağılmıyor. [Convergence verilerinde](https://www.convergence.finance/news/2Nh10qhaT970kBkp2F8zZt/view) Sahra Altı Afrika'nın işlemlerdeki payı yüzde 34'ten yüzde 19'a indi. Üst orta gelirli ülkelerin payı ise yüzde 23'ten yüzde 42'ye çıktı. Artışın büyük bölümü Brezilya'dan ve oradaki Eco Invest programından geliyor.
+Ama bu artış her yere eşit dağılmıyor. [Convergence verilerinde](https://www.convergence.finance/news/2Nh10qhaT970kBkp2F8zZt/view) Sahra Altı Afrika'nın işlemlerdeki payı yüzde 34'ten yüzde 19'a indi. Üst orta gelirli ülkelerin payı ise yüzde 23'ten yüzde 42'ye çıktı. Artışın büyük bölümü Brezilya'dan ve oradaki [Eco Invest](https://www.gov.br/tesouronacional/en/sustainable-finance/eco-invest-brasil) programından geliyor.
 
 Convergence, bu tabloya bakıp yatırımcı tercihinin toptan değiştiği sonucuna varmamak gerektiğini belirtiyor. Pazar küçük olduğu için tek bir program oranları değiştirebiliyor. Yine de kuruluş, sermayenin giderek daha az riskli ülkelere yönelebileceğine dikkat çekiyor.
 
@@ -27,9 +27,9 @@ Türkiye de [Dünya Bankası sınıflandırmasında](https://datahelpdesk.worldb
 
 ## Büyük ölçekli bir örnek: SDG Loan Fund
 
-Convergence, SDG Loan Fund'ı bugüne kadar kurulan en büyük karma finansman fonlarından biri olarak [tanıtıyor](https://www.convergence.finance/resource/SDG-Loan-Fund/view). Fonun büyüklüğü 1,111 milyar dolar. Hollanda kalkınma bankası FMO, bunun 111 milyon dolarını ilk zarar sermayesi (first-loss capital) olarak koydu. Fon zarar ederse kayıp önce bu paradan düşüyor.
+Convergence, [SDG Loan Fund](https://www.fmo.nl/project-detail/62975)'ı bugüne kadar kurulan en büyük karma finansman fonlarından biri olarak [tanıtıyor](https://www.convergence.finance/resource/SDG-Loan-Fund/view). Fonun büyüklüğü 1,111 milyar dolar. Hollanda kalkınma bankası [FMO](https://www.fmo.nl), bunun 111 milyon dolarını ilk zarar sermayesi (first-loss capital) olarak koydu. Fon zarar ederse kayıp önce bu paradan düşüyor.
 
-MacArthur Vakfı da 25 milyon dolarlık bir garanti verdi. Vakıf bu parayı baştan fona yatırmadı, gerektiğinde ödemeyi taahhüt etti. [Allianz'ın Aralık 2023 tarihli açıklamasına göre](https://www.allianz.com/en/press/news/commitment/environment/231201-allianz-sdg-loan-fund-mobilizes-over-usd-one-billion-of-investor-capital.html) fonda Allianz ve Skandia gibi kurumsal yatırımcılar yer alıyor.
+[MacArthur Vakfı](https://www.macfound.org) da 25 milyon dolarlık bir garanti verdi. Vakıf bu parayı baştan fona yatırmadı, gerektiğinde ödemeyi taahhüt etti. [Allianz'ın Aralık 2023 tarihli açıklamasına göre](https://www.allianz.com/en/press/news/commitment/environment/231201-allianz-sdg-loan-fund-mobilizes-over-usd-one-billion-of-investor-capital.html) fonda Allianz ve Skandia gibi kurumsal yatırımcılar yer alıyor.
 
 Bu örnekte koruma tek kaynaktan gelmiyor. FMO ilk zararı üstleniyor, MacArthur Vakfı garanti veriyor, kurumsal yatırımcılar da bu yapıya katılıyor. Ama SDG Loan Fund kredi veriyor. Düzenli geliri olmayan genç bir girişimin ihtiyacı ise çoğu zaman kredi değil, özkaynak (equity).
 
@@ -37,7 +37,7 @@ Bu örnekte koruma tek kaynaktan gelmiyor. FMO ilk zararı üstleniyor, MacArthu
 
 Özkaynak yatırımında yatırımcı şirkete ortak oluyor. Şirket her ay taksit ödemiyor. Yatırımcı parasını, şirket büyüdükten sonra hisselerini satarak geri alıyor. O yüzden özkaynak, ürününü yeni geliştiren bir şirkete krediden daha uygun.
 
-Ne var ki bu sermaye en çok ihtiyaç duyulan aşamada az bulunuyor. Alman kalkınma kuruluşu GIZ'in [Kasım 2025 tarihli araştırması](https://www.giz.de/sites/default/files/media/document/2026-03/giz2025-en-icama-action-research-african-vc-market.pdf), Afrika'da en erken yatırım turlarında, yani tohum öncesi ve tohum aşamalarında sermaye açığı olduğunu tespit ediyor. Var olan sermaye de Kenya, Nijerya, Güney Afrika ve Mısır'da toplanıyor.
+Ne var ki bu sermaye en çok ihtiyaç duyulan aşamada az bulunuyor. Alman kalkınma kuruluşu [GIZ](https://www.giz.de)'in [Kasım 2025 tarihli araştırması](https://www.giz.de/sites/default/files/media/document/2026-03/giz2025-en-icama-action-research-african-vc-market.pdf), Afrika'da en erken yatırım turlarında, yani tohum öncesi ve tohum aşamalarında sermaye açığı olduğunu tespit ediyor. Var olan sermaye de Kenya, Nijerya, Güney Afrika ve Mısır'da toplanıyor.
 
 Araştırmanın saydığı engellerden biri, yatırımcıların hisselerini satabildiği örneklerin az olması. Araştırma ayrıca yatırımcının koymak istediği tutar ile girişimin ihtiyacı arasındaki farka değiniyor. Bu farkı kapatmak için de parayı küçük fonlara dağıtan bir fonların fonu (fund of funds) veya ortak bir platform öneriyor.
 
@@ -45,9 +45,9 @@ Araştırmanın saydığı engellerden biri, yatırımcıların hisselerini sata
 
 Klasik girişim sermayesi fonu kazancının büyük bölümünü çok hızlı büyüyen birkaç şirketten bekliyor. Hisselerini de fonun sınırlı ömrü içinde satması gerekiyor.
 
-Collaborative for Frontier Finance'in yaptırdığı [The Missing Middles araştırması](https://omidyar.com/wp-content/uploads/2020/09/Enterprise_Segmentation_Summary_Report.pdf) bu modele uymayan iki grubu anlatıyor. Niş pazarlarda çalışan girişimler, beklenen getiriyi ve hisse satışı imkânını sunmuyor. Yerleşik sektörlerdeki şirketler ise yeterince hızlı büyümüyor, birçoğunun büyüklüğü veya getirisi de işlem giderini karşılamıyor. Bazı pazarlarda hisselere alıcı bulmanın zor olması da üçüncü bir engel gibi görünüyor.
+[Collaborative for Frontier Finance](https://frontierfinance.org)'in yaptırdığı [The Missing Middles araştırması](https://omidyar.com/wp-content/uploads/2020/09/Enterprise_Segmentation_Summary_Report.pdf) bu modele uymayan iki grubu anlatıyor. Niş pazarlarda çalışan girişimler, beklenen getiriyi ve hisse satışı imkânını sunmuyor. Yerleşik sektörlerdeki şirketler ise yeterince hızlı büyümüyor, birçoğunun büyüklüğü veya getirisi de işlem giderini karşılamıyor. Bazı pazarlarda hisselere alıcı bulmanın zor olması da üçüncü bir engel gibi görünüyor.
 
-Miller Center'ın [Haziran 2026 tarihli raporu](https://millercenterglobal.org/wp-content/uploads/2026/06/Report-True-Cost-of-Impact-First-Investing.pdf), etkiye öncelik veren sekiz kuruluşun birer fonunu ve 362 yatırımını inceliyor. Fonların beşi kredi, üçü özkaynak veriyor. Ortalama tutar 571 bin dolar.
+[Miller Center](https://millercenterglobal.org)'ın [Haziran 2026 tarihli raporu](https://millercenterglobal.org/wp-content/uploads/2026/06/Report-True-Cost-of-Impact-First-Investing.pdf), etkiye öncelik veren sekiz kuruluşun birer fonunu ve 362 yatırımını inceliyor. Fonların beşi kredi, üçü özkaynak veriyor. Ortalama tutar 571 bin dolar.
 
 Bu fonlar yatırdıkları her 1 dolar için ortalama 0,21 dolar harcıyor. Ticari borç ve girişim sermayesi fonlarında ise bu gider, yüzde 2 yönetim ücreti varsayımıyla tahminen 0,08 dolar. Tutar küçüldükçe 1 dolar başına gider artma eğiliminde, ama bu ilişki zayıf. Örneklem küçük olduğu için sonuçlar bütün pazarı temsil etmiyor.
 
@@ -59,9 +59,9 @@ Catalyst Fund, tohum öncesi aşamadan A serisi yatırım turuna kadar olan dön
 
 Fonun sermayesi dilimlere (tranche) ayrılıyor. Dilim, fondaki paranın aynı risk düzeyini taşıyan bölümü demek. Dilimli bir fonda zarar genellikle önce alt dilimden düşüyor. Üst dilim ancak alt dilim tükenince para kaybediyor. Yani alt dilimdeki para, ilk zarar sermayesi işlevi görüyor.
 
-[Aynı duyuruda](https://fsdafrica.org/?p=10098) FASA, fonun riskini azaltmak için alt dilime 5 milyon dolar koyduğunu açıklıyor. [Financing for Agricultural Small-and-Medium Enterprises in Africa (FASA)](https://www.norad.no/en/insight2/tematiske-omrader/climate-food-environment-and-energy/food-systems/the-fasa-fund/), Norveç ile ABD'nin 2023'te duyurduğu bir fon. Yatırım riskini azaltarak Afrika'daki küçük ve orta ölçekli tarım işletmelerine ticari finansman çekmeyi amaçlıyor. Trafigura Vakfı da alt dilimde yer alıyor ve amacını başka yatırımcıların önünü açmak olarak anlatıyor.
+[Aynı duyuruda](https://fsdafrica.org/?p=10098) [FASA](https://www.norad.no/en/insight2/tematiske-omrader/climate-food-environment-and-energy/food-systems/the-fasa-fund/), fonun riskini azaltmak için alt dilime 5 milyon dolar koyduğunu açıklıyor. [Financing for Agricultural Small-and-Medium Enterprises in Africa (FASA)](https://www.norad.no/en/insight2/tematiske-omrader/climate-food-environment-and-energy/food-systems/the-fasa-fund/), Norveç ile ABD'nin 2023'te duyurduğu bir fon. Yatırım riskini azaltarak Afrika'daki küçük ve orta ölçekli tarım işletmelerine ticari finansman çekmeyi amaçlıyor. [Trafigura Vakfı](https://trafigurafoundation.org) da alt dilimde yer alıyor ve amacını başka yatırımcıların önünü açmak olarak anlatıyor.
 
-Uluslararası Finans Kurumu (IFC) ise yatırımını üst dilim için planladı. IFC'nin yatırım önerisini yayımlayan [Early Warning System kaydına göre](https://ewsdata.rightsindevelopment.org/projects/IFC-51092/) kurum, kendi hesabından en fazla 4,5 milyon dolar koymayı önerdi. Kadın girişimcileri destekleyen We-Fi programından gelecek en fazla 1,5 milyon dolar ise bağış kaynaklı dilim (philanthropic tranche) için planlandı. Kayıt, bağış kaynaklı dilimin zarar sırasındaki yerini belirtmiyor.
+[Uluslararası Finans Kurumu (IFC)](https://www.ifc.org) ise yatırımını üst dilim için planladı. IFC'nin yatırım önerisini yayımlayan [Early Warning System kaydına göre](https://ewsdata.rightsindevelopment.org/projects/IFC-51092/) kurum, kendi hesabından en fazla 4,5 milyon dolar koymayı önerdi. Kadın girişimcileri destekleyen [We-Fi](https://we-fi.org) programından gelecek en fazla 1,5 milyon dolar ise bağış kaynaklı dilim (philanthropic tranche) için planlandı. Kayıt, bağış kaynaklı dilimin zarar sırasındaki yerini belirtmiyor.
 
 Catalyst Fund da klasik fonlar gibi özkaynak yatırıyor. Farkı, sermayesinin bir bölümünün daha yüksek riski baştan kabul etmesi. Bu fon, yavaş büyüyen şirketlere değil, sermayenin az bulunduğu erken aşamaya örnek. Fon henüz yatırım döneminde olduğu için yatırımcıların kazancı ileride belli olacak.
 

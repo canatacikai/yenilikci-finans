@@ -11,7 +11,7 @@ kapakBaglanti: "https://pixabay.com/photos/bonsai-trees-plants-4634225/"
 
 Bir fon, küçük bir sosyal girişime 380 bin dolar yatırmak için 80 bin dolar harcıyor. Başka bir fon ise şehirdeki, bağlantıları güçlü bir şirkete 1,3 milyon dolar yatırıyor ve bunun için 100 bin dolar harcıyor. Yatırım başına gidere bakıldığında ilk fon daha ucuza çalışıyor. Ama yatırılan her dolar için ilk fon yaklaşık 21 sent, ikincisi yaklaşık 8 sent harcıyor.
 
-Bu örnek, Miller Center for Global Impact'in Haziran 2026'da yayımladığı [The True Cost of Impact-First Investing](https://millercenterglobal.org/wp-content/uploads/2026/06/Report-True-Cost-of-Impact-First-Investing.pdf) raporunda yer alıyor. Alethina da rapor hakkında Temmuz 2026'da Türkçe bir bilgi notu hazırladı. Rapor, aradaki 13 sentin nereden doğduğunu ve bu farkı hangi kaynağın karşılayabileceğini tartışıyor.
+Bu örnek, [Miller Center for Global Impact](https://millercenterglobal.org)'in Haziran 2026'da yayımladığı [The True Cost of Impact-First Investing](https://millercenterglobal.org/wp-content/uploads/2026/06/Report-True-Cost-of-Impact-First-Investing.pdf) raporunda yer alıyor. [Alethina](https://alethina.com) da rapor hakkında Temmuz 2026'da Türkçe bir bilgi notu hazırladı. Rapor, aradaki 13 sentin nereden doğduğunu ve bu farkı hangi kaynağın karşılayabileceğini tartışıyor.
 
 ## Finansman bulamayan küçük sosyal girişimler
 
@@ -23,7 +23,7 @@ Rapor bu boşluğun bir nedenini fonların kendi bütçesinde arıyor. Küçük 
 
 ## Sekiz kurumun gider rakamları
 
-Çalışmaya aralarında Acumen, Kiva ve Village Capital'ın da bulunduğu sekiz kurum katıldı. [Rapora göre](https://millercenterglobal.org/wp-content/uploads/2026/06/Report-True-Cost-of-Impact-First-Investing.pdf) bu kurumların fonları 362 yatırımda toplam 197,2 milyon dolar yönetiyor. Yatırımlar 7 bin dolar ile 4 milyon dolar arasında değişiyor, ortalama tutar ise 571 bin dolar.
+Çalışmaya aralarında [Acumen](https://acumen.org), [Kiva](https://www.kiva.org) ve Village Capital'ın da bulunduğu sekiz kurum katıldı. [Rapora göre](https://millercenterglobal.org/wp-content/uploads/2026/06/Report-True-Cost-of-Impact-First-Investing.pdf) bu kurumların fonları 362 yatırımda toplam 197,2 milyon dolar yönetiyor. Yatırımlar 7 bin dolar ile 4 milyon dolar arasında değişiyor, ortalama tutar ise 571 bin dolar.
 
 Karşılaştırma grubunda geleneksel fonlar, yani 10 ila 100 milyon dolar büyüklüğünde özel borç (private debt) ve girişim sermayesi (venture capital) fonları var. Bu fonlar 2015-2020 dönemine ait. [Raporun](https://millercenterglobal.org/wp-content/uploads/2026/06/Report-True-Cost-of-Impact-First-Investing.pdf) ortalamaları şöyle:
 

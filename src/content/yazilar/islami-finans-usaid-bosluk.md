@@ -18,7 +18,7 @@ Kötüden kaçınmanın ötesine geçebilsek? İslami finans, özellikle zekât 
 
 ## Etki yatırımı eksik halka olabilir mi?
 
-Etki yatırımı ile İslami finansın ortak yanı çok. İkisi de etik ilkelere ve toplumsal faydaya önem veriyor. Fark şurada: İslami finans çoğunlukla neyin yapılmaması gerektiğine (negatif tarama) odaklanırken, etki yatırımı olumlu sonuçlar yaratmak için neler yapılabileceğine bakıyor. İslami hayırseverliğin de bu bakış açısından yararlanabileceğini düşünüyorum. UNDP'nin ["I for Impact" raporu (2017)](https://sdgfinance.undp.org/sites/default/files/2024-04/I%20FOR%20IMPACT%20-%20BLENDING%20ISLAMIC%20FINANCE%20AND%20IMPACT%20INVESTING%20FOR%20THE%20GLOBAL%20GOALS.pdf) bunu açık biçimde söylüyor: İslami finans, Birleşmiş Milletler Sürdürülebilir Kalkınma Amaçları'nın (SKA) önemli bir itici gücü olabilir, ama bunun için daha proaktif olması ve sonuçlara odaklanması gerekir.
+Etki yatırımı ile İslami finansın ortak yanı çok. İkisi de etik ilkelere ve toplumsal faydaya önem veriyor. Fark şurada: İslami finans çoğunlukla neyin yapılmaması gerektiğine (negatif tarama) odaklanırken, etki yatırımı olumlu sonuçlar yaratmak için neler yapılabileceğine bakıyor. İslami hayırseverliğin de bu bakış açısından yararlanabileceğini düşünüyorum. UNDP'nin ["I for Impact" raporu (2017)](https://sdgfinance.undp.org/sites/default/files/2024-04/I%20FOR%20IMPACT%20-%20BLENDING%20ISLAMIC%20FINANCE%20AND%20IMPACT%20INVESTING%20FOR%20THE%20GLOBAL%20GOALS.pdf) bunu açık biçimde söylüyor: İslami finans, [Birleşmiş Milletler](https://www.un.org) Sürdürülebilir Kalkınma Amaçları'nın (SKA) önemli bir itici gücü olabilir, ama bunun için daha proaktif olması ve sonuçlara odaklanması gerekir.
 
 ## Zekâtta fırsat: yardımın ötesine geçmek
 
@@ -79,7 +79,7 @@ Gelir bağlantılı finansman, kâr paylaşımına dayanan mudârebe ve müşâr
 
 ## Öğrenilecek bazı gerçek başarılar
 
-- BMMYK (UNHCR) [Mülteci Zekât Fonu](https://zakat.unhcr.org/en) 192 milyon dolarından fazla kaynak topladı ve 6 milyondan fazla kişiye destek sağladı. Şeffaf raporlama büyük fark yarattı.
+- [BMMYK (UNHCR)](https://www.unhcr.org) [Mülteci Zekât Fonu](https://zakat.unhcr.org/en) 192 milyon dolarından fazla kaynak topladı ve 6 milyondan fazla kişiye destek sağladı. Şeffaf raporlama büyük fark yarattı.
 - Sudan ve Bangladeş gibi ülkelerde İslami mikrofinans projeleri, mudârebe ve karz-ı hasen yapılarıyla küçük girişimcileri güçlendirdi. Geri ödeme oranları yüzde 90'ın üzerinde.
 
 ## Sırada ne var

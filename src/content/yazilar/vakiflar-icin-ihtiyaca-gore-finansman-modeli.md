@@ -11,7 +11,7 @@ kapakBaglanti: "https://unsplash.com/photos/yellow-red-green-and-blue-wooden-hou
 
 Vakıflar yeni bir finansman modelini konuşurken çoğu zaman aracın adından başlıyor. Oysa önce ihtiyacın belli olması gerekiyor. Vakıf parasının geri dönmesini ya da yalnızca sonuca ödeme yapmayı isteyebilir. Bir girişimin büyümesini ya da özel sermayenin de gelmesini hedefleyebilir. Hangisini istediği netleşince seçenek sayısı azalıyor.
 
-Bu yazının çıkış noktası, Alethina'nın Türkiye Üçüncü Sektör Vakfı'nın (TÜSEV) Haziran 2026'daki atölye programı için hazırladığı "Türkiye'deki Vakıflar İçin Yeni Modeller" notu. Notta üç model ve ayrı bir yaklaşım olarak karma finansman (blended finance) yer alıyor. Modellerin ayrıntısı ve dünyadan örnekleri [vakıflar için hibe dışı üç yapı](https://yenilikcifinans.org/yazilar/vakiflar-icin-hibe-alternatifi-yapilar/) yazısında anlatılıyor. Bu yazı ise ihtiyaçtan yola çıkıyor ve her ihtiyaca uyan modeli gösteriyor.
+Bu yazının çıkış noktası, [Alethina](https://alethina.com)'nın [Türkiye Üçüncü Sektör Vakfı'nın (TÜSEV)](https://tusev.org.tr) Haziran 2026'daki atölye programı için hazırladığı "Türkiye'deki Vakıflar İçin Yeni Modeller" notu. Notta üç model ve ayrı bir yaklaşım olarak karma finansman (blended finance) yer alıyor. Modellerin ayrıntısı ve dünyadan örnekleri [vakıflar için hibe dışı üç yapı](https://yenilikcifinans.org/yazilar/vakiflar-icin-hibe-alternatifi-yapilar/) yazısında anlatılıyor. Bu yazı ise ihtiyaçtan yola çıkıyor ve her ihtiyaca uyan modeli gösteriyor.
 
 ## Hibenin tek başına yetmediği yer
 
@@ -44,7 +44,7 @@ Etki bağlantılı kredide ise vakıf krediyi kendisi verebiliyor. Girişim borc
 
 ## Karma finansman bu modellere nasıl eklenir
 
-Karma finansman alanında çalışan Convergence, kavramı bir araç ya da yatırım türü değil, [bir yapılandırma yaklaşımı](https://convergence.finance/blended-finance) olarak tanımlıyor. Kamunun ya da vakıfların kaynağı, sürdürülebilir kalkınmaya daha çok özel yatırım çekmek için kullanılıyor. Bir vakıf için dört yol öne çıkıyor. Bunlardan ilk zarar sermayesi (first-loss capital) ve getiri paylaşımı, imtiyazlı sermayenin (concessional capital) iki biçimi. İmtiyazlı sermaye, piyasadan daha elverişli koşullarla verilen para demek.
+Karma finansman alanında çalışan [Convergence](https://www.convergence.finance), kavramı bir araç ya da yatırım türü değil, [bir yapılandırma yaklaşımı](https://convergence.finance/blended-finance) olarak tanımlıyor. Kamunun ya da vakıfların kaynağı, sürdürülebilir kalkınmaya daha çok özel yatırım çekmek için kullanılıyor. Bir vakıf için dört yol öne çıkıyor. Bunlardan ilk zarar sermayesi (first-loss capital) ve getiri paylaşımı, imtiyazlı sermayenin (concessional capital) iki biçimi. İmtiyazlı sermaye, piyasadan daha elverişli koşullarla verilen para demek.
 
 - **Garanti:** Vakıf parayı baştan vermiyor. Borç ödenmezse belirlenen tutara kadar ödemeyi üstleniyor.
 - **İlk zarar sermayesi:** Vakıf yatırıma en riskli katmandan katılıyor ve zararı önce kendisi karşılıyor. Bunu hisseyle ya da geri ödemede en son sırada duran bir krediyle yapabiliyor.
@@ -59,11 +59,11 @@ Bu durumda vakıf aynı şirketi iki kez desteklemiş olabilir. O yüzden iki de
 
 ## Garanti ve kredi veren vakıflardan iki örnek
 
-ABD'deki Kresge Vakfı garantiyi uzun süredir kullanıyor. Vakfın yatırım direktörünün [Mayıs 2018 tarihli yazısına](https://kresge.org/content/mission-money-markets-making-cents-guarantees-view-cio) göre 2011'den o güne 23 işlemde 70 milyon dolarlık garanti taahhüdü verildi. Yazıda bu garantilerin 780 milyon dolar ek sermaye getirdiği, o tarihe kadar da hiç ödeme yapılmadığı belirtiliyor. Bu rakamlar vakfın kendi beyanı.
+ABD'deki [Kresge Vakfı](https://kresge.org) garantiyi uzun süredir kullanıyor. Vakfın yatırım direktörünün [Mayıs 2018 tarihli yazısına](https://kresge.org/content/mission-money-markets-making-cents-guarantees-view-cio) göre 2011'den o güne 23 işlemde 70 milyon dolarlık garanti taahhüdü verildi. Yazıda bu garantilerin 780 milyon dolar ek sermaye getirdiği, o tarihe kadar da hiç ödeme yapılmadığı belirtiliyor. Bu rakamlar vakfın kendi beyanı.
 
 Garanti yine de bedelsiz değil. Kresge, 2015'te açıkladığı 150 milyon dolarlık garanti programında [11 ila 15 milyon dolar kayıp](https://kresge.org/content/mission-money-markets-making-cents-guarantees-view-cio) bekliyordu.
 
-MacArthur Vakfı ise düşük faizli kredi kullandı. Vakıf 2001-2009 arasında, uygun fiyatlı konut geliştiren kâr amacı gütmeyen 20 kuruluşa toplam 42,25 milyon dolar kredi verdi. [Abt'nin değerlendirme özetine](https://www.macfound.org/media/files/Abt_Policy_Brief_WOO_Eval_final.pdf) göre faiz yüzde 1 ile 3 arasındaydı, vade ise genellikle on yıldı. Özet hazırlandığında 22 kredinin biri dışında hepsi ödenmişti ya da ödemesi düzenli sürüyordu. Faaliyetini durduran bir kuruluşta yaklaşık 1 milyon dolar kaybedildi.
+[MacArthur Vakfı](https://www.macfound.org) ise düşük faizli kredi kullandı. Vakıf 2001-2009 arasında, uygun fiyatlı konut geliştiren kâr amacı gütmeyen 20 kuruluşa toplam 42,25 milyon dolar kredi verdi. [Abt'nin değerlendirme özetine](https://www.macfound.org/media/files/Abt_Policy_Brief_WOO_Eval_final.pdf) göre faiz yüzde 1 ile 3 arasındaydı, vade ise genellikle on yıldı. Özet hazırlandığında 22 kredinin biri dışında hepsi ödenmişti ya da ödemesi düzenli sürüyordu. Faaliyetini durduran bir kuruluşta yaklaşık 1 milyon dolar kaybedildi.
 
 İncelenen 17 kuruluşun hepsi kredi dönemini daha güçlü bir mali durumla bitirdi. Özet, bunda yerel ekonominin ve kurumsal becerinin de payı olabileceğini belirtiyor.
 
@@ -71,7 +71,7 @@ MacArthur Vakfı ise düşük faizli kredi kullandı. Vakıf 2001-2009 arasında
 
 ## Maliyet ve uymayan durumlar
 
-Bu yapılar her programa uymaz. Nonprofit Quarterly'de Kasım 2026'da yayımlanan [bir yazı](https://nonprofitquarterly.org/a-grant-isnt-always-the-right-tool-the-case-for-program-related-investments/), geri ödemeli desteğin acil yardımda ve geliri olmayan savunuculuk çalışmalarında zayıf kaldığını söylüyor. Kırılgan bir kuruluşa geri ödeme yükü bindirmek hibeden daha kötü sonuç verebiliyor.
+Bu yapılar her programa uymaz. [Nonprofit Quarterly](https://nonprofitquarterly.org)'de Kasım 2026'da yayımlanan [bir yazı](https://nonprofitquarterly.org/a-grant-isnt-always-the-right-tool-the-case-for-program-related-investments/), geri ödemeli desteğin acil yardımda ve geliri olmayan savunuculuk çalışmalarında zayıf kaldığını söylüyor. Kırılgan bir kuruluşa geri ödeme yükü bindirmek hibeden daha kötü sonuç verebiliyor.
 
 Sonuç odaklı sözleşme, sonucu makul bir sürede ölçülemeyen programlara uymuyor. Hizmetin işe yaradığı zaten biliniyorsa ve peşin finansman sorunu yoksa düz hibe daha ucuz olabilir. Etki bağlantılı finansman da zayıf bir iş modelini tek başına düzeltmiyor.
 

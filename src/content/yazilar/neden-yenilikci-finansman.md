@@ -6,7 +6,7 @@ etiketler: ["Yenilikçi finansman"]
 taslak: true
 ---
 
-Birleşmiş Milletler Ticaret ve Kalkınma Konferansı'nın (UNCTAD) [hesaplarına göre](https://unctad.org/publication/world-investment-report-2023), gelişmekte olan ülkelerde Sürdürülebilir Kalkınma Amaçları'na (SKA) ulaşmak için her yıl yaklaşık 4 trilyon dolarlık yatırım açığı var. Bu rakam 2015'te 2,5 trilyon dolar civarındaydı. Açık küçülmedi, büyüdü. Sorun yalnızca paranın azlığı değil, paranın ihtiyaç duyulan yere ulaşamaması.
+[Birleşmiş Milletler Ticaret ve Kalkınma Konferansı'nın (UNCTAD)](https://unctad.org) [hesaplarına göre](https://unctad.org/publication/world-investment-report-2023), gelişmekte olan ülkelerde Sürdürülebilir Kalkınma Amaçları'na (SKA) ulaşmak için her yıl yaklaşık 4 trilyon dolarlık yatırım açığı var. Bu rakam 2015'te 2,5 trilyon dolar civarındaydı. Açık küçülmedi, büyüdü. Sorun yalnızca paranın azlığı değil, paranın ihtiyaç duyulan yere ulaşamaması.
 
 Bu yazıda, bunun nedenini finansmanın kendi yapısında aradığımı ve yenilikçi finansmanı neden bu yüzden gerekli bulduğumu anlatıyorum.
 
