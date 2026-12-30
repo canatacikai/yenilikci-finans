@@ -17,7 +17,7 @@ Sosyal etki tahvili (social impact bond) denen yapı ise adına rağmen tahvil d
 
 Buradaki anlamıyla etki tahvilinde getirinin bir kısmı toplumsal ya da çevresel bir sonuca bağlanır. Gergedan Tahvili, Amazon tahvili ve Cape Water tahvili getiriyi sonuca üç farklı yoldan bağlıyor.
 
-## Doğa projeleri borçla finanse edilemez
+## Doğa projeleri borçla finanse edilemiyor
 
 Bir milli park gergedan nüfusunu artırdığında bundan herkes yararlanır, ama parkın kasasına borç ödeyecek bir gelir girmez. Su havzasını istilacı bitkilerden temizleyen bir vakıf da aynı durumda. Orman kuran bir şirketin geliri ise ağaçlar büyüdükçe, yıllar sonra oluşur. Borcu ödeyecek gelir hiç olmadığı ya da geç oluştuğu için böyle projeler banka kredisine pek uymaz ve çoğunlukla bağışa bağlı kalır. Bu bir değerlendirme.
 
@@ -73,7 +73,7 @@ Sonuç riski getiriyle sınırlı kaldığı için yapı emeklilik fonu gibi tem
 
 Bu bölüm bir değerlendirme. Yapı, Türkiye'de su havzalarının korunması ya da yanan ormanların onarımı gibi alanlara uyabilir. Böyle bir tahvil için önce yatırımcının ana parasını güvenle emanet edeceği bir ihraççı gerekir. Kalkınma bankaları ve büyük ticari bankalar bu rolü üstlenebilecek gibi görünüyor.
 
-İkinci koşul, tek ve sayılabilir bir sonuç. Gergedan sayısı, karbon birimi ve temizlenen hektar bu koşulu karşılıyor. Üçüncü koşul ise sonucun parasını ödeyecek taraf. Projenin satılabilir bir çıktısı varsa Amazon örneği daha uygun görünüyor. Böyle bir çıktı yoksa Gergedan örneği öne çıkar. Bu durumda başarı ödemesini bir vakıf veya uluslararası fon üstlenir.
+İkinci koşul, tek ve sayılabilir bir sonuç. Gergedan sayısı, karbon birimi ve temizlenen hektar bu koşulu karşılıyor. Üçüncü koşul ise sonucun parasını ödeyecek taraf. Projenin satılabilir bir çıktısı varsa Amazon örneği daha uygun görünüyor. Böyle bir çıktı yoksa Gergedan örneği öne çıkıyor. Bu durumda başarı ödemesini bir vakıf veya uluslararası fon üstlenir.
 
 İhraççısı ve sonuç fonlayıcısı belli olmayan bir projede etki tahvili için henüz erken. Böyle bir projede önce sonucun nasıl ölçüleceği ve kimin ödeyeceği netleşmeli.
 

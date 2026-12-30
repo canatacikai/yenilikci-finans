@@ -41,7 +41,7 @@ Geleneksel fonların gider rakamları gerçekleşmiş tutarlar değil, [raporun 
 
 Bir yatırımın giderlerinin büyük bölümü tutarla birlikte küçülmez. Fon 100 bin dolar için de 1 milyon dolar için de girişimi inceler, sözleşme hazırlar ve sonrasında takip eder. Aynı gider küçük tutara bölününce dolar başına düşen pay yükselir.
 
-Etki öncelikli fonlar girişime ayrıca yakından destek verir. Raporda saha ziyaretleri, çeviri ve iş danışmanlığı bu destekler arasında sayılıyor. Girişimin ödeme gücüne uygun bir finansman yapısı kurmak da zaman alır.
+Etki öncelikli fonlar girişime ayrıca yakından destek veriyor. Raporda saha ziyaretleri, çeviri ve iş danışmanlığı bu destekler arasında sayılıyor. Girişimin ödeme gücüne uygun bir finansman yapısı kurmak da zaman alır.
 
 Yatırım tutarı yine de dolar başına gider farkının tamamını açıklamıyor. [Rapordaki analizde](https://millercenterglobal.org/wp-content/uploads/2026/06/Report-True-Cost-of-Impact-First-Investing.pdf) tutar ile dolar başına gider arasında zayıf bir ilişki var. Dolar başına giderdeki farkların yalnızca yüzde 28 kadarının yatırım tutarıyla açıklanabildiği görülmüş, yazarlar bu ilişkiyi neden-sonuç kanıtı saymıyor.
 

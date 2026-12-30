@@ -8,7 +8,7 @@ kapakAciklama: "Süleymaniye Camii kubbesi, İstanbul"
 kapakKaynak: "Fotoğraf: Alvesgaspar, Wikimedia Commons, CC BY-SA 4.0"
 ---
 
-Dinlere uygun yatırım anlayışı sermaye piyasalarında yer buluyor. Hristiyanlık, Yahudilik ve İslam gibi geleneklerin hepsi yatırım stratejilerini etik öğretileriyle hizalıyor. Adalet, emanet bilinci ve merhamet ortak değerler. Bunların içinde İslami finans, en büyük ve en hızlı büyüyen sistem olarak öne çıkıyor. Bugün büyüklüğü 4,5 trilyon doları ve 2026'ya kadar 6 trilyona yaklaşması bekleniyor. Sistem adalet, risk paylaşımı ve etik yatırım ilkelerine dayanır. Bu sistemde para; alkol, kumar ve silah gibi zararlı sektörlere gitmez. Zekât, yani zorunlu bağış, bu sistemin merkezinde durur. Dünyada Müslümanlar her yıl, hangi rapora bakıldığına göre 200 milyar ile 1 trilyon doları arasında bağış yapıyor ([UNDP, 2017](https://sdgfinance.undp.org/sites/default/files/2024-04/I%20FOR%20IMPACT%20-%20BLENDING%20ISLAMIC%20FINANCE%20AND%20IMPACT%20INVESTING%20FOR%20THE%20GLOBAL%20GOALS.pdf)). Bu tutar büyük, büyüyor ve her yıl tekrar ediyor. Karşılaştırma için: USAID'in yıllık bütçesi yaklaşık 50 milyar dolarıydı.
+Dinlere uygun yatırım anlayışı sermaye piyasalarında yer buluyor. Hristiyanlık, Yahudilik ve İslam gibi geleneklerin hepsi yatırım stratejilerini etik öğretileriyle hizalıyor. Adalet, emanet bilinci ve merhamet ortak değerler. Bunların içinde İslami finans, en büyük ve en hızlı büyüyen sistem olarak öne çıkıyor. Bugün büyüklüğü 4,5 trilyon dolar düzeyinde ve 2026'ya kadar 6 trilyona yaklaşması bekleniyor. Sistem adalet, risk paylaşımı ve etik yatırım ilkelerine dayanır. Bu sistemde para; alkol, kumar ve silah gibi zararlı sektörlere gitmez. Zekât, yani zorunlu bağış, bu sistemin merkezinde durur. Dünyada Müslümanlar her yıl, hangi rapora bakıldığına göre 200 milyar ile 1 trilyon dolar arasında bağış yapıyor ([UNDP, 2017](https://sdgfinance.undp.org/sites/default/files/2024-04/I%20FOR%20IMPACT%20-%20BLENDING%20ISLAMIC%20FINANCE%20AND%20IMPACT%20INVESTING%20FOR%20THE%20GLOBAL%20GOALS.pdf)). Bu tutar büyük, büyüyor ve her yıl tekrar ediyor. Karşılaştırma için: USAID'in yıllık bütçesi yaklaşık 50 milyar dolardı.
 
 Aynı zamanda kalkınma finansmanında büyük bir değişim yaşanıyor. En büyük yardım kuruluşlarından USAID fiilen devre dışı kaldı. Avrupa hükümetleri uluslararası yardım bütçelerini iç savunma ve güvenlik önceliklerine kaydırıyor. USAID'in kapanmasıyla oluşan boşluğu dolduramayacaklarını açıkça söylediler. Sağlık, eğitim ve yoksulluğun azaltılması gibi alanlarda ciddi bir finansman açığı doğdu. Zekât ve sadaka gibi İslami hayır kaynakları bu boşluğu doldurmada rol alabilir. Bunu yalnızca değer temelli bir alternatif olarak değil, en acil kalkınma hedeflerinin yolda kalmaması için gerekli bir parça olarak yapabilirler.
 
@@ -79,7 +79,7 @@ Gelir bağlantılı finansman, kâr paylaşımına dayanan mudârebe ve müşâr
 
 ## Öğrenilecek bazı gerçek başarılar
 
-- [BMMYK (UNHCR)](https://www.unhcr.org) [Mülteci Zekât Fonu](https://zakat.unhcr.org/en) 192 milyon dolarından fazla kaynak topladı ve 6 milyondan fazla kişiye destek sağladı. Şeffaf raporlama büyük fark yarattı.
+- [BMMYK (UNHCR)](https://www.unhcr.org) [Mülteci Zekât Fonu](https://zakat.unhcr.org/en) 192 milyon dolardan fazla kaynak topladı ve 6 milyondan fazla kişiye destek sağladı. Şeffaf raporlama büyük fark yarattı.
 - Sudan ve Bangladeş gibi ülkelerde İslami mikrofinans projeleri, mudârebe ve karz-ı hasen yapılarıyla küçük girişimcileri güçlendirdi. Geri ödeme oranları yüzde 90'ın üzerinde.
 
 ## Sırada ne var

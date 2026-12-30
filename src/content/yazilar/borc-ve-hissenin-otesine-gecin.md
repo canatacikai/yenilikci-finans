@@ -67,7 +67,7 @@ Etki arttıkça kredi veren (örneğin bir vakıf) faiz oranını düşürebilir
 
 Fon verenler, aksi hâlde hibe olacak olan kredinin tamamını veya bir kısmını geri alıp benzer, sonuç teşvikli bir yapıyla yeni yatırımlarda yeniden kullanabilir.
 
-Hibe verenler genellikle hibe ödendikten sonra, sonuç alınmazsa yeni hibeyi reddetmek dışında yapabilecekleri bir şey olmaz. Bu yapı hibe alana doğru teşvikleri sağlar.
+Hibe verenlerin genellikle hibe ödendikten sonra, sonuç alınmazsa yeni hibeyi reddetmek dışında yapabilecekleri bir şey olmaz. Bu yapı hibe alana doğru teşvikleri sağlar.
 
 Alıcı (ve fon veren) için avantaj şu: Ödendikten sonra çoğu zaman çok kısıtlayıcı biçimlerde kullanılabilen hibelerin aksine, bağışlanabilir krediler girişimcilere işi yönetme ve uygulama sırasında öğrenilen derslere göre sonuç alma esnekliği verir. Hibe koşullarını karşılama çıkmazına sıkışmazlar.
 

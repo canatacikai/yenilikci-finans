@@ -15,12 +15,12 @@ Hibe, verildiği anda vakfın kasasından çıkar ve geri dönmez. Kalkınma kay
 
 Bu yazıda vakıfların hibe dışındaki üç yapıda nasıl yer alabileceği anlatılıyor: sonuç odaklı sözleşme (outcomes-based contract), etki bağlantılı finansman (impact-linked finance) ve geri bağışlanabilir hibe (recoverable grant). Her yapı için dünyadan bir örnek veriliyor ve vakfın o yapıda üstlenebileceği rol gösteriliyor. Etki bağlantılı finansman örneğinde ödemeyi vakıflar değil, iki kalkınma kuruluşu yaptı. Vakıfların karma finansman ve katalitik sermaye ile ilişkisi, OECD'nin 2026 tarihli [el kitabında](https://www.oecd.org/en/publications/philanthropy-blended-finance-and-catalytic-capital-for-development_29307c52-en.html) ayrıca ele alınıyor.
 
-## Hangi boşluk doldurulur
+## Hangi boşluk dolduruluyor
 
 İki grup bugün kaynağa ulaşamıyor.
 
 - **Sonucu geç belli olan çalışmalar.** Bir beceri geliştirme ya da istihdam programı sonuçlarını yıllar içinde verir, ama çalışmaya bugün başlamak gerekir. Hibe çoğu zaman faaliyeti finanse eder, sonucu değil. Uygulayıcı kuruluşun sonuç odaklı çalışmak için esnekliği ve işletme sermayesi yok.
-- **Yatırımcının ilgilenmediği etki işletmeleri.** Yoksul ya da dışlanmış kesimlere hizmet eden erken aşamadaki şirketlerin getirisi düşük veya riski yüksek görünüyor. Piyasa faiziyle borç veren de hisse alan da gelmez. Hibe tek başına bu şirketleri büyütmez, borç ise vadesini ve getiri beklentisini dayatır.
+- **Yatırımcının ilgilenmediği etki işletmeleri.** Yoksul ya da dışlanmış kesimlere hizmet eden erken aşamadaki şirketlerin getirisi düşük veya riski yüksek görünüyor. Piyasa faiziyle borç veren de hisse alan da gelmiyor. Hibe tek başına bu şirketleri büyütmüyor, borç ise vadesini ve getiri beklentisini dayatıyor.
 
 Aşağıdaki üç yapı bu iki boşluğa farklı yönlerden yaklaşıyor.
 
@@ -84,7 +84,7 @@ Etki bağlantılı finansmanda sonuçlar her yerde aynı değil. Bu alanda yukar
 
 İstanbul Kodluyor, yatırımcılı bir sonuç odaklı sözleşmenin Türkiye'de kurulabildiğini gösteriyor. Bu yazıdaki yapıların Türkiye'de işlemesi üç koşula bağlı gibi görünüyor:
 
-1. **Ölçülebilir sonuç ve bağımsız doğrulama.** İstihdam ve beceri kazandırma gibi alanlarda bu daha kolay. Sonucu tanımlamanın zor olduğu alanlarda sözleşme kurulamaz.
+1. **Ölçülebilir sonuç ve bağımsız doğrulama.** İstihdam ve beceri kazandırma gibi alanlarda bu daha kolay. Sonucu tanımlamanın zor olduğu alanlarda sözleşme kurulamıyor.
 2. **Sonuca ödeme yapacak bir fonlayıcı.** Vakfın kendisi, bir kamu kurumu ya da bir fon bu rolü üstlenmeli.
 3. **Mevzuata uygunluk.** Vakfın kuruluş belgeleri ve ilgili mevzuat neye izin veriyorsa o geçerli. Hangi yapıda, hangi riskle yer alabileceği her vakıf için hukuki görüşle netleştirilmeli.
 

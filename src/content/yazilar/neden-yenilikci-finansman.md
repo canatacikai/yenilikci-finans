@@ -8,7 +8,7 @@ taslak: true
 
 [Birleşmiş Milletler Ticaret ve Kalkınma Konferansı'nın (UNCTAD)](https://unctad.org) [hesaplarına göre](https://unctad.org/publication/world-investment-report-2023), gelişmekte olan ülkelerde Sürdürülebilir Kalkınma Amaçları'na (SKA) ulaşmak için her yıl yaklaşık 4 trilyon dolarlık yatırım açığı var. Bu rakam 2015'te 2,5 trilyon dolar civarındaydı. Açık küçülmedi, büyüdü. Sorun yalnızca paranın azlığı değil, paranın ihtiyaç duyulan yere ulaşamaması.
 
-Bu yazıda, paranın ihtiyaç duyulan yere ulaşamamasının nedenini finansmanın kendi yapısında aradığımı ve yenilikçi finansmanı neden gerekli bulduğumu anlatıyorum.
+Bu yazıda, paranın ihtiyaç duyulan yere ulaşamamasının nedenini finansmanın kendi yapısında aradığımı ve yenilikçi finansmanı bu nedenle gerekli bulduğumu anlatıyorum.
 
 ## Para var, ama yapı uymuyor
 
@@ -38,7 +38,7 @@ Böyle kurulan yapıların örnekleri dünyada çok, Türkiye'de de var. Sonuç 
 
 ## Önümüzdeki asıl engel bilgi eksikliği
 
-Bu yapıların yaygınlaşması önünde teknik bir imkânsızlık görmüyorum. Bu yapıların yaygınlaşması aslında mümkün. Asıl eksik olan, seçeneklerin bilinmesi. *Brave New Capital* da bu sorunu açıkça yazıyor: yatırımcılara danışmanlık yapanlar geçmiş performansı, asgari yatırım tutarını ve mevzuata uygunluğu ön plana çıkarıyor. Yeni ve tanıdık olmayan bir yapı karşısında en kolay yol, tanıdık olana dönmek. Hukuki çerçeve ve düzenlemeler de bu eğilimi güçlendiriyor. Bir yapı ne kadar çok kişi tarafından denenir ve paylaşılırsa, bir sonraki denemesi o kadar kolay ve ucuz olur.
+Bu yapıların yaygınlaşması önünde teknik bir imkânsızlık görmüyorum. Yaygınlaşmaları aslında mümkün. Asıl eksik olan, seçeneklerin bilinmesi. *Brave New Capital* da bu sorunu açıkça yazıyor: yatırımcılara danışmanlık yapanlar geçmiş performansı, asgari yatırım tutarını ve mevzuata uygunluğu ön plana çıkarıyor. Yeni ve tanıdık olmayan bir yapı karşısında en kolay yol, tanıdık olana dönmek. Hukuki çerçeve ve düzenlemeler de bu eğilimi güçlendiriyor. Bir yapı ne kadar çok kişi tarafından denenir ve paylaşılırsa, bir sonraki denemesi o kadar kolay ve ucuz olur.
 
 Dünyadaki sorunların çözümünü teknoloji şirketlerinden, danışmanlardan ve kamudan yenilik yaparak bulmalarını bekliyoruz. Aynı beklentiyi finans sektörüne çok az yöneltiyoruz. Oysa finans da yeniden tasarlanabilir.
 

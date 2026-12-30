@@ -37,7 +37,7 @@ Bu örnekte koruma tek kaynaktan gelmiyor. FMO ilk zararı üstleniyor, MacArthu
 
 Özkaynak yatırımında yatırımcı şirkete ortak olur. Şirket her ay taksit ödemez. Yatırımcı parasını, şirket büyüdükten sonra hisselerini satarak geri alır. Düzenli taksit gerektirmediği için özkaynak, ürününü yeni geliştiren bir şirkete krediden daha uygun.
 
-Ne var ki bu sermaye en çok ihtiyaç duyulan aşamada az bulunuyor. Alman kalkınma kuruluşu [GIZ](https://www.giz.de)'in [Kasım 2025 tarihli araştırması](https://www.giz.de/sites/default/files/media/document/2026-03/giz2025-en-icama-action-research-african-vc-market.pdf), Afrika'da en erken yatırım turlarında, yani tohum öncesi ve tohum aşamalarında sermaye açığı olduğunu tespit ediyor. Var olan sermayenin de Kenya, Nijerya, Güney Afrika ve Mısır'da toplandığı görülmüş.
+Ne var ki bu sermaye en çok ihtiyaç duyulan aşamada az bulunuyor. Alman kalkınma kuruluşu [GIZ](https://www.giz.de)'in [Kasım 2025 tarihli araştırması](https://www.giz.de/sites/default/files/media/document/2026-03/giz2025-en-icama-action-research-african-vc-market.pdf), Afrika'da en erken yatırım turlarında, yani tohum öncesi ve tohum aşamalarında sermaye açığı olduğunu tespit ediyor. Var olan sermaye de Kenya, Nijerya, Güney Afrika ve Mısır'da toplanıyor.
 
 Araştırmanın saydığı engellerden biri, yatırımcıların hisselerini satabildiği örneklerin az olması. Araştırma ayrıca yatırımcının koymak istediği tutar ile girişimin ihtiyacı arasındaki farka değiniyor. Bu farkı kapatmak için de parayı küçük fonlara dağıtan bir fonların fonu (fund of funds) veya ortak bir platform öneriyor.
 

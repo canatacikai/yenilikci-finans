@@ -20,9 +20,9 @@ Modern girişim sermayesi yatırımlarının yapısı, özellikle imtiyazlı his
 
 ## Girişim sermayesi modelinin sorunları
 
-Model, çoğu girişimin üstel büyüme ve bir likidite olayı yakalayabileceği varsayımına dayanır. İşletmelerin çoğu için bu gerçekçi değil. Önemli kusurlardan biri, girişimcilere kısa vadeli büyüme ölçütlerini uzun vadeli sürdürülebilirliğin önüne koyma baskısı yapması. Kurucular stratejilerini yatırımcıların hızlı getiri talebiyle hizalamak zorunda kalır. Bu baskı da özellikle etki odaklı işletmelerde ve sosyal girişimlerde misyon kaymasına yol açar.
+Model, çoğu girişimin üstel büyüme ve bir likidite olayı yakalayabileceği varsayımına dayanır. İşletmelerin çoğu için bu gerçekçi değil. Önemli kusurlardan biri, girişimcilere kısa vadeli büyüme ölçütlerini uzun vadeli sürdürülebilirliğin önüne koyma baskısı yapması. Kurucular stratejilerini yatırımcıların hızlı getiri talebiyle hizalamak zorunda kalıyor. Bu baskı da özellikle etki odaklı işletmelerde ve sosyal girişimlerde misyon kaymasına yol açıyor.
 
-Ayrıca girişim sermayesi modeli yüksek büyüyen, teknoloji odaklı girişimleri orantısız biçimde tercih eder. Geleneksel sektörlerdeki veya istikrarlı ama ılımlı gelir akışına sahip işletmeler dışarıda kalır. Finansal getiriyle birlikte sosyal veya çevresel etki yaratmayı hedefleyen sosyal girişimler, girişim sermayesinin aradığı hızlı ölçeklenme ve çıkış imkânlarını vaat edemedikleri için sermaye çekmekte zorlanır. Bu uyumsuzluk çok sayıda umut vadeden işletmeyi dışarıda bırakır. Ekonomik ve toplumsal değer yaratabilecek girişimler için finansman açığı kalıcı hâle gelir.
+Ayrıca girişim sermayesi modeli yüksek büyüyen, teknoloji odaklı girişimleri orantısız biçimde tercih ediyor. Geleneksel sektörlerdeki veya istikrarlı ama ılımlı gelir akışına sahip işletmeler dışarıda kalıyor. Finansal getiriyle birlikte sosyal veya çevresel etki yaratmayı hedefleyen sosyal girişimler, girişim sermayesinin aradığı hızlı ölçeklenme ve çıkış imkânlarını vaat edemedikleri için sermaye çekmekte zorlanıyor. Bu uyumsuzluk çok sayıda umut vadeden işletmeyi dışarıda bırakıyor. Ekonomik ve toplumsal değer yaratabilecek girişimler için finansman açığı kalıcı hâle geliyor.
 
 ## Gelir bağlantılı finansmanın gerekçesi
 
@@ -46,7 +46,7 @@ Türkiye gibi, sosyal girişimlerin çoğunun kâr amacı gütmeyen hukuki yapı
 
 ## Özetle
 
-Silikon Vadisi tarzı girişim sermayesi modeli onlarca yıldır girişim sermayesi yatırımlarında baskın yaklaşım oldu. Ancak işletmelerin çoğuna, sosyal ve çevresel etkiye odaklananlara ise daha da az uyduğu giderek daha açık. Gelir bağlantılı finansman esnek, sürdürülebilir ve misyonla uyumlu bir alternatif sunar. Etki girişimlerinin ve sosyal girişimlerin amaçlarından ödün vermeden büyümesini sağlar.
+Silikon Vadisi tarzı girişim sermayesi modeli onlarca yıldır girişim sermayesi yatırımlarında baskın yaklaşım oldu. Ancak işletmelerin çoğuna, sosyal ve çevresel etkiye odaklananlara ise daha da az uyduğu giderek daha açık. Gelir bağlantılı finansman esnek, sürdürülebilir ve misyonla uyumlu bir alternatif sunuyor. Etki girişimlerinin ve sosyal girişimlerin amaçlarından ödün vermeden büyümesini sağlıyor.
 
 Yatırımcılar ve politika yapıcılar geleneksel girişim sermayesinin sınırlarını ve gelir bağlantılı finansmanın potansiyelini fark ettikçe, girişimciliğin geleceğini yeniden şekillendirmek için bir fırsat doğuyor. Gelir bağlantılı finansman gibi yenilikçi finansman modellerini benimseyerek, toplumsal değişim yaratan işletmelerin hayatta kalmak ve gelişmek için gereken kaynaklara ulaşmasını, yatırımcılara da anlamlı getiri sağlamasını mümkün kılabiliriz. Girişim sermayesi yatırımlarının kurallarını daha iyi hâle getirmek için yeniden yazma zamanı.
 
